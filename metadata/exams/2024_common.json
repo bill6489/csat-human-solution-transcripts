@@ -1,0 +1,395 @@
+{
+ "year": 2024,
+ "form": "홀수형",
+ "review_rounds": 1,
+ "questions": [
+  {
+   "answer": "①",
+   "choices": [
+    "$6$",
+    "$7$",
+    "$8$",
+    "$9$",
+    "$10$"
+   ],
+   "figure": "",
+   "key_conditions": [
+    "$\\sqrt[3]{24} \\times 3^{\\frac{2}{3}}$ 계산"
+   ],
+   "no": 1,
+   "points": 2,
+   "problem": "$\\sqrt[3]{24} \\times 3^{\\frac{2}{3}}$을 계산한 값을 구하라.",
+   "topic": "지수"
+  },
+  {
+   "answer": "④",
+   "choices": [
+    "$1$",
+    "$2$",
+    "$3$",
+    "$4$",
+    "$5$"
+   ],
+   "figure": "",
+   "key_conditions": [
+    "$f(x)=2x^3-5x^2+3$",
+    "$\\lim_{h \\to 0}\\frac{f(2+h)-f(2)}{h}=f'(2)$"
+   ],
+   "no": 2,
+   "points": 2,
+   "problem": "주어진 함수 $f(x)=2x^3-5x^2+3$에서 극한값 $\\lim_{h \\to 0}\\frac{f(2+h)-f(2)}{h}$를 구하라.",
+   "topic": "미분계수"
+  },
+  {
+   "answer": "②",
+   "choices": [
+    "$-\\frac{\\sqrt{2}}{2}$",
+    "$-\\frac{\\sqrt{2}}{4}$",
+    "$-\\frac{1}{4}$",
+    "$\\frac{1}{4}$",
+    "$\\frac{\\sqrt{2}}{4}$"
+   ],
+   "figure": "",
+   "key_conditions": [
+    "$\\frac{3}{2}\\pi < \\theta < 2\\pi$",
+    "$\\sin(-\\theta)=\\frac{1}{3}$"
+   ],
+   "no": 3,
+   "points": 3,
+   "problem": "각 $\\theta$가 $\\frac{3}{2}\\pi < \\theta < 2\\pi$ 범위에 속하고 $\\sin(-\\theta)=\\frac{1}{3}$을 만족할 때, $\\tan\\theta$를 구하라.",
+   "topic": "삼각함수"
+  },
+  {
+   "answer": "①",
+   "choices": [
+    "$1$",
+    "$2$",
+    "$3$",
+    "$4$",
+    "$5$"
+   ],
+   "figure": "",
+   "key_conditions": [
+    "$x<2$에서 $f(x)=3x-a$, $x\\ge 2$에서 $f(x)=x^2+a$",
+    "실수 전체 집합에서 연속"
+   ],
+   "no": 4,
+   "points": 3,
+   "problem": "구간별로 정의된 함수 $f(x)=\\begin{cases} 3x-a & (x<2) \\\\ x^2+a & (x \\ge 2) \\end{cases}$가 모든 실수에서 연속이 되도록 하는 상수 $a$를 구하라.",
+   "topic": "함수의 연속"
+  },
+  {
+   "answer": "④",
+   "choices": [
+    "$1$",
+    "$2$",
+    "$3$",
+    "$4$",
+    "$5$"
+   ],
+   "figure": "",
+   "key_conditions": [
+    "다항함수 $f(x)$",
+    "$f'(x)=3x(x-2)$",
+    "$f(1)=6$"
+   ],
+   "no": 5,
+   "points": 3,
+   "problem": "도함수가 $f'(x)=3x(x-2)$이고 $f(1)=6$인 다항함수 $f(x)$에 대해 $f(2)$를 구하라.",
+   "topic": "부정적분"
+  },
+  {
+   "answer": "④",
+   "choices": [
+    "$27$",
+    "$24$",
+    "$21$",
+    "$18$",
+    "$15$"
+   ],
+   "figure": "",
+   "key_conditions": [
+    "등비수열 $\\{a_n\\}$과 부분합 $S_n$",
+    "$S_4 - S_2 = 3a_4$",
+    "$a_5 = \\frac{3}{4}$"
+   ],
+   "no": 6,
+   "points": 3,
+   "problem": "등비수열 $\\{a_n\\}$에서 첫째항부터 $n$번째 항까지의 합을 $S_n$으로 둘 때, $S_4 - S_2 = 3a_4$ 및 $a_5 = \\frac{3}{4}$이 성립한다. 이때 $a_1 + a_2$를 구하라.",
+   "topic": "등비수열"
+  },
+  {
+   "answer": "⑤",
+   "choices": [
+    "$-4$",
+    "$-1$",
+    "$2$",
+    "$5$",
+    "$8$"
+   ],
+   "figure": "",
+   "key_conditions": [
+    "$f(x)=\\frac{1}{3}x^3-2x^2-12x+4$",
+    "$x=\\alpha$에서 극대, $x=\\beta$에서 극소"
+   ],
+   "no": 7,
+   "points": 3,
+   "problem": "삼차함수 $f(x)=\\frac{1}{3}x^3-2x^2-12x+4$의 극댓값이 $x=\\alpha$에서, 극솟값이 $x=\\beta$에서 나타날 때 $\\beta-\\alpha$를 구하라. (상수 $\\alpha, \\beta$)",
+   "topic": "함수의 극대와 극소"
+  },
+  {
+   "answer": "②",
+   "choices": [
+    "$12$",
+    "$16$",
+    "$20$",
+    "$24$",
+    "$28$"
+   ],
+   "figure": "",
+   "key_conditions": [
+    "삼차함수 $f(x)$",
+    "모든 실수 $x$에서 $xf(x)-f(x)=3x^4-3x$"
+   ],
+   "no": 8,
+   "points": 3,
+   "problem": "임의의 실수 $x$에 대해 항등식 $xf(x)-f(x)=3x^4-3x$을 만족하는 삼차함수 $f(x)$가 있다. 정적분 $\\int_{-2}^{2} f(x)\\,dx$를 계산하라.",
+   "topic": "정적분"
+  },
+  {
+   "answer": "④",
+   "choices": [
+    "$\\frac{7}{6}$",
+    "$\\frac{4}{3}$",
+    "$\\frac{3}{2}$",
+    "$\\frac{5}{3}$",
+    "$\\frac{11}{6}$"
+   ],
+   "figure": "",
+   "key_conditions": [
+    "두 점 $\\mathrm{P}(\\log_5 3)$, $\\mathrm{Q}(\\log_5 12)$",
+    "선분 $\\mathrm{PQ}$의 $m:(1-m)$ 내분점 좌표가 $1$ ($0<m<1$)"
+   ],
+   "no": 9,
+   "points": 4,
+   "problem": "수직선 위의 두 점 $\\mathrm{P}(\\log_5 3)$과 $\\mathrm{Q}(\\log_5 12)$를 잇는 선분 $\\mathrm{PQ}$를 $m:(1-m)$ 비율로 내분한 위치의 좌표가 $1$이다. 상수 $m$이 $0<m<1$을 만족할 때 $4^m$을 구하라.",
+   "topic": "로그"
+  },
+  {
+   "answer": "②",
+   "choices": [
+    "$\\frac{15}{2}$",
+    "$\\frac{17}{2}$",
+    "$\\frac{19}{2}$",
+    "$\\frac{21}{2}$",
+    "$\\frac{23}{2}$"
+   ],
+   "figure": "",
+   "key_conditions": [
+    "$t=0$에 원점 동시 출발",
+    "$v_1(t)=t^2-6t+5$, $v_2(t)=2t-7$ ($t \\ge 0$)",
+    "두 점 사이 거리 $f(t)$가 $[0,a]$ 증가, $[a,b]$ 감소, $[b,\\infty)$ 증가 ($0<a<b$)"
+   ],
+   "no": 10,
+   "points": 4,
+   "problem": "$t=0$인 순간 원점에서 함께 출발해 수직선을 따라 이동하는 두 점 $\\mathrm{P}$, $\\mathrm{Q}$의 시각 $t \\ge 0$에서의 속도가 차례로 $v_1(t)=t^2-6t+5$, $v_2(t)=2t-7$로 주어진다. 시각 $t$일 때 두 점 $\\mathrm{P}$, $\\mathrm{Q}$ 사이의 거리를 $f(t)$라고 하면, $f(t)$는 닫힌구간 $[0,a]$에서 증가하고 $[a,b]$에서 감소하며 $[b,\\infty)$에서 다시 증가한다 ($0<a<b$). $t=a$부터 $t=b$까지 점 $\\mathrm{Q}$의 이동 거리를 구하라.",
+   "topic": "속도와 거리"
+  },
+  {
+   "answer": "①",
+   "choices": [
+    "$60$",
+    "$65$",
+    "$70$",
+    "$75$",
+    "$80$"
+   ],
+   "figure": "",
+   "key_conditions": [
+    "공차가 $0$이 아닌 등차수열 $\\{a_n\\}$",
+    "$|a_6|=a_8$",
+    "$\\sum_{k=1}^{5}\\frac{1}{a_k a_{k+1}}=\\frac{5}{96}$"
+   ],
+   "no": 11,
+   "points": 4,
+   "problem": "공차가 $0$이 아닌 등차수열 $\\{a_n\\}$이 $|a_6|=a_8$과 $\\sum_{k=1}^{5}\\frac{1}{a_k a_{k+1}}=\\frac{5}{96}$을 동시에 만족한다. 이때 $\\sum_{k=1}^{15} a_k$를 구하라.",
+   "topic": "등차수열과 수열의 합"
+  },
+  {
+   "answer": "③",
+   "choices": [
+    "$\\frac{125}{4}$",
+    "$\\frac{127}{4}$",
+    "$\\frac{129}{4}$",
+    "$\\frac{131}{4}$",
+    "$\\frac{133}{4}$"
+   ],
+   "figure": "",
+   "key_conditions": [
+    "$f(x)=\\frac{1}{9}x(x-6)(x-9)$, $0<t<6$",
+    "$x<t$에서 $g(x)=f(x)$, $x \\ge t$에서 $g(x)=-(x-t)+f(t)$",
+    "$y=g(x)$와 $x$축으로 둘러싸인 넓이의 최댓값"
+   ],
+   "no": 12,
+   "points": 4,
+   "problem": "삼차함수 $f(x)=\\frac{1}{9}x(x-6)(x-9)$와 조건 $0<t<6$을 만족하는 실수 $t$를 이용해 함수 $g(x)=\\begin{cases} f(x) & (x<t) \\\\ -(x-t)+f(t) & (x \\ge t) \\end{cases}$를 정의한다. 곡선 $y=g(x)$와 $x$축이 둘러싸는 도형의 넓이가 최대일 때의 값을 구하라.",
+   "topic": "정적분의 활용(넓이)"
+  },
+  {
+   "answer": "①",
+   "choices": [
+    "$\\frac{54}{25}$",
+    "$\\frac{117}{50}$",
+    "$\\frac{63}{25}$",
+    "$\\frac{27}{10}$",
+    "$\\frac{72}{25}$"
+   ],
+   "figure": "네 꼭짓점 A, B, C, D로 이루어진 볼록사각형 ABCD 내부에 대각선 AC가 그어져 있으며, 삼각형 ACD의 외접원이 세 점 A, C, D를 지나도록 그려져 있다. 꼭짓점 B는 왼쪽 아래, C는 오른쪽 아래에 놓여 변 BC가 수평을 이루고, A는 왼쪽 위, D는 가장 위쪽에 있으며, B는 외접원의 바깥에 위치한다. 각 BAC 위치에는 π/3이 표기되어 있다.",
+   "key_conditions": [
+    "$\\overline{\\mathrm{AB}}=3$, $\\overline{\\mathrm{BC}}=\\sqrt{13}$, $\\overline{\\mathrm{AD}} \\times \\overline{\\mathrm{CD}}=9$, $\\angle\\mathrm{BAC}=\\frac{\\pi}{3}$",
+    "$\\triangle\\mathrm{ABC}$ 넓이 $S_1$, $\\triangle\\mathrm{ACD}$ 넓이 $S_2$, $S_2=\\frac{5}{6}S_1$",
+    "$\\triangle\\mathrm{ACD}$ 외접원 반지름 $R$"
+   ],
+   "no": 13,
+   "points": 4,
+   "problem": "제시된 도형처럼 $\\overline{\\mathrm{AB}}=3$, $\\overline{\\mathrm{BC}}=\\sqrt{13}$, $\\overline{\\mathrm{AD}} \\times \\overline{\\mathrm{CD}}=9$, $\\angle\\mathrm{BAC}=\\frac{\\pi}{3}$인 사각형 $\\mathrm{ABCD}$가 주어진다. 삼각형 $\\mathrm{ABC}$와 삼각형 $\\mathrm{ACD}$의 넓이를 각각 $S_1$, $S_2$로, 삼각형 $\\mathrm{ACD}$의 외접원 반지름을 $R$로 둘 때, $S_2=\\frac{5}{6}S_1$이면 $\\frac{R}{\\sin(\\angle\\mathrm{ADC})}$의 값을 구하라.",
+   "topic": "사인법칙과 코사인법칙"
+  },
+  {
+   "answer": "①",
+   "choices": [
+    "$51$",
+    "$52$",
+    "$53$",
+    "$54$",
+    "$55$"
+   ],
+   "figure": "",
+   "key_conditions": [
+    "자연수 $a, b$",
+    "$x \\le 2$에서 $f(x)=2x^3-6x+1$, $x>2$에서 $f(x)=a(x-2)(x-b)+9$",
+    "$y=f(x)$와 $y=t$의 교점 개수 $g(t)$",
+    "$g(k)+\\lim_{t\\to k-}g(t)+\\lim_{t\\to k+}g(t)=9$인 실수 $k$가 유일"
+   ],
+   "no": 14,
+   "points": 4,
+   "problem": "자연수 $a, b$에 대해 구간별로 정의된 함수 $f(x)=\\begin{cases} 2x^3-6x+1 & (x \\le 2) \\\\ a(x-2)(x-b)+9 & (x > 2) \\end{cases}$가 있다. 실수 $t$마다 그래프 $y=f(x)$와 직선 $y=t$의 교점의 개수를 $g(t)$로 정의할 때, 방정식 $g(k)+\\lim_{t \\to k-}g(t)+\\lim_{t \\to k+}g(t)=9$의 실근 $k$가 오직 하나뿐이게 만드는 자연수 순서쌍 $(a,b)$ 가운데 $a+b$의 최댓값을 구하라.",
+   "topic": "도함수의 활용과 함수의 극한"
+  },
+  {
+   "answer": "③",
+   "choices": [
+    "$139$",
+    "$146$",
+    "$153$",
+    "$160$",
+    "$167$"
+   ],
+   "figure": "",
+   "key_conditions": [
+    "$a_1 \\in \\mathbb{N}$",
+    "$a_n$이 홀수면 $a_{n+1}=2^{a_n}$, 짝수면 $a_{n+1}=\\frac{1}{2}a_n$",
+    "$a_6 + a_7 = 3$"
+   ],
+   "no": 15,
+   "points": 4,
+   "problem": "첫째항 $a_1$이 자연수이고 모든 자연수 $n$에서 점화식 $a_{n+1}=\\begin{cases} 2^{a_n} & (a_n\\text{이 홀수}) \\\\ \\frac{1}{2}a_n & (a_n\\text{이 짝수}) \\end{cases}$를 따르는 수열 $\\{a_n\\}$이 있다. $a_6 + a_7 = 3$이 성립하게 하는 가능한 모든 $a_1$의 합을 구하라.",
+   "topic": "수열의 귀납적 정의"
+  },
+  {
+   "answer": "2",
+   "choices": [],
+   "figure": "",
+   "key_conditions": [
+    "$3^{x-8}=\\left(\\frac{1}{27}\\right)^x$"
+   ],
+   "no": 16,
+   "points": 3,
+   "problem": "지수방정식 $3^{x-8}=\\left(\\frac{1}{27}\\right)^x$의 실수해 $x$를 구하라.",
+   "topic": "지수방정식"
+  },
+  {
+   "answer": "8",
+   "choices": [],
+   "figure": "",
+   "key_conditions": [
+    "$f(x)=(x+1)(x^2+3)$"
+   ],
+   "no": 17,
+   "points": 3,
+   "problem": "곱으로 표현된 함수 $f(x)=(x+1)(x^2+3)$에서 미분계수 $f'(1)$을 구하라.",
+   "topic": "미분법"
+  },
+  {
+   "answer": "9",
+   "choices": [],
+   "figure": "",
+   "key_conditions": [
+    "$\\sum_{k=1}^{10} a_k = \\sum_{k=1}^{10}(2b_k-1)$",
+    "$\\sum_{k=1}^{10}(3a_k+b_k)=33$"
+   ],
+   "no": 18,
+   "points": 3,
+   "problem": "두 수열 $\\{a_n\\}$, $\\{b_n\\}$이 관계식 $\\sum_{k=1}^{10} a_k = \\sum_{k=1}^{10}(2b_k-1)$과 $\\sum_{k=1}^{10}(3a_k+b_k)=33$을 만족할 때, $\\sum_{k=1}^{10} b_k$를 구하라.",
+   "topic": "수열의 합"
+  },
+  {
+   "answer": "32",
+   "choices": [],
+   "figure": "",
+   "key_conditions": [
+    "$f(x)=\\sin\\frac{\\pi}{4}x$",
+    "$0<x<16$인 자연수 $x$",
+    "$f(2+x)f(2-x)<\\frac{1}{4}$"
+   ],
+   "no": 19,
+   "points": 3,
+   "problem": "함수 $f(x)=\\sin\\frac{\\pi}{4}x$에 대해 범위 $0<x<16$ 안에서 부등식 $f(2+x)f(2-x)<\\frac{1}{4}$을 성립시키는 자연수 $x$를 모두 더한 값을 구하라.",
+   "topic": "삼각함수의 성질과 부등식"
+  },
+  {
+   "answer": "25",
+   "choices": [],
+   "figure": "",
+   "key_conditions": [
+    "$a>\\sqrt{2}$, $f(x)=-x^3+ax^2+2x$",
+    "원점 $\\mathrm{O}(0,0)$에서의 접선과 곡선의 다른 교점 $\\mathrm{A}$",
+    "점 $\\mathrm{A}$에서의 접선과 $x$축의 교점 $\\mathrm{B}$",
+    "점 $\\mathrm{A}$가 선분 $\\mathrm{OB}$를 지름으로 하는 원 위의 점 ($\\angle\\mathrm{OAB}=\\frac{\\pi}{2}$)"
+   ],
+   "no": 20,
+   "points": 4,
+   "problem": "$a>\\sqrt{2}$인 실수 $a$로 정해지는 삼차함수 $f(x)=-x^3+ax^2+2x$가 있다. 그래프 $y=f(x)$ 위의 원점 $\\mathrm{O}(0,0)$에서 그은 접선이 이 곡선과 다시 만나는 점을 $\\mathrm{A}$라 두고, 점 $\\mathrm{A}$에서 이 곡선에 그은 접선이 $x$축과 만나는 교점을 $\\mathrm{B}$라 둔다. 선분 $\\mathrm{OB}$를 지름으로 삼는 원 위에 점 $\\mathrm{A}$가 놓일 때, 두 선분 길이의 곱 $\\overline{\\mathrm{OA}} \\times \\overline{\\mathrm{AB}}$를 구하라.",
+   "topic": "접선의 방정식"
+  },
+  {
+   "answer": "10",
+   "choices": [],
+   "figure": "",
+   "key_conditions": [
+    "양수 $a$, 정의역 $x \\ge -1$",
+    "$-1 \\le x < 6$에서 $f(x)=-x^2+6x$, $x \\ge 6$에서 $f(x)=a\\log_4(x-5)$",
+    "$t \\ge 0$에서 $g(t)=\\max_{x \\in [t-1,t+1]} f(x)$",
+    "$[0,\\infty)$에서 $g(t)$의 최솟값이 $5$"
+   ],
+   "no": 21,
+   "points": 4,
+   "problem": "양의 실수 $a$에 대해 $x \\ge -1$에서 $f(x)=\\begin{cases} -x^2+6x & (-1 \\le x < 6) \\\\ a\\log_4(x-5) & (x \\ge 6) \\end{cases}$로 정의된 함수가 있다. $t \\ge 0$인 실수 $t$마다 닫힌구간 $[t-1,t+1]$ 위에서 $f(x)$가 취하는 최댓값을 $g(t)$로 놓을 때, 구간 $[0,\\infty)$에서 $g(t)$의 최솟값이 $5$가 되게 하는 양수 $a$의 최솟값을 구하라.",
+   "topic": "로그함수와 함수의 최대·최소"
+  },
+  {
+   "answer": "483",
+   "choices": [],
+   "figure": "",
+   "key_conditions": [
+    "최고차항 계수가 $1$인 삼차함수 $f(x)$",
+    "$f(k-1)f(k+1)<0$인 정수 $k$가 존재하지 않음",
+    "$f'\\left(-\\frac{1}{4}\\right)=-\\frac{1}{4}$, $f'\\left(\\frac{1}{4}\\right)<0$"
+   ],
+   "no": 22,
+   "points": 4,
+   "problem": "최고차항의 계수가 $1$인 삼차함수 $f(x)$가 다음 성질을 따른다: 부등식 $f(k-1)f(k+1)<0$을 만족하는 정수 $k$는 존재하지 않는다. 여기에 $f'\\left(-\\frac{1}{4}\\right)=-\\frac{1}{4}$과 $f'\\left(\\frac{1}{4}\\right)<0$이 성립할 때, 함숫값 $f(8)$을 구하라.",
+   "topic": "도함수의 활용과 함수 추론"
+  }
+ ]
+}

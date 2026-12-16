@@ -1,0 +1,399 @@
+{
+ "year": 2025,
+ "form": "홀수형",
+ "review_rounds": 1,
+ "questions": [
+  {
+   "answer": "⑤",
+   "choices": [
+    "$1$",
+    "$2$",
+    "$3$",
+    "$4$",
+    "$5$"
+   ],
+   "figure": "",
+   "key_conditions": [
+    "$\\sqrt[3]{5} \\times 25^{\\frac{1}{3}}$의 값 계산"
+   ],
+   "no": 1,
+   "points": 2,
+   "problem": "$\\sqrt[3]{5} \\times 25^{\\frac{1}{3}}$의 값은?",
+   "topic": "지수와 로그"
+  },
+  {
+   "answer": "④",
+   "choices": [
+    "$1$",
+    "$2$",
+    "$3$",
+    "$4$",
+    "$5$"
+   ],
+   "figure": "",
+   "key_conditions": [
+    "$f(x) = x^3 - 8x + 7$",
+    "$\\lim_{h \\to 0} \\frac{f(2+h)-f(2)}{h}$의 값 계산"
+   ],
+   "no": 2,
+   "points": 2,
+   "problem": "함수 $f(x) = x^3 - 8x + 7$에 대하여 $\\lim_{h \\to 0} \\frac{f(2+h)-f(2)}{h}$의 값은?",
+   "topic": "미분계수와 도함수"
+  },
+  {
+   "answer": "⑤",
+   "choices": [
+    "$1$",
+    "$2$",
+    "$3$",
+    "$4$",
+    "$5$"
+   ],
+   "figure": "",
+   "key_conditions": [
+    "등비수열 $\\{a_n\\}$의 첫째항과 공비가 모두 양수 $k$",
+    "$\\frac{a_4}{a_2} + \\frac{a_2}{a_1} = 30$"
+   ],
+   "no": 3,
+   "points": 3,
+   "problem": "첫째항과 공비가 모두 양수 $k$인 등비수열 $\\{a_n\\}$이 $\\frac{a_4}{a_2} + \\frac{a_2}{a_1} = 30$을 만족시킬 때, $k$의 값은?",
+   "topic": "등차수열과 등비수열"
+  },
+  {
+   "answer": "②",
+   "choices": [
+    "$6$",
+    "$7$",
+    "$8$",
+    "$9$",
+    "$10$"
+   ],
+   "figure": "",
+   "key_conditions": [
+    "$f(x) = \\begin{cases} 5x+a & (x < -2) \\\\ x^2 - a & (x \\ge -2) \\end{cases}$",
+    "$f(x)$가 실수 전체의 집합에서 연속"
+   ],
+   "no": 4,
+   "points": 3,
+   "problem": "함수 $f(x) = \\begin{cases} 5x+a & (x < -2) \\\\ x^2 - a & (x \\ge -2) \\end{cases}$가 실수 전체의 집합에서 연속일 때, 상수 $a$의 값은?",
+   "topic": "함수의 연속"
+  },
+  {
+   "answer": "④",
+   "choices": [
+    "$8$",
+    "$10$",
+    "$12$",
+    "$14$",
+    "$16$"
+   ],
+   "figure": "",
+   "key_conditions": [
+    "$f(x) = (x^2+1)(3x^2-x)$",
+    "$f'(1)$의 값 계산"
+   ],
+   "no": 5,
+   "points": 3,
+   "problem": "함수 $f(x) = (x^2+1)(3x^2-x)$에 대하여 $f'(1)$의 값은?",
+   "topic": "미분계수와 도함수"
+  },
+  {
+   "answer": "⑤",
+   "choices": [
+    "$-5$",
+    "$-\\sqrt{5}$",
+    "$0$",
+    "$\\sqrt{5}$",
+    "$5$"
+   ],
+   "figure": "",
+   "key_conditions": [
+    "$\\cos\\left(\\frac{\\pi}{2}+\\theta\\right) = -\\frac{1}{5}$",
+    "$\\frac{\\sin\\theta}{1-\\cos^2\\theta}$의 값 계산"
+   ],
+   "no": 6,
+   "points": 3,
+   "problem": "$\\cos\\left(\\frac{\\pi}{2}+\\theta\\right) = -\\frac{1}{5}$일 때, $\\frac{\\sin\\theta}{1-\\cos^2\\theta}$의 값은?",
+   "topic": "삼각함수"
+  },
+  {
+   "answer": "③",
+   "choices": [
+    "$7$",
+    "$9$",
+    "$11$",
+    "$13$",
+    "$15$"
+   ],
+   "figure": "",
+   "key_conditions": [
+    "다항함수 $f(x)$",
+    "모든 실수 $x$에 대하여 $\\int_{0}^{x} f(t)\\,dt = 3x^3 + 2x$"
+   ],
+   "no": 7,
+   "points": 3,
+   "problem": "다항함수 $f(x)$가 모든 실수 $x$에 대하여 $\\int_{0}^{x} f(t)\\,dt = 3x^3 + 2x$를 만족시킬 때, $f(1)$의 값은?",
+   "topic": "정적분"
+  },
+  {
+   "answer": "①",
+   "choices": [
+    "$1$",
+    "$2$",
+    "$3$",
+    "$4$",
+    "$5$"
+   ],
+   "figure": "",
+   "key_conditions": [
+    "$a = 2\\log\\frac{1}{\\sqrt{10}} + \\log_2 20$",
+    "$b = \\log 2$",
+    "$a \\times b$의 값 계산"
+   ],
+   "no": 8,
+   "points": 3,
+   "problem": "두 실수 $a = 2\\log\\frac{1}{\\sqrt{10}} + \\log_2 20$, $b = \\log 2$에 대하여 $a \\times b$의 값은?",
+   "topic": "지수와 로그"
+  },
+  {
+   "answer": "④",
+   "choices": [
+    "$16$",
+    "$14$",
+    "$12$",
+    "$10$",
+    "$8$"
+   ],
+   "figure": "",
+   "key_conditions": [
+    "$f(x) = 3x^2 - 16x - 20$",
+    "$\\int_{-2}^{a} f(x)\\,dx = \\int_{-2}^{0} f(x)\\,dx$",
+    "$a > 0$"
+   ],
+   "no": 9,
+   "points": 4,
+   "problem": "함수 $f(x) = 3x^2 - 16x - 20$에 대하여 $\\int_{-2}^{a} f(x)\\,dx = \\int_{-2}^{0} f(x)\\,dx$일 때, 양수 $a$의 값은?",
+   "topic": "정적분"
+  },
+  {
+   "answer": "③",
+   "choices": [
+    "$12$",
+    "$14$",
+    "$16$",
+    "$18$",
+    "$20$"
+   ],
+   "figure": "",
+   "key_conditions": [
+    "닫힌구간 $[0, 2\\pi]$에서 정의된 $f(x) = a\\cos bx + 3$",
+    "$x = \\frac{\\pi}{3}$에서 최댓값 $13$",
+    "$a, b$는 자연수",
+    "$a+b$의 최솟값"
+   ],
+   "no": 10,
+   "points": 4,
+   "problem": "닫힌구간 $[0, 2\\pi]$에서 정의된 함수 $f(x) = a\\cos bx + 3$이 $x = \\frac{\\pi}{3}$에서 최댓값 $13$을 갖도록 하는 두 자연수 $a, b$의 순서쌍 $(a, b)$에 대하여 $a+b$의 최솟값은?",
+   "topic": "삼각함수"
+  },
+  {
+   "answer": "②",
+   "choices": [
+    "$6$",
+    "$9$",
+    "$12$",
+    "$15$",
+    "$18$"
+   ],
+   "figure": "",
+   "key_conditions": [
+    "시각 $t=0$에 출발, $t \\ge 0$에서의 위치 $x = t^3 - \\frac{3}{2}t^2 - 6t$",
+    "출발 후 운동 방향이 바뀌는 시각에서의 가속도"
+   ],
+   "no": 11,
+   "points": 4,
+   "problem": "시각 $t=0$일 때 출발하여 수직선 위를 움직이는 점 $\\mathrm{P}$의 시각 $t(t \\ge 0)$에서의 위치 $x$가 $x = t^3 - \\frac{3}{2}t^2 - 6t$이다. 출발한 후 점 $\\mathrm{P}$의 운동 방향이 바뀌는 시각에서의 점 $\\mathrm{P}$의 가속도는?",
+   "topic": "도함수의 활용"
+  },
+  {
+   "answer": "①",
+   "choices": [
+    "$120$",
+    "$125$",
+    "$130$",
+    "$135$",
+    "$140$"
+   ],
+   "figure": "",
+   "key_conditions": [
+    "$a_1 = 2$인 수열 $\\{a_n\\}$과 $b_1 = 2$인 등차수열 $\\{b_n\\}$",
+    "모든 자연수 $n$에 대하여 $\\sum_{k=1}^{n} \\frac{a_k}{b_{k+1}} = \\frac{1}{2}n^2$",
+    "$\\sum_{k=1}^{5} a_k$의 값 계산"
+   ],
+   "no": 12,
+   "points": 4,
+   "problem": "$a_1 = 2$인 수열 $\\{a_n\\}$과 $b_1 = 2$인 등차수열 $\\{b_n\\}$이 모든 자연수 $n$에 대하여 $\\sum_{k=1}^{n} \\frac{a_k}{b_{k+1}} = \\frac{1}{2}n^2$을 만족시킬 때, $\\sum_{k=1}^{5} a_k$의 값은?",
+   "topic": "수열의 합"
+  },
+  {
+   "answer": "⑤",
+   "choices": [
+    "$\\frac{37}{4}$",
+    "$\\frac{39}{4}$",
+    "$\\frac{41}{4}$",
+    "$\\frac{43}{4}$",
+    "$\\frac{45}{4}$"
+   ],
+   "figure": "좌표평면에 원점 $\\mathrm{O}$, $x$축, $y$축이 그려져 있다. 삼차함수 곡선 $y=f(x)$는 제2사분면에서 극댓값을 가진 뒤 감소하며 양의 $y$축을 지나고, 제1사분면에서 양의 $x$축과 두 번 만나며 그 사이에서 $x$축 아래쪽에 극솟값을 가진 뒤 가파르게 증가한다. $x$축 위에 $3$이 표시되어 있고, 그 위쪽 곡선 $y=f(x)$ 위의 점이 $\\mathrm{P}$이다. 원점 $\\mathrm{O}$와 점 $\\mathrm{P}$를 잇는 선분 $\\mathrm{OP}$가 제1사분면에서 곡선 $y=f(x)$와 만나는 점(단, $\\mathrm{P}$가 아닌 점)이 $\\mathrm{Q}$이다. 곡선 $y=f(x)$, $y$축, 선분 $\\mathrm{OQ}$로 둘러싸인 영역이 색칠되어 $A$로 표시되어 있고, 선분 $\\mathrm{PQ}$ 아래쪽과 곡선 $y=f(x)$ 위쪽으로 둘러싸인 영역($x$축 아래 극솟값 부근 포함)이 색칠되어 $B$로 표시되어 있다.",
+   "key_conditions": [
+    "최고차항의 계수가 $1$인 삼차함수 $f(x)$",
+    "$f(1) = f(2) = 0$, $f'(0) = -7$",
+    "원점 $\\mathrm{O}$와 $\\mathrm{P}(3, f(3))$을 잇는 선분 $\\mathrm{OP}$와 곡선 $y=f(x)$의 교점 $\\mathrm{Q}(\\neq \\mathrm{P})$",
+    "$y=f(x)$, $y$축, 선분 $\\mathrm{OQ}$로 둘러싸인 넓이 $A$와 $y=f(x)$, 선분 $\\mathrm{PQ}$로 둘러싸인 넓이 $B$에 대하여 $B-A$의 값"
+   ],
+   "no": 13,
+   "points": 4,
+   "problem": "최고차항의 계수가 $1$인 삼차함수 $f(x)$가 $f(1) = f(2) = 0$, $f'(0) = -7$을 만족시킨다. 원점 $\\mathrm{O}$와 점 $\\mathrm{P}(3, f(3))$에 대하여 선분 $\\mathrm{OP}$가 곡선 $y=f(x)$와 만나는 점 중 $\\mathrm{P}$가 아닌 점을 $\\mathrm{Q}$라 하자. 곡선 $y=f(x)$와 $y$축 및 선분 $\\mathrm{OQ}$로 둘러싸인 부분의 넓이를 $A$, 곡선 $y=f(x)$와 선분 $\\mathrm{PQ}$로 둘러싸인 부분의 넓이를 $B$라 할 때, $B-A$의 값은?",
+   "topic": "정적분의 활용"
+  },
+  {
+   "answer": "④",
+   "choices": [
+    "$18+15\\sqrt{3}$",
+    "$24+20\\sqrt{3}$",
+    "$30+25\\sqrt{3}$",
+    "$36+30\\sqrt{3}$",
+    "$42+35\\sqrt{3}$"
+   ],
+   "figure": "밑변 $\\mathrm{BC}$가 수평으로 놓이고 꼭짓점 $\\mathrm{A}$가 위쪽에 있으며 $\\overline{\\mathrm{AB}} < \\overline{\\mathrm{AC}}$인 삼각형 $\\mathrm{ABC}$가 그려져 있다. 점 $\\mathrm{A}$를 중심으로 하는 원 $O$가 그려져 있으며, 원 $O$는 선분 $\\mathrm{AB}$ 위의 점 $\\mathrm{D}$(점 $\\mathrm{B}$ 쪽에 더 가깝게 위치)와 선분 $\\mathrm{AC}$ 위의 점 $\\mathrm{E}$(점 $\\mathrm{A}$ 쪽에 더 가깝게 위치)를 지나고 선분 $\\mathrm{BC}$와는 만나지 않는다. 선분 $\\mathrm{DE}$가 그어져 삼각형 $\\mathrm{ADE}$를 이루며, 원 $O$의 오른쪽 위 호 바깥에 $O$가 표시되어 있다.",
+   "key_conditions": [
+    "선분 $\\mathrm{AB}$ 위의 점 $\\mathrm{D}$에 대해 $\\overline{\\mathrm{AD}}:\\overline{\\mathrm{DB}} = 3:2$",
+    "점 $\\mathrm{A}$가 중심이고 $\\mathrm{D}$를 지나는 원 $O$와 선분 $\\mathrm{AC}$의 교점 $\\mathrm{E}$",
+    "$\\sin A : \\sin C = 8 : 5$, $\\triangle \\mathrm{ADE} : \\triangle \\mathrm{ABC} = 9 : 35$",
+    "삼각형 $\\mathrm{ABC}$의 외접원의 반지름의 길이가 $7$, $\\overline{\\mathrm{AB}} < \\overline{\\mathrm{AC}}$",
+    "원 $O$ 위의 점 $\\mathrm{P}$에 대한 삼각형 $\\mathrm{PBC}$ 넓이의 최댓값"
+   ],
+   "no": 14,
+   "points": 4,
+   "problem": "그림과 같이 삼각형 $\\mathrm{ABC}$에서 선분 $\\mathrm{AB}$ 위에 $\\overline{\\mathrm{AD}}:\\overline{\\mathrm{DB}} = 3:2$인 점 $\\mathrm{D}$를 잡고, 점 $\\mathrm{A}$를 중심으로 하고 점 $\\mathrm{D}$를 지나는 원을 $O$, 원 $O$와 선분 $\\mathrm{AC}$가 만나는 점을 $\\mathrm{E}$라 하자. $\\sin A : \\sin C = 8 : 5$이고, 삼각형 $\\mathrm{ADE}$와 삼각형 $\\mathrm{ABC}$의 넓이의 비가 $9 : 35$이다. 삼각형 $\\mathrm{ABC}$의 외접원의 반지름의 길이가 $7$일 때, 원 $O$ 위의 점 $\\mathrm{P}$에 대하여 삼각형 $\\mathrm{PBC}$의 넓이의 최댓값은? (단, $\\overline{\\mathrm{AB}} < \\overline{\\mathrm{AC}}$)",
+   "topic": "삼각함수의 활용"
+  },
+  {
+   "answer": "②",
+   "choices": [
+    "$30$",
+    "$32$",
+    "$34$",
+    "$36$",
+    "$38$"
+   ],
+   "figure": "",
+   "key_conditions": [
+    "상수 $a(a \\neq 3\\sqrt{5})$와 최고차항의 계수가 음수인 이차함수 $f(x)$",
+    "$g(x) = \\begin{cases} x^3 + ax^2 + 15x + 7 & (x \\le 0) \\\\ f(x) & (x > 0) \\end{cases}$",
+    "(가) $g(x)$는 실수 전체의 집합에서 미분가능",
+    "(나) $g'(x) \\times g'(x-4) = 0$의 서로 다른 실근의 개수는 $4$"
+   ],
+   "no": 15,
+   "points": 4,
+   "problem": "상수 $a(a \\neq 3\\sqrt{5})$와 최고차항의 계수가 음수인 이차함수 $f(x)$에 대하여 함수 $g(x) = \\begin{cases} x^3 + ax^2 + 15x + 7 & (x \\le 0) \\\\ f(x) & (x > 0) \\end{cases}$이 다음 조건을 만족시킨다.\n(가) 함수 $g(x)$는 실수 전체의 집합에서 미분가능하다.\n(나) $x$에 대한 방정식 $g'(x) \\times g'(x-4) = 0$의 서로 다른 실근의 개수는 $4$이다.\n$g(-2) + g(2)$의 값은?",
+   "topic": "도함수의 활용"
+  },
+  {
+   "answer": "7",
+   "choices": [],
+   "figure": "",
+   "key_conditions": [
+    "$\\log_2(x-3) = \\log_4(3x-5)$",
+    "진수 조건 $x > 3$"
+   ],
+   "no": 16,
+   "points": 3,
+   "problem": "방정식 $\\log_2(x-3) = \\log_4(3x-5)$를 만족시키는 실수 $x$의 값을 구하시오.",
+   "topic": "지수함수와 로그함수"
+  },
+  {
+   "answer": "33",
+   "choices": [],
+   "figure": "",
+   "key_conditions": [
+    "다항함수 $f(x)$",
+    "$f'(x) = 9x^2 + 4x$, $f(1) = 6$"
+   ],
+   "no": 17,
+   "points": 3,
+   "problem": "다항함수 $f(x)$에 대하여 $f'(x) = 9x^2 + 4x$이고 $f(1) = 6$일 때, $f(2)$의 값을 구하시오.",
+   "topic": "부정적분"
+  },
+  {
+   "answer": "96",
+   "choices": [],
+   "figure": "",
+   "key_conditions": [
+    "모든 자연수 $n$에 대하여 $a_n + a_{n+4} = 12$",
+    "$\\sum_{n=1}^{16} a_n$의 값 계산"
+   ],
+   "no": 18,
+   "points": 3,
+   "problem": "수열 $\\{a_n\\}$이 모든 자연수 $n$에 대하여 $a_n + a_{n+4} = 12$를 만족시킬 때, $\\sum_{n=1}^{16} a_n$의 값을 구하시오.",
+   "topic": "수열의 합"
+  },
+  {
+   "answer": "41",
+   "choices": [],
+   "figure": "",
+   "key_conditions": [
+    "양수 $a$",
+    "$f(x) = 2x^3 - 3ax^2 - 12a^2 x$",
+    "$f(x)$의 극댓값이 $\\frac{7}{27}$"
+   ],
+   "no": 19,
+   "points": 3,
+   "problem": "양수 $a$에 대하여 함수 $f(x)$를 $f(x) = 2x^3 - 3ax^2 - 12a^2 x$라 하자. 함수 $f(x)$의 극댓값이 $\\frac{7}{27}$일 때, $f(3)$의 값을 구하시오.",
+   "topic": "도함수의 활용"
+  },
+  {
+   "answer": "36",
+   "choices": [],
+   "figure": "",
+   "key_conditions": [
+    "곡선 $y = \\left(\\frac{1}{5}\\right)^{x-3}$과 직선 $y=x$의 교점의 $x$좌표가 $k$",
+    "$x > k$인 모든 실수 $x$에 대하여 $f(x) = \\left(\\frac{1}{5}\\right)^{x-3}$이고 $f(f(x)) = 3x$",
+    "$f\\left(\\frac{1}{k^3 \\times 5^{3k}}\\right)$의 값 계산"
+   ],
+   "no": 20,
+   "points": 4,
+   "problem": "곡선 $y = \\left(\\frac{1}{5}\\right)^{x-3}$과 직선 $y=x$가 만나는 점의 $x$좌표를 $k$라 하자. 실수 전체의 집합에서 정의된 함수 $f(x)$가 다음 조건을 만족시킨다.\n$x > k$인 모든 실수 $x$에 대하여 $f(x) = \\left(\\frac{1}{5}\\right)^{x-3}$이고 $f(f(x)) = 3x$이다.\n$f\\left(\\frac{1}{k^3 \\times 5^{3k}}\\right)$의 값을 구하시오.",
+   "topic": "지수함수와 로그함수"
+  },
+  {
+   "answer": "16",
+   "choices": [],
+   "figure": "",
+   "key_conditions": [
+    "$f(x) = x^3 + ax^2 + bx + 4$, 두 정수 $a, b$",
+    "모든 실수 $\\alpha$에 대하여 $\\lim_{x \\to \\alpha} \\frac{f(2x+1)}{f(x)}$의 값이 존재",
+    "$f(1)$의 최댓값"
+   ],
+   "no": 21,
+   "points": 4,
+   "problem": "함수 $f(x) = x^3 + ax^2 + bx + 4$가 다음 조건을 만족시키도록 하는 두 정수 $a, b$에 대하여 $f(1)$의 최댓값을 구하시오.\n모든 실수 $\\alpha$에 대하여 $\\lim_{x \\to \\alpha} \\frac{f(2x+1)}{f(x)}$의 값이 존재한다.",
+   "topic": "함수의 극한"
+  },
+  {
+   "answer": "64",
+   "choices": [],
+   "figure": "",
+   "key_conditions": [
+    "모든 항이 정수인 수열 $\\{a_n\\}$",
+    "(가) $|a_n|$이 홀수이면 $a_{n+1} = a_n - 3$, $a_n = 0$ 또는 $|a_n|$이 짝수이면 $a_{n+1} = \\frac{1}{2}a_n$",
+    "(나) $|a_m| = |a_{m+2}|$인 자연수 $m$의 최솟값은 $3$",
+    "조건을 만족시키는 모든 수열 $\\{a_n\\}$에 대한 $|a_1|$의 값의 합"
+   ],
+   "no": 22,
+   "points": 4,
+   "problem": "모든 항이 정수이고 다음 조건을 만족시키는 모든 수열 $\\{a_n\\}$에 대하여 $|a_1|$의 값의 합을 구하시오.\n(가) 모든 자연수 $n$에 대하여 $a_{n+1} = \\begin{cases} a_n - 3 & (|a_n|\\text{이 홀수인 경우}) \\\\ \\frac{1}{2}a_n & (a_n = 0 \\text{ 또는 } |a_n|\\text{이 짝수인 경우}) \\end{cases}$이다.\n(나) $|a_m| = |a_{m+2}|$인 자연수 $m$의 최솟값은 $3$이다.",
+   "topic": "수학적 귀납법"
+  }
+ ]
+}

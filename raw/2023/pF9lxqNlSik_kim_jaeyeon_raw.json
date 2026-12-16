@@ -1,0 +1,8133 @@
+[{
+  "video_id": "pF9lxqNlSik",
+  "language": "Korean (auto-generated)",
+  "language_code": "ko",
+  "is_generated": true,
+  "is_translatable": false,
+  "translation_languages": [],
+  "total_seconds": 4378.89,
+  "timestamped": [
+    {
+      "text": "[음악]",
+      "start": 0.19,
+      "duration": 14.7
+    },
+    {
+      "text": "[박수]",
+      "start": 11,
+      "duration": 5.27
+    },
+    {
+      "text": "[음악]",
+      "start": 14.89,
+      "duration": 3.39
+    },
+    {
+      "text": "[박수]",
+      "start": 16.27,
+      "duration": 2.59
+    },
+    {
+      "text": "[음악]",
+      "start": 18.28,
+      "duration": 1.71
+    },
+    {
+      "text": "[박수]",
+      "start": 18.86,
+      "duration": 7.83
+    },
+    {
+      "text": "[음악]",
+      "start": 19.99,
+      "duration": 6.7
+    },
+    {
+      "text": "자 이번 시간 우리가 같이 풀어볼",
+      "start": 27.199,
+      "duration": 4.121
+    },
+    {
+      "text": "문제는",
+      "start": 30.42,
+      "duration": 2.52
+    },
+    {
+      "text": "드디어 대망의",
+      "start": 31.32,
+      "duration": 4.579
+    },
+    {
+      "text": "2023학년도 대학 수학능력시험",
+      "start": 32.94,
+      "duration": 6.439
+    },
+    {
+      "text": "수학 영역 문제가 되겠다 그래서",
+      "start": 35.899,
+      "duration": 6.581
+    },
+    {
+      "text": "이제이 수능이라는 것은 결국 우리의",
+      "start": 39.379,
+      "duration": 4.601
+    },
+    {
+      "text": "초중고의 마지막",
+      "start": 42.48,
+      "duration": 3.78
+    },
+    {
+      "text": "결실을 맺는 가장 중요한 시험이기",
+      "start": 43.98,
+      "duration": 3.02
+    },
+    {
+      "text": "때문에",
+      "start": 46.26,
+      "duration": 4.26
+    },
+    {
+      "text": "거두절미하고 1번부터 같이 살펴보도록",
+      "start": 47,
+      "duration": 5.879
+    },
+    {
+      "text": "할게",
+      "start": 50.52,
+      "duration": 2.359
+    },
+    {
+      "text": "1번 2의 루트 2 제곱 분의 4의",
+      "start": 55.28,
+      "duration": 7.299
+    },
+    {
+      "text": "2+루트 2 제곱의 값은 그래서",
+      "start": 59.66,
+      "duration": 5.2
+    },
+    {
+      "text": "간단한 지수 계산 문제이기 때문에",
+      "start": 62.579,
+      "duration": 2.881
+    },
+    {
+      "text": "먼저",
+      "start": 64.86,
+      "duration": 2.24
+    },
+    {
+      "text": "밑으로 되어 있는 부분을 정리해보면",
+      "start": 65.46,
+      "duration": 6.199
+    },
+    {
+      "text": "2에 2-루트 2 제곱이 되고이 값의",
+      "start": 67.1,
+      "duration": 8.559
+    },
+    {
+      "text": "2+루트 2 제곱이기 때문에",
+      "start": 71.659,
+      "duration": 8.261
+    },
+    {
+      "text": "지수끼리 곱하게 되면 2의 제곱해서",
+      "start": 75.659,
+      "duration": 6.541
+    },
+    {
+      "text": "계산하면 얼마가 되겠다",
+      "start": 79.92,
+      "duration": 4.08
+    },
+    {
+      "text": "4가 되겠다",
+      "start": 82.2,
+      "duration": 4.76
+    },
+    {
+      "text": "그러므로 1번의 정답은",
+      "start": 84,
+      "duration": 2.96
+    },
+    {
+      "text": "2번 리미트 x가 무한대로 갈 때 x",
+      "start": 94.74,
+      "duration": 4.559
+    },
+    {
+      "text": "+ 5분의",
+      "start": 98.159,
+      "duration": 4.021
+    },
+    {
+      "text": "루트 x 제곱 마이너스 2 + 3x의",
+      "start": 99.299,
+      "duration": 6.36
+    },
+    {
+      "text": "값은 자 우리가 흔히 보는 무한대분의",
+      "start": 102.18,
+      "duration": 6
+    },
+    {
+      "text": "무한대 극한값 계산이기 때문에",
+      "start": 105.659,
+      "duration": 4.201
+    },
+    {
+      "text": "결국 최고창에 계속 원래 이제",
+      "start": 108.18,
+      "duration": 4.38
+    },
+    {
+      "text": "정석대로 풀자면 분모 분자를",
+      "start": 109.86,
+      "duration": 5.1
+    },
+    {
+      "text": "x로 나눠야겠지만 우리는",
+      "start": 112.56,
+      "duration": 4.199
+    },
+    {
+      "text": "단순 계산으로 최고 차량의 개수만",
+      "start": 114.96,
+      "duration": 5.88
+    },
+    {
+      "text": "비교해도 된다는 걸 알고 있다 그래서",
+      "start": 116.759,
+      "duration": 6.18
+    },
+    {
+      "text": "분모 분자 모두 최고창을 1차라고 볼",
+      "start": 120.84,
+      "duration": 3.18
+    },
+    {
+      "text": "수 있기 때문에",
+      "start": 122.939,
+      "duration": 3
+    },
+    {
+      "text": "분모 일창의 개수 1",
+      "start": 124.02,
+      "duration": 3.599
+    },
+    {
+      "text": "분자 1차항의 계수",
+      "start": 125.939,
+      "duration": 3.6
+    },
+    {
+      "text": "물론 루트 안에 있지만 루트 1이기",
+      "start": 127.619,
+      "duration": 3.181
+    },
+    {
+      "text": "때문에",
+      "start": 129.539,
+      "duration": 4.141
+    },
+    {
+      "text": "루트 1 + 3 그래서 계산하면",
+      "start": 130.8,
+      "duration": 4.2
+    },
+    {
+      "text": "얼마다",
+      "start": 133.68,
+      "duration": 3.6
+    },
+    {
+      "text": "4가 되겠다",
+      "start": 135,
+      "duration": 5.48
+    },
+    {
+      "text": "그러므로 이번에 정답은",
+      "start": 137.28,
+      "duration": 3.2
+    },
+    {
+      "text": "4",
+      "start": 141.959,
+      "duration": 2
+    },
+    {
+      "text": "이름을 알 수 있다",
+      "start": 199.92,
+      "duration": 3.599
+    },
+    {
+      "text": "그런데 문제에서",
+      "start": 201.36,
+      "duration": 3.78
+    },
+    {
+      "text": "공비가",
+      "start": 203.519,
+      "duration": 4.021
+    },
+    {
+      "text": "양수인 등비수열이라고 했기 때문에",
+      "start": 205.14,
+      "duration": 4.76
+    },
+    {
+      "text": "결국 공비알은 얼마가 되겠다",
+      "start": 207.54,
+      "duration": 5.82
+    },
+    {
+      "text": "2분의 1이 되겠다 그럼 이제 우리는",
+      "start": 209.9,
+      "duration": 5.68
+    },
+    {
+      "text": "공비가 1/2인 걸 알았기 때문에",
+      "start": 213.36,
+      "duration": 4.68
+    },
+    {
+      "text": "이걸 이용해서 첫 번째",
+      "start": 215.58,
+      "duration": 3.54
+    },
+    {
+      "text": "A2 +",
+      "start": 218.04,
+      "duration": 3
+    },
+    {
+      "text": "a4를",
+      "start": 219.12,
+      "duration": 4.92
+    },
+    {
+      "text": "간단히 나타내보면 결국 2분의 1 a",
+      "start": 221.04,
+      "duration": 3.619
+    },
+    {
+      "text": "+",
+      "start": 224.04,
+      "duration": 3.6
+    },
+    {
+      "text": "1/2의 세제곱 즉 8분의 1",
+      "start": 224.659,
+      "duration": 4.3
+    },
+    {
+      "text": "a 그래서",
+      "start": 227.64,
+      "duration": 2.7
+    },
+    {
+      "text": "8분의 5",
+      "start": 228.959,
+      "duration": 2.401
+    },
+    {
+      "text": "a가",
+      "start": 230.34,
+      "duration": 2.94
+    },
+    {
+      "text": "30이라는 말이기 때문에",
+      "start": 231.36,
+      "duration": 3.659
+    },
+    {
+      "text": "결국 우리가 구하고자 하는 첫 번째",
+      "start": 233.28,
+      "duration": 3.179
+    },
+    {
+      "text": "항인 a는",
+      "start": 235.019,
+      "duration": 3.921
+    },
+    {
+      "text": "얼마가 되겠다",
+      "start": 236.459,
+      "duration": 2.481
+    },
+    {
+      "text": "8 그래서",
+      "start": 239.58,
+      "duration": 5.48
+    },
+    {
+      "text": "3번의 정답은",
+      "start": 241.7,
+      "duration": 3.36
+    },
+    {
+      "text": "1번",
+      "start": 245.519,
+      "duration": 2.78
+    },
+    {
+      "text": "4번",
+      "start": 253.2,
+      "duration": 3.9
+    },
+    {
+      "text": "다음 fx에 대하여 함수 gx를",
+      "start": 253.98,
+      "duration": 5.7
+    },
+    {
+      "text": "gx는 x제곱 fx라 하자",
+      "start": 257.1,
+      "duration": 5.34
+    },
+    {
+      "text": "f2가 1 f'2가 3일 때",
+      "start": 259.68,
+      "duration": 6.239
+    },
+    {
+      "text": "g프라임 이해 값은 그래서 이제",
+      "start": 262.44,
+      "duration": 5.52
+    },
+    {
+      "text": "gx가 x 제곱과 fx의 곱으로",
+      "start": 265.919,
+      "duration": 4.261
+    },
+    {
+      "text": "주어졌기 때문에",
+      "start": 267.96,
+      "duration": 3.84
+    },
+    {
+      "text": "곱미분을 이용하게 되면",
+      "start": 270.18,
+      "duration": 2.82
+    },
+    {
+      "text": "g프라임 x는",
+      "start": 271.8,
+      "duration": 2.399
+    },
+    {
+      "text": "앞에 거 미분하고",
+      "start": 273,
+      "duration": 3
+    },
+    {
+      "text": "뒤에는 그냥 쓰고",
+      "start": 274.199,
+      "duration": 4.141
+    },
+    {
+      "text": "+ 이번에는 앞에 거 그냥 쓰고",
+      "start": 276,
+      "duration": 3.74
+    },
+    {
+      "text": "뒤에꺼 미분하고",
+      "start": 278.34,
+      "duration": 3.06
+    },
+    {
+      "text": "그랬을 때",
+      "start": 279.74,
+      "duration": 4.6
+    },
+    {
+      "text": "g프라임 e라는 것은",
+      "start": 281.4,
+      "duration": 4.44
+    },
+    {
+      "text": "4f22",
+      "start": 284.34,
+      "duration": 2.639
+    },
+    {
+      "text": "+",
+      "start": 285.84,
+      "duration": 4.44
+    },
+    {
+      "text": "4f 프라임 2인데 이때 fe랑",
+      "start": 286.979,
+      "duration": 6.181
+    },
+    {
+      "text": "f'2가 주어졌으므로 대입을 해보게",
+      "start": 290.28,
+      "duration": 4.02
+    },
+    {
+      "text": "되면",
+      "start": 293.16,
+      "duration": 5.28
+    },
+    {
+      "text": "간단하게 16인 걸 알 수 있다",
+      "start": 294.3,
+      "duration": 7.7
+    },
+    {
+      "text": "그래서 4번의 정답은",
+      "start": 298.44,
+      "duration": 3.56
+    },
+    {
+      "text": "3번",
+      "start": 302.759,
+      "duration": 2.72
+    },
+    {
+      "text": "5번",
+      "start": 313.44,
+      "duration": 3
+    },
+    {
+      "text": "탄젠트 세타가 0보다 작고 코사인",
+      "start": 314.22,
+      "duration": 4.5
+    },
+    {
+      "text": "2분의 파이 더하기 세타가",
+      "start": 316.44,
+      "duration": 4.92
+    },
+    {
+      "text": "5분의 루트 5일 때 코사인 세타의",
+      "start": 318.72,
+      "duration": 6.72
+    },
+    {
+      "text": "값은 자 지금 코사인 2분의 파이",
+      "start": 321.36,
+      "duration": 6.54
+    },
+    {
+      "text": "더하기 세타는",
+      "start": 325.44,
+      "duration": 3.96
+    },
+    {
+      "text": "간단히 나타내보면",
+      "start": 327.9,
+      "duration": 5.22
+    },
+    {
+      "text": "-사인 세타이기 때문에이 값이",
+      "start": 329.4,
+      "duration": 8.4
+    },
+    {
+      "text": "5분의 루트 5라는 것은 사인 세타가",
+      "start": 333.12,
+      "duration": 5.639
+    },
+    {
+      "text": "-",
+      "start": 337.8,
+      "duration": 4.2
+    },
+    {
+      "text": "5분의 루트 5라는 것이 되고 지금",
+      "start": 338.759,
+      "duration": 5.041
+    },
+    {
+      "text": "탄젠트 세타가",
+      "start": 342,
+      "duration": 3.24
+    },
+    {
+      "text": "0보다",
+      "start": 343.8,
+      "duration": 2.82
+    },
+    {
+      "text": "작다고 했는데",
+      "start": 345.24,
+      "duration": 3.239
+    },
+    {
+      "text": "탄젠트 세타가 코사인 분의 사인인데",
+      "start": 346.62,
+      "duration": 4.2
+    },
+    {
+      "text": "사인도 음수이기 때문에",
+      "start": 348.479,
+      "duration": 5.22
+    },
+    {
+      "text": "결국 우린 이걸 통해서 코사인 스타는",
+      "start": 350.82,
+      "duration": 4.52
+    },
+    {
+      "text": "0보다 큰 양수인 걸 알 수 있다",
+      "start": 353.699,
+      "duration": 6
+    },
+    {
+      "text": "그리고 이때 사인적으로 더하기 코사인",
+      "start": 355.34,
+      "duration": 6.04
+    },
+    {
+      "text": "제곱이 1인 걸 이용해서",
+      "start": 359.699,
+      "duration": 3.72
+    },
+    {
+      "text": "코사인 세타를 계산해 보면",
+      "start": 361.38,
+      "duration": 3.539
+    },
+    {
+      "text": "결국 우리가 구하고자 하는 코사인",
+      "start": 363.419,
+      "duration": 3.181
+    },
+    {
+      "text": "세타는 얼마",
+      "start": 364.919,
+      "duration": 4.641
+    },
+    {
+      "text": "5분의 2루트",
+      "start": 366.6,
+      "duration": 2.96
+    },
+    {
+      "text": "그래서 5번의 정답은",
+      "start": 369.84,
+      "duration": 3.62
+    },
+    {
+      "text": "5",
+      "start": 375.12,
+      "duration": 2
+    },
+    {
+      "text": "6번",
+      "start": 382.199,
+      "duration": 5.041
+    },
+    {
+      "text": "함수 fx는 2x³ - 9x² +",
+      "start": 383.4,
+      "duration": 6.66
+    },
+    {
+      "text": "ax + 5는",
+      "start": 387.24,
+      "duration": 6.179
+    },
+    {
+      "text": "x=1에서 극대이고 x의 컬 b에서",
+      "start": 390.06,
+      "duration": 4.46
+    },
+    {
+      "text": "극소이다",
+      "start": 393.419,
+      "duration": 4.081
+    },
+    {
+      "text": "a+b의 값은 그래서 그때",
+      "start": 394.52,
+      "duration": 5.26
+    },
+    {
+      "text": "극소이니까이 3차 함수가 극대 극소인",
+      "start": 397.5,
+      "duration": 4.28
+    },
+    {
+      "text": "점에서는 미분계수가 0이기 때문에",
+      "start": 399.78,
+      "duration": 4.08
+    },
+    {
+      "text": "미분을 해보면",
+      "start": 401.78,
+      "duration": 4.3
+    },
+    {
+      "text": "f'x는",
+      "start": 403.86,
+      "duration": 5.279
+    },
+    {
+      "text": "6x의 제곱 마이너스 18x",
+      "start": 406.08,
+      "duration": 3.72
+    },
+    {
+      "text": "+",
+      "start": 409.139,
+      "duration": 3.301
+    },
+    {
+      "text": "a가 되고 이때 XD 코 1에서",
+      "start": 409.8,
+      "duration": 3.78
+    },
+    {
+      "text": "극대이므로",
+      "start": 412.44,
+      "duration": 4.74
+    },
+    {
+      "text": "f'1 즉 a - 12가",
+      "start": 413.58,
+      "duration": 6.059
+    },
+    {
+      "text": "0이 되어야 된다 그래서 a의 값은",
+      "start": 417.18,
+      "duration": 6
+    },
+    {
+      "text": "얼마 12 그럼 a를 대입을 해서",
+      "start": 419.639,
+      "duration": 5.34
+    },
+    {
+      "text": "미분을 해보면",
+      "start": 423.18,
+      "duration": 4.44
+    },
+    {
+      "text": "6x-1",
+      "start": 424.979,
+      "duration": 4.041
+    },
+    {
+      "text": "x",
+      "start": 427.62,
+      "duration": 4.98
+    },
+    {
+      "text": "-2이기 때문에 1에서 극대 2에서",
+      "start": 429.02,
+      "duration": 5.56
+    },
+    {
+      "text": "극소 다시 말해서",
+      "start": 432.6,
+      "duration": 4.68
+    },
+    {
+      "text": "b의 값이 얼마 2",
+      "start": 434.58,
+      "duration": 5.28
+    },
+    {
+      "text": "그러므로 구하고자 하는 a+b의 값은",
+      "start": 437.28,
+      "duration": 4.759
+    },
+    {
+      "text": "12 + 2니까",
+      "start": 439.86,
+      "duration": 4.44
+    },
+    {
+      "text": "14가 되므로",
+      "start": 442.039,
+      "duration": 4.981
+    },
+    {
+      "text": "6번의 정답은",
+      "start": 444.3,
+      "duration": 2.72
+    },
+    {
+      "text": "2",
+      "start": 448.319,
+      "duration": 2.6
+    },
+    {
+      "text": "번",
+      "start": 454.979,
+      "duration": 4.56
+    },
+    {
+      "text": "7번 모든 항이 양수이고 첫째항과",
+      "start": 456.72,
+      "duration": 3.96
+    },
+    {
+      "text": "공차가 같은",
+      "start": 459.539,
+      "duration": 3.361
+    },
+    {
+      "text": "등차수열 an이",
+      "start": 460.68,
+      "duration": 4.799
+    },
+    {
+      "text": "시그마 k 퀄리 1에서부터 15까지",
+      "start": 462.9,
+      "duration": 3.9
+    },
+    {
+      "text": "루트 AK",
+      "start": 465.479,
+      "duration": 3.801
+    },
+    {
+      "text": "+ 루트",
+      "start": 466.8,
+      "duration": 5.58
+    },
+    {
+      "text": "ak+1은 2를 만족시킬 때",
+      "start": 469.28,
+      "duration": 5.259
+    },
+    {
+      "text": "a4의 값은 그래서",
+      "start": 472.38,
+      "duration": 4.439
+    },
+    {
+      "text": "첫 모든 항이 양수이면서 첫 장과",
+      "start": 474.539,
+      "duration": 4.38
+    },
+    {
+      "text": "공차가 같은 등차수열이라고 했기",
+      "start": 476.819,
+      "duration": 6.061
+    },
+    {
+      "text": "때문에 우리는 a에는",
+      "start": 478.919,
+      "duration": 5.821
+    },
+    {
+      "text": "a 곱하기 n이라고 둘 수가 있겠고",
+      "start": 482.88,
+      "duration": 4.259
+    },
+    {
+      "text": "그래서 문제에서",
+      "start": 484.74,
+      "duration": 4.56
+    },
+    {
+      "text": "시그마 값을 정리해보면",
+      "start": 487.139,
+      "duration": 5.641
+    },
+    {
+      "text": "시그마 k 코일에서부터 15까지",
+      "start": 489.3,
+      "duration": 5.88
+    },
+    {
+      "text": "자 루트 AK",
+      "start": 492.78,
+      "duration": 3.6
+    },
+    {
+      "text": "+",
+      "start": 495.18,
+      "duration": 5.359
+    },
+    {
+      "text": "루트 AK + 1분의",
+      "start": 496.38,
+      "duration": 4.159
+    },
+    {
+      "text": "1",
+      "start": 500.58,
+      "duration": 1.26
+    },
+    {
+      "text": "그러면",
+      "start": 501.78,
+      "duration": 1.139
+    },
+    {
+      "text": "[음악]",
+      "start": 501.84,
+      "duration": 2.88
+    },
+    {
+      "text": "계산의 편의성을 위해서",
+      "start": 502.919,
+      "duration": 4.941
+    },
+    {
+      "text": "루트 a분의 1을 앞으로",
+      "start": 504.72,
+      "duration": 3.14
+    },
+    {
+      "text": "끄집어 낸 다음에 계산을 해보면",
+      "start": 508.02,
+      "duration": 3.359
+    },
+    {
+      "text": "루트 a분의 1",
+      "start": 509.94,
+      "duration": 4.92
+    },
+    {
+      "text": "시그마 k 코디에서부터 15까지",
+      "start": 511.379,
+      "duration": 5.66
+    },
+    {
+      "text": "루트",
+      "start": 514.86,
+      "duration": 2.179
+    },
+    {
+      "text": "K",
+      "start": 517.56,
+      "duration": 3.859
+    },
+    {
+      "text": "+루트 k+1이다",
+      "start": 518.159,
+      "duration": 6.74
+    },
+    {
+      "text": "그러면이 값이",
+      "start": 521.419,
+      "duration": 3.48
+    },
+    {
+      "text": "분모의 유리화를 통해서",
+      "start": 526.98,
+      "duration": 3.799
+    },
+    {
+      "text": "루트",
+      "start": 531.6,
+      "duration": 4.98
+    },
+    {
+      "text": "k+1 - 루트 k로 정리해",
+      "start": 532.38,
+      "duration": 7.26
+    },
+    {
+      "text": "줄 수가 있겠고 이때 1부터 15까지",
+      "start": 536.58,
+      "duration": 5.6
+    },
+    {
+      "text": "대입을 하게 되면",
+      "start": 539.64,
+      "duration": 5.4
+    },
+    {
+      "text": "가운데는 다 날라가고",
+      "start": 542.18,
+      "duration": 4.36
+    },
+    {
+      "text": "루트 16과",
+      "start": 545.04,
+      "duration": 3.6
+    },
+    {
+      "text": "-1만 남기 때문에",
+      "start": 546.54,
+      "duration": 4.919
+    },
+    {
+      "text": "즉 마이너스 루트 1만 남기 때문에",
+      "start": 548.64,
+      "duration": 3.72
+    },
+    {
+      "text": "결국",
+      "start": 551.459,
+      "duration": 4.761
+    },
+    {
+      "text": "루트 a분의 3이",
+      "start": 552.36,
+      "duration": 3.86
+    },
+    {
+      "text": "그래서 결국",
+      "start": 558.42,
+      "duration": 4.38
+    },
+    {
+      "text": "a를 계산해 보면 a가 4분의 9라는",
+      "start": 560.04,
+      "duration": 6.18
+    },
+    {
+      "text": "이야기가 되고 우리가 원하는이 사의",
+      "start": 562.8,
+      "duration": 4.62
+    },
+    {
+      "text": "값은",
+      "start": 566.22,
+      "duration": 3.54
+    },
+    {
+      "text": "4a를 묶고 있는 거기 때문에",
+      "start": 567.42,
+      "duration": 5.46
+    },
+    {
+      "text": "구하고자 하는 a4는 얼마가 되겠다",
+      "start": 569.76,
+      "duration": 6.24
+    },
+    {
+      "text": "9가 되겠다 그래서 보기에서 골라",
+      "start": 572.88,
+      "duration": 4.079
+    },
+    {
+      "text": "보면",
+      "start": 576,
+      "duration": 3.68
+    },
+    {
+      "text": "7번의 정답은",
+      "start": 576.959,
+      "duration": 2.721
+    },
+    {
+      "text": "4번",
+      "start": 581.16,
+      "duration": 2.119
+    },
+    {
+      "text": "8번",
+      "start": 592.44,
+      "duration": 4.26
+    },
+    {
+      "text": "점 0 콤마 4에서 곡선 y는",
+      "start": 593.519,
+      "duration": 7.141
+    },
+    {
+      "text": "x³ -x + 2의 근 접선의 x",
+      "start": 596.7,
+      "duration": 6.84
+    },
+    {
+      "text": "절편은 그래서 곡선밖에 한 점에서",
+      "start": 600.66,
+      "duration": 5.22
+    },
+    {
+      "text": "그은 접선의 방식을 일단 구해야 되기",
+      "start": 603.54,
+      "duration": 3.419
+    },
+    {
+      "text": "때문에",
+      "start": 605.88,
+      "duration": 5.06
+    },
+    {
+      "text": "먼저 주어진 3차 함수를 미분해 보면",
+      "start": 606.959,
+      "duration": 3.981
+    },
+    {
+      "text": "3x²-1이고 저 3차 함수 위에",
+      "start": 611.06,
+      "duration": 7.24
+    },
+    {
+      "text": "처음 t 콤마 t^3 -",
+      "start": 615.24,
+      "duration": 6.12
+    },
+    {
+      "text": "t + 2에서의 접선의 방식을 계산해",
+      "start": 618.3,
+      "duration": 4.38
+    },
+    {
+      "text": "보게 되면",
+      "start": 621.36,
+      "duration": 5.4
+    },
+    {
+      "text": "y콜 3t 제곱 마이너스 1 X",
+      "start": 622.68,
+      "duration": 6.8
+    },
+    {
+      "text": "t를 넣어서이 값이 나와야 되니까",
+      "start": 626.76,
+      "duration": 4.56
+    },
+    {
+      "text": "-2t의 세제곱",
+      "start": 629.48,
+      "duration": 3.4
+    },
+    {
+      "text": "+ 2",
+      "start": 631.32,
+      "duration": 3.06
+    },
+    {
+      "text": "이렇게 이제",
+      "start": 632.88,
+      "duration": 3.6
+    },
+    {
+      "text": "접선의 방식을",
+      "start": 634.38,
+      "duration": 5.16
+    },
+    {
+      "text": "구해줄 수 있고이 접선의 방정식이 0",
+      "start": 636.48,
+      "duration": 4.56
+    },
+    {
+      "text": "4를 지나야 되기 때문에",
+      "start": 639.54,
+      "duration": 4.82
+    },
+    {
+      "text": "0을 대입해 보게 되면",
+      "start": 641.04,
+      "duration": 3.32
+    },
+    {
+      "text": "4는 -2p의 세제곱 더하기 2",
+      "start": 644.76,
+      "duration": 6.18
+    },
+    {
+      "text": "즉 et의 세제곱이 -2이기 때문에",
+      "start": 647.7,
+      "duration": 6.3
+    },
+    {
+      "text": "t의 세제곱이 -1이니까",
+      "start": 650.94,
+      "duration": 4.26
+    },
+    {
+      "text": "t가 얼마다",
+      "start": 654,
+      "duration": 4.38
+    },
+    {
+      "text": "-1이다 그래서 대입을 해서 결국",
+      "start": 655.2,
+      "duration": 7.94
+    },
+    {
+      "text": "접선의 방식을 구해 보면이 X",
+      "start": 658.38,
+      "duration": 4.76
+    },
+    {
+      "text": "+ 4가 되고이 접선은 x절편을",
+      "start": 663.54,
+      "duration": 5.52
+    },
+    {
+      "text": "물어봤기 때문에이 값이 0이 되는",
+      "start": 666.839,
+      "duration": 5.101
+    },
+    {
+      "text": "x를 계산하면 얼마",
+      "start": 669.06,
+      "duration": 5.48
+    },
+    {
+      "text": "-2",
+      "start": 671.94,
+      "duration": 2.6
+    },
+    {
+      "text": "그러므로 8번의 정답은",
+      "start": 674.82,
+      "duration": 3.32
+    },
+    {
+      "text": "4번",
+      "start": 679.98,
+      "duration": 2.24
+    },
+    {
+      "text": "9번",
+      "start": 688.26,
+      "duration": 3.12
+    },
+    {
+      "text": "함수 fx는",
+      "start": 689.519,
+      "duration": 4.801
+    },
+    {
+      "text": "a - 루트 3z ex가",
+      "start": 691.38,
+      "duration": 4.079
+    },
+    {
+      "text": "닫힌구간",
+      "start": 694.32,
+      "duration": 4.5
+    },
+    {
+      "text": "-6분의 파이부터 b까지 해서 최대값",
+      "start": 695.459,
+      "duration": 6.421
+    },
+    {
+      "text": "7 최솟값 3을 가질 때",
+      "start": 698.82,
+      "duration": 4.139
+    },
+    {
+      "text": "a 곱하기",
+      "start": 701.88,
+      "duration": 4.199
+    },
+    {
+      "text": "b의 값은 자 지금",
+      "start": 702.959,
+      "duration": 4.261
+    },
+    {
+      "text": "탄젠트",
+      "start": 706.079,
+      "duration": 2.94
+    },
+    {
+      "text": "ex가",
+      "start": 707.22,
+      "duration": 3.2
+    },
+    {
+      "text": "들어간 함수이기 때문에",
+      "start": 709.019,
+      "duration": 6.141
+    },
+    {
+      "text": "주기가 2분의 파이가 되고 그래서",
+      "start": 710.42,
+      "duration": 7.72
+    },
+    {
+      "text": "그 주기 안에 마이너스 6분의 파이랑",
+      "start": 715.16,
+      "duration": 7
+    },
+    {
+      "text": "b가 모두 있어야지만 자 지금",
+      "start": 718.14,
+      "duration": 7.16
+    },
+    {
+      "text": "점근 생각을 해보면",
+      "start": 722.16,
+      "duration": 3.14
+    },
+    {
+      "text": "xical -2분의 파이랑 아니지",
+      "start": 727.079,
+      "duration": 8.541
+    },
+    {
+      "text": "- 4분의 파이 그 다음에 x=",
+      "start": 731.16,
+      "duration": 4.46
+    },
+    {
+      "text": "1/4이 사이에 지금 FX 그래프는",
+      "start": 735.68,
+      "duration": 5.159
+    },
+    {
+      "text": "이런",
+      "start": 738.6,
+      "duration": 2.239
+    },
+    {
+      "text": "탄젠트 그래프가 되는데 만약에 이제",
+      "start": 741.06,
+      "duration": 6.42
+    },
+    {
+      "text": "저 다친 구간의 범위가이 범위를",
+      "start": 743.779,
+      "duration": 4.8
+    },
+    {
+      "text": "벗어나게 된다면",
+      "start": 747.48,
+      "duration": 5.16
+    },
+    {
+      "text": "최댓값 최소값이 존재하지 않는다",
+      "start": 748.579,
+      "duration": 4.781
+    },
+    {
+      "text": "즉",
+      "start": 752.64,
+      "duration": 3.86
+    },
+    {
+      "text": "-6분의 파이부터",
+      "start": 753.36,
+      "duration": 3.14
+    },
+    {
+      "text": "b까지 다 친구간에이 마이너스 4분의",
+      "start": 758.04,
+      "duration": 6.539
+    },
+    {
+      "text": "파이와 4분의 파이 안에서만 정의를",
+      "start": 761.1,
+      "duration": 5.46
+    },
+    {
+      "text": "했을 때 최대 최소가 존재할 수",
+      "start": 764.579,
+      "duration": 5.521
+    },
+    {
+      "text": "있고이 4분의 파일을 넘는 순간 최대",
+      "start": 766.56,
+      "duration": 4.92
+    },
+    {
+      "text": "최소 모두",
+      "start": 770.1,
+      "duration": 3.539
+    },
+    {
+      "text": "존재하지 않게 되므로",
+      "start": 771.48,
+      "duration": 3.56
+    },
+    {
+      "text": "결국 이제 우리가 알고 있는 b는",
+      "start": 773.639,
+      "duration": 3.901
+    },
+    {
+      "text": "우리가 구해야 하는 b는",
+      "start": 775.04,
+      "duration": 4.84
+    },
+    {
+      "text": "기본적으로 어떻다",
+      "start": 777.54,
+      "duration": 4.44
+    },
+    {
+      "text": "4분의 파이 보다는",
+      "start": 779.88,
+      "duration": 3.62
+    },
+    {
+      "text": "작다",
+      "start": 781.98,
+      "duration": 4.44
+    },
+    {
+      "text": "이때이 다친 구간에서 주어진 함수",
+      "start": 783.5,
+      "duration": 4.6
+    },
+    {
+      "text": "fx가",
+      "start": 786.42,
+      "duration": 4.14
+    },
+    {
+      "text": "단순하게 감소하는 함수이기 때문에",
+      "start": 788.1,
+      "duration": 5.64
+    },
+    {
+      "text": "결국 최대값은",
+      "start": 790.56,
+      "duration": 3.18
+    },
+    {
+      "text": "-6분의",
+      "start": 794.1,
+      "duration": 4.5
+    },
+    {
+      "text": "파이일 때 최대값을 갖게 되고 그래서",
+      "start": 795.779,
+      "duration": 4.921
+    },
+    {
+      "text": "테이블에서 계산을 해보면",
+      "start": 798.6,
+      "duration": 4.62
+    },
+    {
+      "text": "a -",
+      "start": 800.7,
+      "duration": 4.379
+    },
+    {
+      "text": "루트 3 곱하기",
+      "start": 803.22,
+      "duration": 2.76
+    },
+    {
+      "text": "탄젠트",
+      "start": 805.079,
+      "duration": 3.961
+    },
+    {
+      "text": "- 3분의 파이 그래서",
+      "start": 805.98,
+      "duration": 6.419
+    },
+    {
+      "text": "a + 3인 거를 정리할 수 있겠고이",
+      "start": 809.04,
+      "duration": 5.58
+    },
+    {
+      "text": "값이 7이 되어야 하기 때문에",
+      "start": 812.399,
+      "duration": 4.56
+    },
+    {
+      "text": "a의 값은 얼마가 된다",
+      "start": 814.62,
+      "duration": 5.76
+    },
+    {
+      "text": "4가 되겠다 그리고 이때이 다친",
+      "start": 816.959,
+      "duration": 4.5
+    },
+    {
+      "text": "구간에서",
+      "start": 820.38,
+      "duration": 2.94
+    },
+    {
+      "text": "b의 뜻 최소이기 때문에",
+      "start": 821.459,
+      "duration": 3.901
+    },
+    {
+      "text": "결국 최소값은",
+      "start": 823.32,
+      "duration": 3.78
+    },
+    {
+      "text": "fb가 되고",
+      "start": 825.36,
+      "duration": 2.82
+    },
+    {
+      "text": "fb는",
+      "start": 827.1,
+      "duration": 2.76
+    },
+    {
+      "text": "a 마이너스",
+      "start": 828.18,
+      "duration": 2.719
+    },
+    {
+      "text": "루트 3",
+      "start": 829.86,
+      "duration": 4.44
+    },
+    {
+      "text": "탄젠트이 b인데이 값이",
+      "start": 830.899,
+      "duration": 5.801
+    },
+    {
+      "text": "3이다",
+      "start": 834.3,
+      "duration": 4.26
+    },
+    {
+      "text": "근데 이제 우리는 a가 4라는 걸",
+      "start": 836.7,
+      "duration": 3.98
+    },
+    {
+      "text": "알고 있기 때문에",
+      "start": 838.56,
+      "duration": 5.54
+    },
+    {
+      "text": "탄젠트이 b가",
+      "start": 840.68,
+      "duration": 3.42
+    },
+    {
+      "text": "3분의 루트 3이 되어야 하므로이",
+      "start": 845.339,
+      "duration": 5.701
+    },
+    {
+      "text": "1/4보다",
+      "start": 849.36,
+      "duration": 3.06
+    },
+    {
+      "text": "작은",
+      "start": 851.04,
+      "duration": 4.34
+    },
+    {
+      "text": "비의 값 중에",
+      "start": 852.42,
+      "duration": 2.96
+    },
+    {
+      "text": "물론 6분의",
+      "start": 855.42,
+      "duration": 3.659
+    },
+    {
+      "text": "파이보다는 큰 b이겠지",
+      "start": 857.04,
+      "duration": 4.44
+    },
+    {
+      "text": "그러한 값 중에 3분의 루트 3이",
+      "start": 859.079,
+      "duration": 3.661
+    },
+    {
+      "text": "되도록 하는",
+      "start": 861.48,
+      "duration": 3.12
+    },
+    {
+      "text": "b는 얼마가 된다",
+      "start": 862.74,
+      "duration": 3.42
+    },
+    {
+      "text": "탄젠트 6분의 파이가 3분의 루트",
+      "start": 864.6,
+      "duration": 2.64
+    },
+    {
+      "text": "3이니까",
+      "start": 866.16,
+      "duration": 4.44
+    },
+    {
+      "text": "b는 12분의",
+      "start": 867.24,
+      "duration": 3.36
+    },
+    {
+      "text": "그래서 이렇게",
+      "start": 870.86,
+      "duration": 4.419
+    },
+    {
+      "text": "a랑 b를",
+      "start": 873.06,
+      "duration": 5.339
+    },
+    {
+      "text": "모두 구했기 때문에 우리가 구하고자",
+      "start": 875.279,
+      "duration": 5.161
+    },
+    {
+      "text": "하는 a 곱하기 b의 값은 얼마가",
+      "start": 878.399,
+      "duration": 3.721
+    },
+    {
+      "text": "된다 3분의",
+      "start": 880.44,
+      "duration": 4.139
+    },
+    {
+      "text": "파이가 된다 그래서 보기에서 골라",
+      "start": 882.12,
+      "duration": 3.54
+    },
+    {
+      "text": "보니까",
+      "start": 884.579,
+      "duration": 3.681
+    },
+    {
+      "text": "9번에 정답은",
+      "start": 885.66,
+      "duration": 2.6
+    },
+    {
+      "text": "3번",
+      "start": 889.26,
+      "duration": 2.72
+    },
+    {
+      "text": "10번 두 곡선 y=x^3 + x제곱",
+      "start": 897.66,
+      "duration": 7.739
+    },
+    {
+      "text": "y는 -x² + k와",
+      "start": 902.579,
+      "duration": 5.341
+    },
+    {
+      "text": "y축으로 둘러싸인 부분의 넓이를",
+      "start": 905.399,
+      "duration": 4.161
+    },
+    {
+      "text": "a 그 다음에",
+      "start": 907.92,
+      "duration": 4.74
+    },
+    {
+      "text": "마찬가지로이 두 곡선과 이번엔 직선",
+      "start": 909.56,
+      "duration": 5.68
+    },
+    {
+      "text": "x=2로 둘러싼 부분의 넓이를",
+      "start": 912.66,
+      "duration": 3.9
+    },
+    {
+      "text": "b라 하자",
+      "start": 915.24,
+      "duration": 4.98
+    },
+    {
+      "text": "ab의 넓이가 같을 때 상수 k의",
+      "start": 916.56,
+      "duration": 5.899
+    },
+    {
+      "text": "값은",
+      "start": 920.22,
+      "duration": 2.239
+    },
+    {
+      "text": "그래서 단 k는 4보다는 크고",
+      "start": 923.459,
+      "duration": 5.94
+    },
+    {
+      "text": "5보다는 작다",
+      "start": 926.82,
+      "duration": 6.18
+    },
+    {
+      "text": "그래서 두 그 부분에 넓이 즉 a랑",
+      "start": 929.399,
+      "duration": 5.341
+    },
+    {
+      "text": "b의 넓이가 같기 때문에",
+      "start": 933,
+      "duration": 4.16
+    },
+    {
+      "text": "결국 우리는",
+      "start": 934.74,
+      "duration": 2.42
+    },
+    {
+      "text": "0부터 2까지",
+      "start": 937.32,
+      "duration": 3.959
+    },
+    {
+      "text": "0부터 2까지",
+      "start": 938.94,
+      "duration": 6.36
+    },
+    {
+      "text": "x³ + X 제곱에서",
+      "start": 941.279,
+      "duration": 8.161
+    },
+    {
+      "text": "-x 제곱을 더 x 제곱 + k를",
+      "start": 945.3,
+      "duration": 6.719
+    },
+    {
+      "text": "적분한 값이 얼마가 나와야 한다",
+      "start": 949.44,
+      "duration": 4.079
+    },
+    {
+      "text": "0이 나와야 한다는 걸 알고 있다",
+      "start": 952.019,
+      "duration": 3
+    },
+    {
+      "text": "그래서",
+      "start": 953.519,
+      "duration": 4.041
+    },
+    {
+      "text": "계산을 해보면",
+      "start": 955.019,
+      "duration": 2.541
+    },
+    {
+      "text": "4분의 1 x의 4제곱 그 다음에 +",
+      "start": 958.32,
+      "duration": 6.3
+    },
+    {
+      "text": "2x 제곱이니까 3분의 2x 세제곱",
+      "start": 961.079,
+      "duration": 6.721
+    },
+    {
+      "text": "마이너스 kx",
+      "start": 964.62,
+      "duration": 5.64
+    },
+    {
+      "text": "0부터 2까지",
+      "start": 967.8,
+      "duration": 4.44
+    },
+    {
+      "text": "그래서 계산을 해보면",
+      "start": 970.26,
+      "duration": 4.22
+    },
+    {
+      "text": "4 +",
+      "start": 972.24,
+      "duration": 2.24
+    },
+    {
+      "text": "3분의 16",
+      "start": 974.76,
+      "duration": 4.86
+    },
+    {
+      "text": "-2k가",
+      "start": 977.459,
+      "duration": 3.661
+    },
+    {
+      "text": "0이므로",
+      "start": 979.62,
+      "duration": 4.92
+    },
+    {
+      "text": "k는 2 + 3분의 8",
+      "start": 981.12,
+      "duration": 5.659
+    },
+    {
+      "text": "다시 말해서 3분의",
+      "start": 984.54,
+      "duration": 4.32
+    },
+    {
+      "text": "14인 거를",
+      "start": 986.779,
+      "duration": 3.821
+    },
+    {
+      "text": "구할 수 있겠다",
+      "start": 988.86,
+      "duration": 6.56
+    },
+    {
+      "text": "보기에서 골라 보면 10번의 정답은",
+      "start": 990.6,
+      "duration": 4.82
+    },
+    {
+      "text": "4",
+      "start": 996.66,
+      "duration": 2.06
+    },
+    {
+      "text": "번",
+      "start": 1002.3,
+      "duration": 2.12
+    },
+    {
+      "text": "11번 그림과 같이 사각형 abcd가",
+      "start": 1005.86,
+      "duration": 6.219
+    },
+    {
+      "text": "한 원에 내접하고",
+      "start": 1009.86,
+      "duration": 6.719
+    },
+    {
+      "text": "ab의 길이가 5 그 다음에 반지름의",
+      "start": 1012.079,
+      "duration": 4.5
+    },
+    {
+      "text": "길이는 그래서 문제에서 말한 조건들을",
+      "start": 1023.42,
+      "duration": 4.62
+    },
+    {
+      "text": "그림에 나타내 보면",
+      "start": 1026,
+      "duration": 5.52
+    },
+    {
+      "text": "ab의 길이 5 b의 길이 3루트 5",
+      "start": 1028.04,
+      "duration": 6.2
+    },
+    {
+      "text": "ad의 길이",
+      "start": 1031.52,
+      "duration": 2.72
+    },
+    {
+      "text": "7 그리고 이때요 각각요 각이 같다",
+      "start": 1034.4,
+      "duration": 5.82
+    },
+    {
+      "text": "그래서이 두각을 모두 세타라고 했을",
+      "start": 1037.52,
+      "duration": 4.439
+    },
+    {
+      "text": "때 자",
+      "start": 1040.22,
+      "duration": 3.739
+    },
+    {
+      "text": "그러면",
+      "start": 1041.959,
+      "duration": 2
+    },
+    {
+      "text": "우리가 알고 있는 코사인 법칙을 쓰기",
+      "start": 1044.86,
+      "duration": 4.42
+    },
+    {
+      "text": "위해서 이제이",
+      "start": 1047.48,
+      "duration": 4.319
+    },
+    {
+      "text": "bc의 길이를 a라고 한다면",
+      "start": 1049.28,
+      "duration": 4.2
+    },
+    {
+      "text": "원주각이 같기 때문에",
+      "start": 1051.799,
+      "duration": 3.721
+    },
+    {
+      "text": "cd의 길이 또한",
+      "start": 1053.48,
+      "duration": 3.3
+    },
+    {
+      "text": "a",
+      "start": 1055.52,
+      "duration": 2.519
+    },
+    {
+      "text": "그래서",
+      "start": 1056.78,
+      "duration": 3.779
+    },
+    {
+      "text": "삼각형 abc와 삼각형",
+      "start": 1058.039,
+      "duration": 4.681
+    },
+    {
+      "text": "act에서",
+      "start": 1060.559,
+      "duration": 3.48
+    },
+    {
+      "text": "모두",
+      "start": 1062.72,
+      "duration": 3.72
+    },
+    {
+      "text": "코사인 법칙을 써보게 되면",
+      "start": 1064.039,
+      "duration": 4.801
+    },
+    {
+      "text": "a의 제곱은",
+      "start": 1066.44,
+      "duration": 3.3
+    },
+    {
+      "text": "5의 제곱",
+      "start": 1068.84,
+      "duration": 4.56
+    },
+    {
+      "text": "즉 25 + 3루트 5의 제곱 45",
+      "start": 1069.74,
+      "duration": 6.96
+    },
+    {
+      "text": "- 2 곱하기 5 곱하기 3루트",
+      "start": 1073.4,
+      "duration": 4.159
+    },
+    {
+      "text": "5니까",
+      "start": 1076.7,
+      "duration": 4.32
+    },
+    {
+      "text": "36.5 코사인 세타 그 다음에",
+      "start": 1077.559,
+      "duration": 5.74
+    },
+    {
+      "text": "이번에는 삼각형 acd에서 해보게",
+      "start": 1081.02,
+      "duration": 3.779
+    },
+    {
+      "text": "되면",
+      "start": 1083.299,
+      "duration": 2.701
+    },
+    {
+      "text": "45 +",
+      "start": 1084.799,
+      "duration": 2.701
+    },
+    {
+      "text": "7의 제곱 49",
+      "start": 1086,
+      "duration": 3.24
+    },
+    {
+      "text": "- 2",
+      "start": 1087.5,
+      "duration": 4.38
+    },
+    {
+      "text": "곱하기 7 곱하기 3루트 즉",
+      "start": 1089.24,
+      "duration": 6.66
+    },
+    {
+      "text": "42루트 코사인 세타가 같다",
+      "start": 1091.88,
+      "duration": 6.78
+    },
+    {
+      "text": "그래서 11",
+      "start": 1095.9,
+      "duration": 4.94
+    },
+    {
+      "text": "루트",
+      "start": 1098.66,
+      "duration": 2.18
+    },
+    {
+      "text": "코사인 세타가",
+      "start": 1101.24,
+      "duration": 4.679
+    },
+    {
+      "text": "24이기 때문에",
+      "start": 1103.6,
+      "duration": 4.06
+    },
+    {
+      "text": "결국 코사인 세타는",
+      "start": 1105.919,
+      "duration": 4.101
+    },
+    {
+      "text": "루트 오븐에",
+      "start": 1107.66,
+      "duration": 2.36
+    },
+    {
+      "text": "2가 되고 이걸 이제 대입을 해서",
+      "start": 1110.32,
+      "duration": 6.52
+    },
+    {
+      "text": "a²을 계산을 해보면",
+      "start": 1114.08,
+      "duration": 4.32
+    },
+    {
+      "text": "루트 나누고 이러고 보면 60을 빼면",
+      "start": 1116.84,
+      "duration": 4.74
+    },
+    {
+      "text": "되겠지 그래서 a²의 10이기 때문에",
+      "start": 1118.4,
+      "duration": 5.1
+    },
+    {
+      "text": "a의 길이가 얼마",
+      "start": 1121.58,
+      "duration": 4.16
+    },
+    {
+      "text": "루트",
+      "start": 1123.5,
+      "duration": 2.24
+    },
+    {
+      "text": "10 그러면 우리는 우리가 구하고자",
+      "start": 1125.84,
+      "duration": 5.28
+    },
+    {
+      "text": "하는 거는이 삼각형 abc의",
+      "start": 1127.76,
+      "duration": 4.86
+    },
+    {
+      "text": "외접원의 반지름의 길이라고 볼 수",
+      "start": 1131.12,
+      "duration": 5.28
+    },
+    {
+      "text": "있기 때문에 사인 법칙을 통해서",
+      "start": 1132.62,
+      "duration": 5.939
+    },
+    {
+      "text": "sine 세타 분의",
+      "start": 1136.4,
+      "duration": 4.26
+    },
+    {
+      "text": "맞은편에 있는 길이 즉 a는 루트",
+      "start": 1138.559,
+      "duration": 5.401
+    },
+    {
+      "text": "10이 값이이 r과 같다는 걸 알 수",
+      "start": 1140.66,
+      "duration": 6.18
+    },
+    {
+      "text": "있는데 지금 코사인 세타가 루트",
+      "start": 1143.96,
+      "duration": 5.16
+    },
+    {
+      "text": "5분의 2인 걸 통해서 사인",
+      "start": 1146.84,
+      "duration": 4.16
+    },
+    {
+      "text": "스타는",
+      "start": 1149.12,
+      "duration": 4.86
+    },
+    {
+      "text": "1인 거를",
+      "start": 1151,
+      "duration": 5.26
+    },
+    {
+      "text": "쉽게 계산할 수 있다 그래서 이걸",
+      "start": 1153.98,
+      "duration": 2.939
+    },
+    {
+      "text": "통해서",
+      "start": 1156.26,
+      "duration": 1.74
+    },
+    {
+      "text": "결국",
+      "start": 1156.919,
+      "duration": 4.801
+    },
+    {
+      "text": "r을 계산해 본다면 2분의 루트 50",
+      "start": 1158,
+      "duration": 5.78
+    },
+    {
+      "text": "즉",
+      "start": 1161.72,
+      "duration": 2.06
+    },
+    {
+      "text": "1/2가 우리가 구하고자 하는 저",
+      "start": 1164.799,
+      "duration": 6.341
+    },
+    {
+      "text": "외접원의 반지름이 되겠다 그래서",
+      "start": 1168.919,
+      "duration": 5.421
+    },
+    {
+      "text": "보기에서 골라 보니까",
+      "start": 1171.14,
+      "duration": 6.62
+    },
+    {
+      "text": "11번에 정답은",
+      "start": 1174.34,
+      "duration": 3.42
+    },
+    {
+      "text": "1번",
+      "start": 1178.58,
+      "duration": 2.719
+    },
+    {
+      "text": "12번",
+      "start": 1186.86,
+      "duration": 3
+    },
+    {
+      "text": "실수 전체의 집합에서 연속인 함수",
+      "start": 1189.98,
+      "duration": 5.28
+    },
+    {
+      "text": "fx가 다음 조건을 만족시킨다 조건을",
+      "start": 1191.96,
+      "duration": 4.68
+    },
+    {
+      "text": "보니까",
+      "start": 1195.26,
+      "duration": 3.9
+    },
+    {
+      "text": "x가 n-1보다 커나 같고 n보다",
+      "start": 1196.64,
+      "duration": 3.84
+    },
+    {
+      "text": "작을 때",
+      "start": 1199.16,
+      "duration": 2.879
+    },
+    {
+      "text": "절댓값 fx는",
+      "start": 1200.48,
+      "duration": 3.24
+    },
+    {
+      "text": "6x-n",
+      "start": 1202.039,
+      "duration": 2.601
+    },
+    {
+      "text": "+ 1",
+      "start": 1203.72,
+      "duration": 2.699
+    },
+    {
+      "text": "x-n이다",
+      "start": 1204.64,
+      "duration": 5.14
+    },
+    {
+      "text": "단에는 자연수 열린 구간",
+      "start": 1206.419,
+      "duration": 4.081
+    },
+    {
+      "text": "0부터",
+      "start": 1209.78,
+      "duration": 3.3
+    },
+    {
+      "text": "4 사이에서 정의된 함수 gx는",
+      "start": 1210.5,
+      "duration": 7.38
+    },
+    {
+      "text": "인테그랄 0부터 x까지 ftdt-∫",
+      "start": 1213.08,
+      "duration": 4.8
+    },
+    {
+      "text": "먼저 우리는 gx로 가기 전에 일단",
+      "start": 1232.76,
+      "duration": 6.6
+    },
+    {
+      "text": "FX 먼저 생각을 해볼 필요가 있는데",
+      "start": 1235.1,
+      "duration": 6.12
+    },
+    {
+      "text": "절댓값 fx는",
+      "start": 1239.36,
+      "duration": 6.319
+    },
+    {
+      "text": "절댓값 6x-n + 1 x-n 그래서",
+      "start": 1241.22,
+      "duration": 7.44
+    },
+    {
+      "text": "지금이 안에 있는 2차 함수가",
+      "start": 1245.679,
+      "duration": 5.5
+    },
+    {
+      "text": "n-1과 n일 때 모두",
+      "start": 1248.66,
+      "duration": 4.7
+    },
+    {
+      "text": "0인데",
+      "start": 1251.179,
+      "duration": 2.181
+    },
+    {
+      "text": "절대값",
+      "start": 1255.799,
+      "duration": 4.081
+    },
+    {
+      "text": "a가 절댓값 b라는 말은",
+      "start": 1257.36,
+      "duration": 6
+    },
+    {
+      "text": "a가 B 또는 -b라는 말이기 때문에",
+      "start": 1259.88,
+      "duration": 6.38
+    },
+    {
+      "text": "결국 fx는",
+      "start": 1263.36,
+      "duration": 2.9
+    },
+    {
+      "text": "n-1부터",
+      "start": 1267.799,
+      "duration": 4.801
+    },
+    {
+      "text": "n 사이에서 이렇게 아래로 블록인",
+      "start": 1269.72,
+      "duration": 5.959
+    },
+    {
+      "text": "2차함을 쓰일 수도 있고",
+      "start": 1272.6,
+      "duration": 3.079
+    },
+    {
+      "text": "아니면",
+      "start": 1276.559,
+      "duration": 2.541
+    },
+    {
+      "text": "이렇게 위로 블록이 참을 수도 있다",
+      "start": 1281.48,
+      "duration": 5.22
+    },
+    {
+      "text": "그런데 그건 지금",
+      "start": 1284.6,
+      "duration": 4.38
+    },
+    {
+      "text": "n-1부터 n까지씩 구간이 달라질",
+      "start": 1286.7,
+      "duration": 4.8
+    },
+    {
+      "text": "때마다 아래로 부르는지 위로",
+      "start": 1288.98,
+      "duration": 4.62
+    },
+    {
+      "text": "볼록인지는 이제 아래에 있는 조건을",
+      "start": 1291.5,
+      "duration": 5.24
+    },
+    {
+      "text": "보고 판단을 해야겠지",
+      "start": 1293.6,
+      "duration": 3.14
+    },
+    {
+      "text": "이때 열린 구간 0부터 사이에서",
+      "start": 1297.14,
+      "duration": 5.399
+    },
+    {
+      "text": "정의당하면서 gx가 이와 같이",
+      "start": 1299.96,
+      "duration": 5.76
+    },
+    {
+      "text": "생겼는데 자",
+      "start": 1302.539,
+      "duration": 3.181
+    },
+    {
+      "text": "그런데 지금",
+      "start": 1358.46,
+      "duration": 2.04
+    },
+    {
+      "text": "gx를",
+      "start": 1359.539,
+      "duration": 4.02
+    },
+    {
+      "text": "잠깐 다시 써보면 0부터 x까지 ft",
+      "start": 1360.5,
+      "duration": 6.26
+    },
+    {
+      "text": "dt고 자 미분의 편의성을 위해서",
+      "start": 1363.559,
+      "duration": 5.701
+    },
+    {
+      "text": "마이너스를 플러스로 바꾸고 아래 끝",
+      "start": 1366.76,
+      "duration": 4.36
+    },
+    {
+      "text": "위 끝을 바꿔서 써보면",
+      "start": 1369.26,
+      "duration": 5.399
+    },
+    {
+      "text": "4부터 x까지 ft DT 이렇게 쓸",
+      "start": 1371.12,
+      "duration": 6
+    },
+    {
+      "text": "수 있기 때문에 우리는",
+      "start": 1374.659,
+      "duration": 4.801
+    },
+    {
+      "text": "gx를 미분했을 때",
+      "start": 1377.12,
+      "duration": 6.12
+    },
+    {
+      "text": "왼쪽 미분에도 FX 오른쪽 그 항을",
+      "start": 1379.46,
+      "duration": 6.12
+    },
+    {
+      "text": "미분해도 FX 즉",
+      "start": 1383.24,
+      "duration": 5.46
+    },
+    {
+      "text": "efx인 걸 알게 되고 이제",
+      "start": 1385.58,
+      "duration": 5.28
+    },
+    {
+      "text": "F 자연수는 당연히 0이기 때문에",
+      "start": 1388.7,
+      "duration": 4.32
+    },
+    {
+      "text": "f2가 0이면서",
+      "start": 1390.86,
+      "duration": 3.84
+    },
+    {
+      "text": "극소라고 했어",
+      "start": 1393.02,
+      "duration": 2.76
+    },
+    {
+      "text": "g프라임이",
+      "start": 1394.7,
+      "duration": 3.66
+    },
+    {
+      "text": "gx가 x=2에서 극소값 0",
+      "start": 1395.78,
+      "duration": 4.379
+    },
+    {
+      "text": "극소값이자 최소값이 0을 갖는다는",
+      "start": 1398.36,
+      "duration": 3.36
+    },
+    {
+      "text": "말은",
+      "start": 1400.159,
+      "duration": 3.361
+    },
+    {
+      "text": "g프라임 x가",
+      "start": 1401.72,
+      "duration": 4.8
+    },
+    {
+      "text": "f가 g프라임 2가 0이면서",
+      "start": 1403.52,
+      "duration": 5.7
+    },
+    {
+      "text": "극소가 되려면 그 전에는 - 그",
+      "start": 1406.52,
+      "duration": 3.779
+    },
+    {
+      "text": "이후엔",
+      "start": 1409.22,
+      "duration": 2.22
+    },
+    {
+      "text": "+",
+      "start": 1410.299,
+      "duration": 1.981
+    },
+    {
+      "text": "그래야지만",
+      "start": 1411.44,
+      "duration": 4.219
+    },
+    {
+      "text": "감소하다가 증가하기 때문에",
+      "start": 1412.28,
+      "duration": 3.379
+    },
+    {
+      "text": "극소라고",
+      "start": 1418.039,
+      "duration": 4.981
+    },
+    {
+      "text": "확인할 수 있다 그럼 이걸 바탕으로",
+      "start": 1419.059,
+      "duration": 7.921
+    },
+    {
+      "text": "fx의 그래프를 생각을 해 본다면",
+      "start": 1423.02,
+      "duration": 5.46
+    },
+    {
+      "text": "0부터",
+      "start": 1426.98,
+      "duration": 3.74
+    },
+    {
+      "text": "4까지",
+      "start": 1428.48,
+      "duration": 2.24
+    },
+    {
+      "text": "자이 바로 직전에는",
+      "start": 1432.52,
+      "duration": 4.6
+    },
+    {
+      "text": "음수니까 이렇게 아래로 블록인",
+      "start": 1435.08,
+      "duration": 4.079
+    },
+    {
+      "text": "그래프라는 이야기고이 이후에는",
+      "start": 1437.12,
+      "duration": 3.84
+    },
+    {
+      "text": "플러스니까 이렇게 위로 블록인",
+      "start": 1439.159,
+      "duration": 4.081
+    },
+    {
+      "text": "그래프라는 이야기다",
+      "start": 1440.96,
+      "duration": 4.86
+    },
+    {
+      "text": "그때이",
+      "start": 1443.24,
+      "duration": 5.96
+    },
+    {
+      "text": "g2의 값이 0이라고 했는데",
+      "start": 1445.82,
+      "duration": 3.38
+    },
+    {
+      "text": "g2의 값이 0이라는 거는",
+      "start": 1450.559,
+      "duration": 3.781
+    },
+    {
+      "text": "0부터 2까지 부호가 있는 넓이에서",
+      "start": 1452.419,
+      "duration": 4.5
+    },
+    {
+      "text": "2부터 4까지 부호가 있는 넓이를",
+      "start": 1454.34,
+      "duration": 4.92
+    },
+    {
+      "text": "뺐을 때 0이다 다시 말해서 이쪽",
+      "start": 1456.919,
+      "duration": 4.201
+    },
+    {
+      "text": "부분에 넓이와 이쪽 부분에 보호가",
+      "start": 1459.26,
+      "duration": 3.44
+    },
+    {
+      "text": "있는 넓이가 어떻다",
+      "start": 1461.12,
+      "duration": 4.62
+    },
+    {
+      "text": "같다 그래서 그렇게 될 수 있도록",
+      "start": 1462.7,
+      "duration": 5.5
+    },
+    {
+      "text": "아래로",
+      "start": 1465.74,
+      "duration": 3.9
+    },
+    {
+      "text": "블록을 정리해주면",
+      "start": 1468.2,
+      "duration": 4.56
+    },
+    {
+      "text": "결국 이쪽 위로 불로 이쪽 아래로",
+      "start": 1469.64,
+      "duration": 6.3
+    },
+    {
+      "text": "블록일 때이 g2의 값이",
+      "start": 1472.76,
+      "duration": 4.62
+    },
+    {
+      "text": "0이 될 수 있다는 걸 알 수 있다",
+      "start": 1475.94,
+      "duration": 3.18
+    },
+    {
+      "text": "이때만 0이 될 수 있다는 걸 알 수",
+      "start": 1477.38,
+      "duration": 3.36
+    },
+    {
+      "text": "있다",
+      "start": 1479.12,
+      "duration": 4.08
+    },
+    {
+      "text": "그래서 이렇게 이제 우리는 와이코",
+      "start": 1480.74,
+      "duration": 4.919
+    },
+    {
+      "text": "fx의 그래프를",
+      "start": 1483.2,
+      "duration": 5.58
+    },
+    {
+      "text": "각 구간별로 위로별로 아래로 블록을",
+      "start": 1485.659,
+      "duration": 6.841
+    },
+    {
+      "text": "정리해 줄 수가 있겠고 이때 우리한테",
+      "start": 1488.78,
+      "duration": 6.12
+    },
+    {
+      "text": "인테그랄 1/2부터 4까지",
+      "start": 1492.5,
+      "duration": 4.559
+    },
+    {
+      "text": "FX dx를 물어봤기 때문에",
+      "start": 1494.9,
+      "duration": 4.92
+    },
+    {
+      "text": "결국 여기서부터이",
+      "start": 1497.059,
+      "duration": 3.5
+    },
+    {
+      "text": "4까지",
+      "start": 1499.82,
+      "duration": 5.54
+    },
+    {
+      "text": "정적분을 계산해 된다는 건데 일단",
+      "start": 1500.559,
+      "duration": 4.801
+    },
+    {
+      "text": "1/2부터 4까지 FX dx라는 것은",
+      "start": 1506.5,
+      "duration": 5.159
+    },
+    {
+      "text": "쪼개서 생각을 해보면",
+      "start": 1512.6,
+      "duration": 5.3
+    },
+    {
+      "text": "0부터 4까지 FX dx에서",
+      "start": 1513.86,
+      "duration": 4.04
+    },
+    {
+      "text": "0부터",
+      "start": 1518,
+      "duration": 4.2
+    },
+    {
+      "text": "1/2까지 FX dx를 빼달라는 말과",
+      "start": 1519.1,
+      "duration": 6.76
+    },
+    {
+      "text": "같고 지금이 그래프에서 보다시피",
+      "start": 1522.2,
+      "duration": 6.959
+    },
+    {
+      "text": "똑같은 넓이를 갖는 이차함수를",
+      "start": 1525.86,
+      "duration": 5.52
+    },
+    {
+      "text": "둘러싸인 부분이 더하기 빼기 더하기",
+      "start": 1529.159,
+      "duration": 3.661
+    },
+    {
+      "text": "빼기 때문에",
+      "start": 1531.38,
+      "duration": 3.96
+    },
+    {
+      "text": "0부터 4까지 fxdx의 값이 0",
+      "start": 1532.82,
+      "duration": 4.68
+    },
+    {
+      "text": "그래서 우리가 구하고자 하는 값은",
+      "start": 1535.34,
+      "duration": 3.18
+    },
+    {
+      "text": "결국",
+      "start": 1537.5,
+      "duration": 4.799
+    },
+    {
+      "text": "0부터 1/2까지 FX dx의 -",
+      "start": 1538.52,
+      "duration": 4.98
+    },
+    {
+      "text": "값이다",
+      "start": 1542.299,
+      "duration": 3
+    },
+    {
+      "text": "그래서",
+      "start": 1543.5,
+      "duration": 4.44
+    },
+    {
+      "text": "이제요 부분만 적분을 해주면 되는데",
+      "start": 1545.299,
+      "duration": 6.141
+    },
+    {
+      "text": "당연히 이제 이거는 0부터 1/2까지",
+      "start": 1547.94,
+      "duration": 6.839
+    },
+    {
+      "text": "-xx-1 dx이고 이건 이제 직접",
+      "start": 1551.44,
+      "duration": 6.599
+    },
+    {
+      "text": "적분을 통해서 계산을 하셔도 되고",
+      "start": 1554.779,
+      "duration": 6.9
+    },
+    {
+      "text": "아니면이 2차 함수가",
+      "start": 1558.039,
+      "duration": 5.5
+    },
+    {
+      "text": "직선과 둘러싸인 즉 여기서 이제",
+      "start": 1561.679,
+      "duration": 5.461
+    },
+    {
+      "text": "x축과 둘러싸인요 넓이의 절반",
+      "start": 1563.539,
+      "duration": 6.481
+    },
+    {
+      "text": "이 넓이의 절반으로 계산을 해 보게",
+      "start": 1567.14,
+      "duration": 4.139
+    },
+    {
+      "text": "되면",
+      "start": 1570.02,
+      "duration": 2.84
+    },
+    {
+      "text": "결국",
+      "start": 1571.279,
+      "duration": 4.981
+    },
+    {
+      "text": "-6분의 6 곱하기 1의 세제곱의",
+      "start": 1572.86,
+      "duration": 6.059
+    },
+    {
+      "text": "1/2",
+      "start": 1576.26,
+      "duration": 2.659
+    },
+    {
+      "text": "그래서 결국 우리가 구하고자 하는",
+      "start": 1580.4,
+      "duration": 3.18
+    },
+    {
+      "text": "값은 얼마",
+      "start": 1582.559,
+      "duration": 3.961
+    },
+    {
+      "text": "-2분의 1이다",
+      "start": 1583.58,
+      "duration": 5.82
+    },
+    {
+      "text": "그래서 보기에서 골라 보니까 12번의",
+      "start": 1586.52,
+      "duration": 5.18
+    },
+    {
+      "text": "정답은",
+      "start": 1589.4,
+      "duration": 2.3
+    },
+    {
+      "text": "2번",
+      "start": 1593.24,
+      "duration": 3
+    },
+    {
+      "text": "[음악]",
+      "start": 1597.36,
+      "duration": 4.74
+    },
+    {
+      "text": "13번 자연수 m은 2보다 크거나",
+      "start": 1603.46,
+      "duration": 5.079
+    },
+    {
+      "text": "같다에 대하여",
+      "start": 1607.1,
+      "duration": 3.679
+    },
+    {
+      "text": "m의 12제곱의 n제곱근 중에서",
+      "start": 1608.539,
+      "duration": 4.981
+    },
+    {
+      "text": "정수가 존재하도록 하는이 이상의",
+      "start": 1610.779,
+      "duration": 4.661
+    },
+    {
+      "text": "자연수 n의 개수를",
+      "start": 1613.52,
+      "duration": 3.84
+    },
+    {
+      "text": "fm이라 할 때",
+      "start": 1615.44,
+      "duration": 4.56
+    },
+    {
+      "text": "시그마 에미콜 2에서부터 9까지",
+      "start": 1617.36,
+      "duration": 4.98
+    },
+    {
+      "text": "fm의 값은",
+      "start": 1620,
+      "duration": 4.14
+    },
+    {
+      "text": "자 그래서 문제에서 말한 조건을",
+      "start": 1622.34,
+      "duration": 3.18
+    },
+    {
+      "text": "정리해보면",
+      "start": 1624.14,
+      "duration": 3.539
+    },
+    {
+      "text": "m의 12제곱의 n제곱근",
+      "start": 1625.52,
+      "duration": 4.56
+    },
+    {
+      "text": "물론 이제 n이 홀수이면",
+      "start": 1627.679,
+      "duration": 5.281
+    },
+    {
+      "text": "n제곱근 m의 12이고 그 다음에",
+      "start": 1630.08,
+      "duration": 4.86
+    },
+    {
+      "text": "n이 짝수일 때는",
+      "start": 1632.96,
+      "duration": 4.44
+    },
+    {
+      "text": "플러스 마이너스 n제곱근",
+      "start": 1634.94,
+      "duration": 5.04
+    },
+    {
+      "text": "m의 12제곱 12제곱 이렇게 이제",
+      "start": 1637.4,
+      "duration": 6.18
+    },
+    {
+      "text": "존재하게 되는데 이때이 값이 정수가",
+      "start": 1639.98,
+      "duration": 6.299
+    },
+    {
+      "text": "되도록 하는이 이상의 자연수 n 그럼",
+      "start": 1643.58,
+      "duration": 4.5
+    },
+    {
+      "text": "조건의 정수이기 때문에",
+      "start": 1646.279,
+      "duration": 3.481
+    },
+    {
+      "text": "굳이 우리가 부호는 의식할 필요가",
+      "start": 1648.08,
+      "duration": 4.5
+    },
+    {
+      "text": "없겠다",
+      "start": 1649.76,
+      "duration": 4.56
+    },
+    {
+      "text": "그렇다면 우리는 이제이 각 다시",
+      "start": 1652.58,
+      "duration": 3.12
+    },
+    {
+      "text": "말해서",
+      "start": 1654.32,
+      "duration": 4.38
+    },
+    {
+      "text": "m의 n 분의 12제곱이",
+      "start": 1655.7,
+      "duration": 6.2
+    },
+    {
+      "text": "p라고 했을 때이 값이 뭐",
+      "start": 1658.7,
+      "duration": 5.52
+    },
+    {
+      "text": "정수가 되도록 하는",
+      "start": 1661.9,
+      "duration": 4.48
+    },
+    {
+      "text": "n의 개수를 구해보자 이게 무슨",
+      "start": 1664.22,
+      "duration": 4.86
+    },
+    {
+      "text": "말이냐면 예를 들어서",
+      "start": 1666.38,
+      "duration": 5.659
+    },
+    {
+      "text": "m이 2라고 한다면",
+      "start": 1669.08,
+      "duration": 2.959
+    },
+    {
+      "text": "2의 n분의",
+      "start": 1672.32,
+      "duration": 5.099
+    },
+    {
+      "text": "12제곱이 정수",
+      "start": 1674.799,
+      "duration": 5.021
+    },
+    {
+      "text": "그럼 자연수를 넣어서이 값이 정수가",
+      "start": 1677.419,
+      "duration": 3.541
+    },
+    {
+      "text": "되려면",
+      "start": 1679.82,
+      "duration": 3.32
+    },
+    {
+      "text": "n분의 12제곱이",
+      "start": 1680.96,
+      "duration": 5.52
+    },
+    {
+      "text": "자연수가 되어야 하고 그 말인즉슨",
+      "start": 1683.14,
+      "duration": 6.159
+    },
+    {
+      "text": "n이 뭐가 되어야 한다 12의 약수가",
+      "start": 1686.48,
+      "duration": 7.02
+    },
+    {
+      "text": "되어야 한다 대신 조심해야 할 부분은",
+      "start": 1689.299,
+      "duration": 6.841
+    },
+    {
+      "text": "n은 2 이상의 자연수다 왜냐하면",
+      "start": 1693.5,
+      "duration": 4.86
+    },
+    {
+      "text": "1제곱근이라는 표현 자체는 없기",
+      "start": 1696.14,
+      "duration": 3.539
+    },
+    {
+      "text": "때문에",
+      "start": 1698.36,
+      "duration": 3.6
+    },
+    {
+      "text": "n이 223 그러면 모든 약수 중에는",
+      "start": 1699.679,
+      "duration": 4.561
+    },
+    {
+      "text": "1이 존재하기 때문에 그 일은",
+      "start": 1701.96,
+      "duration": 5.579
+    },
+    {
+      "text": "제외하자 그래서 12의",
+      "start": 1704.24,
+      "duration": 5.039
+    },
+    {
+      "text": "약수의 개수를 이용해서",
+      "start": 1707.539,
+      "duration": 3.14
+    },
+    {
+      "text": "계산을 하게 되면 되는데",
+      "start": 1709.279,
+      "duration": 4.26
+    },
+    {
+      "text": "12는 2의 제곱 곱하기 3이기",
+      "start": 1710.679,
+      "duration": 5.86
+    },
+    {
+      "text": "때문에 우리가 구하고자 하는",
+      "start": 1713.539,
+      "duration": 4.561
+    },
+    {
+      "text": "n의 개수 즉",
+      "start": 1716.539,
+      "duration": 3.781
+    },
+    {
+      "text": "f2는 12의",
+      "start": 1718.1,
+      "duration": 4.62
+    },
+    {
+      "text": "약수의 개수 다시 말해서 3 곱하기",
+      "start": 1720.32,
+      "duration": 4.26
+    },
+    {
+      "text": "2에서",
+      "start": 1722.72,
+      "duration": 4.98
+    },
+    {
+      "text": "이 이상이니까 1 하나는 빼 줘야",
+      "start": 1724.58,
+      "duration": 4.8
+    },
+    {
+      "text": "된다",
+      "start": 1727.7,
+      "duration": 3.479
+    },
+    {
+      "text": "그래서 이렇게 계산을 해 본다면",
+      "start": 1729.38,
+      "duration": 3.6
+    },
+    {
+      "text": "fe가 얼마",
+      "start": 1731.179,
+      "duration": 3.781
+    },
+    {
+      "text": "5인 걸 알 수 있다",
+      "start": 1732.98,
+      "duration": 4.26
+    },
+    {
+      "text": "그러면 이렇게 지금",
+      "start": 1734.96,
+      "duration": 6.719
+    },
+    {
+      "text": "m이 어떤 자연수의 거듭제곱이 아닌",
+      "start": 1737.24,
+      "duration": 6.78
+    },
+    {
+      "text": "2부터 그 사이에서 자연스의",
+      "start": 1741.679,
+      "duration": 5.281
+    },
+    {
+      "text": "거듭제곱이 아닌 2 3",
+      "start": 1744.02,
+      "duration": 3.84
+    },
+    {
+      "text": "5",
+      "start": 1746.96,
+      "duration": 1.86
+    },
+    {
+      "text": "6",
+      "start": 1747.86,
+      "duration": 4.939
+    },
+    {
+      "text": "7 같은 아이들은 모두 다",
+      "start": 1748.82,
+      "duration": 3.979
+    },
+    {
+      "text": "fm의 값이 얼마가 된다",
+      "start": 1753.799,
+      "duration": 3.781
+    },
+    {
+      "text": "5가 된다",
+      "start": 1756.2,
+      "duration": 2.579
+    },
+    {
+      "text": "그렇다면",
+      "start": 1757.58,
+      "duration": 2.4
+    },
+    {
+      "text": "m이",
+      "start": 1758.779,
+      "duration": 4.921
+    },
+    {
+      "text": "4 즉 2의 제곱 또는 3의 제곱을",
+      "start": 1759.98,
+      "duration": 5.46
+    },
+    {
+      "text": "생각해 보면",
+      "start": 1763.7,
+      "duration": 3.859
+    },
+    {
+      "text": "얘는",
+      "start": 1765.44,
+      "duration": 2.119
+    },
+    {
+      "text": "이 정수가 된다는 이야기는",
+      "start": 1778.299,
+      "duration": 5.341
+    },
+    {
+      "text": "결국 이번에는 n이",
+      "start": 1781.279,
+      "duration": 6.62
+    },
+    {
+      "text": "24의 약수가 되어야 하기 때문에",
+      "start": 1783.64,
+      "duration": 4.259
+    },
+    {
+      "text": "24가 2의 세제곱 곱하기 3의",
+      "start": 1787.94,
+      "duration": 5.04
+    },
+    {
+      "text": "1제곱이므로",
+      "start": 1791.72,
+      "duration": 4.339
+    },
+    {
+      "text": "결국 이때의",
+      "start": 1792.98,
+      "duration": 3.079
+    },
+    {
+      "text": "1 하나를 빼준",
+      "start": 1796.96,
+      "duration": 4.54
+    },
+    {
+      "text": "실이 되겠다",
+      "start": 1800,
+      "duration": 3.12
+    },
+    {
+      "text": "마지막으로",
+      "start": 1801.5,
+      "duration": 4.679
+    },
+    {
+      "text": "8 즉 2의 세제곱의 경우에는",
+      "start": 1803.12,
+      "duration": 5.659
+    },
+    {
+      "text": "2",
+      "start": 1806.179,
+      "duration": 2.6
+    },
+    {
+      "text": "n 분의 36제곱",
+      "start": 1809.179,
+      "duration": 5.581
+    },
+    {
+      "text": "즉 다시 말해서 36",
+      "start": 1812.539,
+      "duration": 4.5
+    },
+    {
+      "text": "즉 2의 제곱 곱하기 3의 제곱의",
+      "start": 1814.76,
+      "duration": 3.779
+    },
+    {
+      "text": "약수",
+      "start": 1817.039,
+      "duration": 4.461
+    },
+    {
+      "text": "에서 f8은",
+      "start": 1818.539,
+      "duration": 5.581
+    },
+    {
+      "text": "3x3이 개수에서 1 하나 제외해야",
+      "start": 1821.5,
+      "duration": 3.64
+    },
+    {
+      "text": "되니까",
+      "start": 1824.12,
+      "duration": 3.12
+    },
+    {
+      "text": "f8은 얼마가 된다",
+      "start": 1825.14,
+      "duration": 3.62
+    },
+    {
+      "text": "8이 되겠다",
+      "start": 1827.24,
+      "duration": 4.38
+    },
+    {
+      "text": "이로써 이제 우리는 2부터 9 사이의",
+      "start": 1828.76,
+      "duration": 3.88
+    },
+    {
+      "text": "모든",
+      "start": 1831.62,
+      "duration": 2.76
+    },
+    {
+      "text": "함수값을 다",
+      "start": 1832.64,
+      "duration": 4.8
+    },
+    {
+      "text": "구해 됐지 그래서이 5개의 숫자들에",
+      "start": 1834.38,
+      "duration": 4.679
+    },
+    {
+      "text": "대한 f값은",
+      "start": 1837.44,
+      "duration": 5.4
+    },
+    {
+      "text": "5이고 그 다음에이 두 제곱 숫자들에",
+      "start": 1839.059,
+      "duration": 5.821
+    },
+    {
+      "text": "대한 F 값은",
+      "start": 1842.84,
+      "duration": 4.86
+    },
+    {
+      "text": "7이며 그 다음에 마지막으로 세제곱인",
+      "start": 1844.88,
+      "duration": 4.44
+    },
+    {
+      "text": "f8은",
+      "start": 1847.7,
+      "duration": 2.88
+    },
+    {
+      "text": "8이다",
+      "start": 1849.32,
+      "duration": 3.18
+    },
+    {
+      "text": "그 문제에서 원하는",
+      "start": 1850.58,
+      "duration": 4.38
+    },
+    {
+      "text": "데미콘 위에서부터 9까지",
+      "start": 1852.5,
+      "duration": 4.919
+    },
+    {
+      "text": "fm을 계산해 본다면",
+      "start": 1854.96,
+      "duration": 5.819
+    },
+    {
+      "text": "fm의 값이 5인게 몇 개",
+      "start": 1857.419,
+      "duration": 6.781
+    },
+    {
+      "text": "5개 그 다음에 7인건 2개 8인게",
+      "start": 1860.779,
+      "duration": 5.88
+    },
+    {
+      "text": "한 개",
+      "start": 1864.2,
+      "duration": 5.64
+    },
+    {
+      "text": "그러므로 25 + 22니깐",
+      "start": 1866.659,
+      "duration": 4.74
+    },
+    {
+      "text": "총 얼마",
+      "start": 1869.84,
+      "duration": 4.559
+    },
+    {
+      "text": "47",
+      "start": 1871.399,
+      "duration": 3
+    },
+    {
+      "text": "그러므로 13번의 정답은",
+      "start": 1876.44,
+      "duration": 3.32
+    },
+    {
+      "text": "3번",
+      "start": 1880.82,
+      "duration": 2.719
+    },
+    {
+      "text": "14번 다항암스 fx에 대하여 함수",
+      "start": 1888.52,
+      "duration": 6.399
+    },
+    {
+      "text": "gx를 다음과 같이 정의한다 그래서",
+      "start": 1892.039,
+      "duration": 6
+    },
+    {
+      "text": "gx는 x 언제 x가 -1보다 작다",
+      "start": 1894.919,
+      "duration": 6.301
+    },
+    {
+      "text": "또는 x가 1보다 크다 그리고 FX",
+      "start": 1898.039,
+      "duration": 5.88
+    },
+    {
+      "text": "현재 x가 -1보다 커났고 1보다",
+      "start": 1901.22,
+      "duration": 4.8
+    },
+    {
+      "text": "작거나 같다 이때",
+      "start": 1903.919,
+      "duration": 5.041
+    },
+    {
+      "text": "함수 hx를 리미트 t가 0 플러스로",
+      "start": 1906.02,
+      "duration": 4.019
+    },
+    {
+      "text": "다가갈 때",
+      "start": 1908.96,
+      "duration": 3.06
+    },
+    {
+      "text": "gx+t",
+      "start": 1910.039,
+      "duration": 4.74
+    },
+    {
+      "text": "곱하기 리미트 t가 2 +로 다가갈",
+      "start": 1912.02,
+      "duration": 6.659
+    },
+    {
+      "text": "때 GX + t라 한다면",
+      "start": 1914.779,
+      "duration": 5.76
+    },
+    {
+      "text": "다음 보기 중에서 옳은 것만을 있는",
+      "start": 1918.679,
+      "duration": 4.821
+    },
+    {
+      "text": "대로 고른 것은",
+      "start": 1920.539,
+      "duration": 2.961
+    },
+    {
+      "text": "그래서 먼저",
+      "start": 1924.02,
+      "duration": 4.019
+    },
+    {
+      "text": "보기를 보기에 앞서서",
+      "start": 1925.419,
+      "duration": 4.721
+    },
+    {
+      "text": "hx를 먼저 간단히 좀 정리를 해보고",
+      "start": 1928.039,
+      "duration": 4.581
+    },
+    {
+      "text": "가려고 하는데",
+      "start": 1930.14,
+      "duration": 2.48
+    },
+    {
+      "text": "자",
+      "start": 1933.32,
+      "duration": 3.8
+    },
+    {
+      "text": "리미트 t가 영웅 플러스로 다가갈 때",
+      "start": 1934.279,
+      "duration": 5.28
+    },
+    {
+      "text": "gx+t라는 것은 결국",
+      "start": 1937.12,
+      "duration": 3.52
+    },
+    {
+      "text": "x +",
+      "start": 1939.559,
+      "duration": 4.461
+    },
+    {
+      "text": "gx+ 다시 말해서",
+      "start": 1940.64,
+      "duration": 3.38
+    },
+    {
+      "text": "g의 x에서",
+      "start": 1944.419,
+      "duration": 2.521
+    },
+    {
+      "text": "우극한",
+      "start": 1945.74,
+      "duration": 3.179
+    },
+    {
+      "text": "곱하기 마찬가지로이",
+      "start": 1946.94,
+      "duration": 2.58
+    },
+    {
+      "text": "+",
+      "start": 1948.919,
+      "duration": 3.301
+    },
+    {
+      "text": "즉 t가 2+로 다가갈 때",
+      "start": 1949.52,
+      "duration": 5.96
+    },
+    {
+      "text": "gx+t라는 것은",
+      "start": 1952.22,
+      "duration": 3.26
+    },
+    {
+      "text": "gx+2+ 다시 말해서",
+      "start": 1955.72,
+      "duration": 6.339
+    },
+    {
+      "text": "x+2에서 우극한이 둘의 두",
+      "start": 1958.58,
+      "duration": 6.06
+    },
+    {
+      "text": "우극한들의 곱을 뭐라고 하겠다",
+      "start": 1962.059,
+      "duration": 5.72
+    },
+    {
+      "text": "hx라고 하겠다",
+      "start": 1964.64,
+      "duration": 3.139
+    },
+    {
+      "text": "그러면이 둘을 곱하고 싶으니까",
+      "start": 1970.52,
+      "duration": 5.58
+    },
+    {
+      "text": "gx+1을 먼저 정리를 해보면",
+      "start": 1973.039,
+      "duration": 6.841
+    },
+    {
+      "text": "gx+2라는 것은 위에 있는 gx에서",
+      "start": 1976.1,
+      "duration": 5.88
+    },
+    {
+      "text": "x 대신에 x + 2를 대입하면 되기",
+      "start": 1979.88,
+      "duration": 3.24
+    },
+    {
+      "text": "때문에",
+      "start": 1981.98,
+      "duration": 5.76
+    },
+    {
+      "text": "x + 2 FX + 2 그 다음에",
+      "start": 1983.12,
+      "duration": 7.2
+    },
+    {
+      "text": "범위에도 x + 1을 대입하면",
+      "start": 1987.74,
+      "duration": 5.279
+    },
+    {
+      "text": "x가 -3보다 작다 또는 x가",
+      "start": 1990.32,
+      "duration": 4.38
+    },
+    {
+      "text": "-1보다 크다",
+      "start": 1993.019,
+      "duration": 2.341
+    },
+    {
+      "text": "얘는",
+      "start": 1994.7,
+      "duration": 3
+    },
+    {
+      "text": "-3보다 크다 같고",
+      "start": 1995.36,
+      "duration": 3.6
+    },
+    {
+      "text": "-1보다는",
+      "start": 1997.7,
+      "duration": 4.5
+    },
+    {
+      "text": "작거나 같다 조심할게",
+      "start": 1998.96,
+      "duration": 6.54
+    },
+    {
+      "text": "hx가 그 g의 함숫값들의 곱이",
+      "start": 2002.2,
+      "duration": 5.42
+    },
+    {
+      "text": "아니라",
+      "start": 2005.5,
+      "duration": 2.12
+    },
+    {
+      "text": "값들의 곱이기 때문에",
+      "start": 2008.14,
+      "duration": 4.68
+    },
+    {
+      "text": "등호를 잘 붙여줘야 되거든 그래서",
+      "start": 2010.059,
+      "duration": 6.541
+    },
+    {
+      "text": "hx를 다시금 정리를 해 본다면",
+      "start": 2012.82,
+      "duration": 5.459
+    },
+    {
+      "text": "먼저이 둘의",
+      "start": 2016.6,
+      "duration": 3.419
+    },
+    {
+      "text": "겹치는 부분을 통해서",
+      "start": 2018.279,
+      "duration": 3.541
+    },
+    {
+      "text": "범위를 구해줘야 되는데",
+      "start": 2020.019,
+      "duration": 5.701
+    },
+    {
+      "text": "x가 1보다 크나 같을 때 그리고",
+      "start": 2021.82,
+      "duration": 7.44
+    },
+    {
+      "text": "-1보다 크거나 같고 1보다 작을 때",
+      "start": 2025.72,
+      "duration": 7.079
+    },
+    {
+      "text": "그 다음에 -3보다 커다랗고",
+      "start": 2029.26,
+      "duration": 6.48
+    },
+    {
+      "text": "-1보다 작을 때 마지막으로",
+      "start": 2032.799,
+      "duration": 7.081
+    },
+    {
+      "text": "x가 -3보다 작을 때 이렇게 총",
+      "start": 2035.74,
+      "duration": 6.419
+    },
+    {
+      "text": "4개의 구간으로 나누어서 hx를",
+      "start": 2039.88,
+      "duration": 4.919
+    },
+    {
+      "text": "정의할 수 있겠다 그래서",
+      "start": 2042.159,
+      "duration": 5.64
+    },
+    {
+      "text": "x가 1보다 크거나 같을 때는 왜",
+      "start": 2044.799,
+      "duration": 6.6
+    },
+    {
+      "text": "여기 이제 등호가 1에 붙어 있냐면",
+      "start": 2047.799,
+      "duration": 5.401
+    },
+    {
+      "text": "우 극한값이기 때문에",
+      "start": 2051.399,
+      "duration": 4.041
+    },
+    {
+      "text": "등호가",
+      "start": 2053.2,
+      "duration": 2.24
+    },
+    {
+      "text": "x가 1 이상인 곳에 붙은 거야 그건",
+      "start": 2056.919,
+      "duration": 3.841
+    },
+    {
+      "text": "이제 우리 아이들이 그래프를 그려서",
+      "start": 2059.32,
+      "duration": 4.079
+    },
+    {
+      "text": "조금만 생각해보면 알 수 있는 거니까",
+      "start": 2060.76,
+      "duration": 5.28
+    },
+    {
+      "text": "넘어가도록 하고 그래서 x가 1",
+      "start": 2063.399,
+      "duration": 4.5
+    },
+    {
+      "text": "이상일 때는",
+      "start": 2066.04,
+      "duration": 4.799
+    },
+    {
+      "text": "x 그 다음에 여기서도",
+      "start": 2067.899,
+      "duration": 5.821
+    },
+    {
+      "text": "x+2 그러니까 이때 hx의 값은",
+      "start": 2070.839,
+      "duration": 3.901
+    },
+    {
+      "text": "뭐가 된다",
+      "start": 2073.72,
+      "duration": 4.379
+    },
+    {
+      "text": "x 곱하기 x + 2 이번에는",
+      "start": 2074.74,
+      "duration": 4.98
+    },
+    {
+      "text": "-1보다 커너가",
+      "start": 2078.099,
+      "duration": 2.52
+    },
+    {
+      "text": "작을 때",
+      "start": 2079.72,
+      "duration": 2.58
+    },
+    {
+      "text": "그러면",
+      "start": 2080.619,
+      "duration": 4.28
+    },
+    {
+      "text": "fx고",
+      "start": 2082.3,
+      "duration": 2.599
+    },
+    {
+      "text": "그 다음에",
+      "start": 2085.119,
+      "duration": 3.841
+    },
+    {
+      "text": "우극하는",
+      "start": 2086.919,
+      "duration": 5.881
+    },
+    {
+      "text": "여기니까 이번에도 x+2 즉 X +",
+      "start": 2088.96,
+      "duration": 6.84
+    },
+    {
+      "text": "2fx",
+      "start": 2092.8,
+      "duration": 3
+    },
+    {
+      "text": "그 다음에 -3보다 커 나왔고",
+      "start": 2096.52,
+      "duration": 3.96
+    },
+    {
+      "text": "-1보다 작을 때",
+      "start": 2098.859,
+      "duration": 5.041
+    },
+    {
+      "text": "그러면 여기는 x고 그 다음에 여기는",
+      "start": 2100.48,
+      "duration": 7.44
+    },
+    {
+      "text": "FX + 2 그 다음에 -3보다 작을",
+      "start": 2103.9,
+      "duration": 4.98
+    },
+    {
+      "text": "때는",
+      "start": 2107.92,
+      "duration": 3.919
+    },
+    {
+      "text": "x와 x +",
+      "start": 2108.88,
+      "duration": 2.959
+    },
+    {
+      "text": "2",
+      "start": 2112.24,
+      "duration": 4.26
+    },
+    {
+      "text": "드디어 이제 우리는 hx가 무엇인지를",
+      "start": 2113.74,
+      "duration": 5.28
+    },
+    {
+      "text": "명확하게 구분을 해봤고 이제 이걸",
+      "start": 2116.5,
+      "duration": 4.859
+    },
+    {
+      "text": "바탕으로 보기를 한번 보도록 하자",
+      "start": 2119.02,
+      "duration": 3.42
+    },
+    {
+      "text": "그래서",
+      "start": 2121.359,
+      "duration": 2.161
+    },
+    {
+      "text": "첫 번째",
+      "start": 2122.44,
+      "duration": 2.22
+    },
+    {
+      "text": "기업",
+      "start": 2123.52,
+      "duration": 4.02
+    },
+    {
+      "text": "h1의 값은 3인가 그래서 지금 여기",
+      "start": 2124.66,
+      "duration": 6.36
+    },
+    {
+      "text": "1에다가 대입을 해보면 1*3이니까",
+      "start": 2127.54,
+      "duration": 7.44
+    },
+    {
+      "text": "얼마 3 그럼으로 기역은",
+      "start": 2131.02,
+      "duration": 4.14
+    },
+    {
+      "text": "[음악]",
+      "start": 2134.98,
+      "duration": 2.18
+    },
+    {
+      "text": "참",
+      "start": 2135.16,
+      "duration": 2
+    },
+    {
+      "text": "니은",
+      "start": 2138.82,
+      "duration": 4.259
+    },
+    {
+      "text": "함수 hx는 실수 전체의 집합에서",
+      "start": 2140.26,
+      "duration": 5.18
+    },
+    {
+      "text": "연속이다",
+      "start": 2143.079,
+      "duration": 2.361
+    },
+    {
+      "text": "자 일단",
+      "start": 2145.48,
+      "duration": 5.04
+    },
+    {
+      "text": "1일 때만 보더라도 1일 때만",
+      "start": 2147.359,
+      "duration": 5.521
+    },
+    {
+      "text": "보더라도",
+      "start": 2150.52,
+      "duration": 2.36
+    },
+    {
+      "text": "h1이 3이었는데",
+      "start": 2152.92,
+      "duration": 3.78
+    },
+    {
+      "text": "리미트",
+      "start": 2155.26,
+      "duration": 4.92
+    },
+    {
+      "text": "h가 1-1 때 hx 즉 자극하는",
+      "start": 2156.7,
+      "duration": 5.54
+    },
+    {
+      "text": "살펴보면",
+      "start": 2160.18,
+      "duration": 4.8
+    },
+    {
+      "text": "3F 1",
+      "start": 2162.24,
+      "duration": 3.7
+    },
+    {
+      "text": "근데 우리는",
+      "start": 2164.98,
+      "duration": 2.66
+    },
+    {
+      "text": "f1이 1이라는",
+      "start": 2165.94,
+      "duration": 4.679
+    },
+    {
+      "text": "조건이 문제 어디에도 없기 때문에이",
+      "start": 2167.64,
+      "duration": 6.1
+    },
+    {
+      "text": "두 값이 항상 같다고 말할 수는 없다",
+      "start": 2170.619,
+      "duration": 5.341
+    },
+    {
+      "text": "그래서 1에서도",
+      "start": 2173.74,
+      "duration": 4.56
+    },
+    {
+      "text": "충분히 불연속이 될 수 있으므로",
+      "start": 2175.96,
+      "duration": 5.7
+    },
+    {
+      "text": "항상 연속이라고 말할 수는",
+      "start": 2178.3,
+      "duration": 4.62
+    },
+    {
+      "text": "걷겠다",
+      "start": 2181.66,
+      "duration": 3.12
+    },
+    {
+      "text": "그러므로 너희는",
+      "start": 2182.92,
+      "duration": 4.64
+    },
+    {
+      "text": "거짓",
+      "start": 2184.78,
+      "duration": 2.78
+    },
+    {
+      "text": "그 다음에",
+      "start": 2188.74,
+      "duration": 3.839
+    },
+    {
+      "text": "디귿",
+      "start": 2190.78,
+      "duration": 5.579
+    },
+    {
+      "text": "gx가 다친 구간 -1부터 1까지",
+      "start": 2192.579,
+      "duration": 5.28
+    },
+    {
+      "text": "해서 감소하고",
+      "start": 2196.359,
+      "duration": 4.26
+    },
+    {
+      "text": "g-1이 -2라면",
+      "start": 2197.859,
+      "duration": 5.041
+    },
+    {
+      "text": "함수 hx는 실수 전체의 집합에서",
+      "start": 2200.619,
+      "duration": 4.081
+    },
+    {
+      "text": "최소값을",
+      "start": 2202.9,
+      "duration": 3.98
+    },
+    {
+      "text": "갖는다",
+      "start": 2204.7,
+      "duration": 2.18
+    },
+    {
+      "text": "그럼 g-1이 -2라는 거는",
+      "start": 2209.619,
+      "duration": 5.881
+    },
+    {
+      "text": "f-1이 -2라는 이야기이기 때문에",
+      "start": 2213.16,
+      "duration": 3.8
+    },
+    {
+      "text": "자",
+      "start": 2215.5,
+      "duration": 3.119
+    },
+    {
+      "text": "g-1이",
+      "start": 2216.96,
+      "duration": 3.46
+    },
+    {
+      "text": "f-1이니까이",
+      "start": 2218.619,
+      "duration": 5.941
+    },
+    {
+      "text": "값이 -2인데 자 이제 우리는",
+      "start": 2220.42,
+      "duration": 7.14
+    },
+    {
+      "text": "어떤 그 명제가 참인 걸 증명하려면",
+      "start": 2224.56,
+      "duration": 6
+    },
+    {
+      "text": "일반화시켜서 증명을 해야 되고 거짓인",
+      "start": 2227.56,
+      "duration": 4.559
+    },
+    {
+      "text": "걸 증명할 때는",
+      "start": 2230.56,
+      "duration": 3.62
+    },
+    {
+      "text": "관리 하나만 보이면 되지 그래서",
+      "start": 2232.119,
+      "duration": 5.161
+    },
+    {
+      "text": "지금이 주어진 조건만 가지고는",
+      "start": 2234.18,
+      "duration": 4.899
+    },
+    {
+      "text": "항상 최소값을 갖는다고 생각하기",
+      "start": 2237.28,
+      "duration": 4.02
+    },
+    {
+      "text": "어렵기 때문에",
+      "start": 2239.079,
+      "duration": 4.04
+    },
+    {
+      "text": "관리를 한번 생각해 볼 수가 있겠다",
+      "start": 2241.3,
+      "duration": 5.58
+    },
+    {
+      "text": "그래서 가장 간단하게 이제",
+      "start": 2243.119,
+      "duration": 6.781
+    },
+    {
+      "text": "-1과 1 사이에서 감소하면서",
+      "start": 2246.88,
+      "duration": 6.36
+    },
+    {
+      "text": "f-1이 -2가 되는 f를 정리해보면",
+      "start": 2249.9,
+      "duration": 7
+    },
+    {
+      "text": "가장 단순하게 1차 함수 즉",
+      "start": 2253.24,
+      "duration": 5.58
+    },
+    {
+      "text": "- x",
+      "start": 2256.9,
+      "duration": 4.32
+    },
+    {
+      "text": "-3이라고 생각을 해 봤을 때 자",
+      "start": 2258.82,
+      "duration": 4.2
+    },
+    {
+      "text": "이걸 바탕으로",
+      "start": 2261.22,
+      "duration": 4.7
+    },
+    {
+      "text": "hx를 한번",
+      "start": 2263.02,
+      "duration": 2.9
+    },
+    {
+      "text": "적어보자 그래서",
+      "start": 2266.32,
+      "duration": 5.12
+    },
+    {
+      "text": "빠르게 정리를 해보면",
+      "start": 2268.72,
+      "duration": 6.72
+    },
+    {
+      "text": "xx+2 그 다음에 -1보다 커너",
+      "start": 2271.44,
+      "duration": 7.08
+    },
+    {
+      "text": "같고 1보다 작을 때는",
+      "start": 2275.44,
+      "duration": 3.08
+    },
+    {
+      "text": "-x + 2X + 3",
+      "start": 2278.8,
+      "duration": 4.58
+    },
+    {
+      "text": "-3보다 커너 같고 -1보다 작을",
+      "start": 2283.599,
+      "duration": 4.561
+    },
+    {
+      "text": "때는 여기다",
+      "start": 2286.119,
+      "duration": 3.901
+    },
+    {
+      "text": "x + 1 대입하면",
+      "start": 2288.16,
+      "duration": 6.24
+    },
+    {
+      "text": "-x x + 5 그 다음에 마지막으로",
+      "start": 2290.02,
+      "duration": 6.42
+    },
+    {
+      "text": "-3보다 작을 때는",
+      "start": 2294.4,
+      "duration": 6.179
+    },
+    {
+      "text": "xx + 2 자 이렇게 이제 hx를",
+      "start": 2296.44,
+      "duration": 5.76
+    },
+    {
+      "text": "해놓고",
+      "start": 2300.579,
+      "duration": 3.901
+    },
+    {
+      "text": "그래프를",
+      "start": 2302.2,
+      "duration": 5.28
+    },
+    {
+      "text": "그려본다면",
+      "start": 2304.48,
+      "duration": 3
+    },
+    {
+      "text": "자 여기",
+      "start": 2311.2,
+      "duration": 4.08
+    },
+    {
+      "text": "-1",
+      "start": 2313.119,
+      "duration": 4.701
+    },
+    {
+      "text": "1",
+      "start": 2315.28,
+      "duration": 2.54
+    },
+    {
+      "text": "-3 이렇게",
+      "start": 2318.28,
+      "duration": 4.02
+    },
+    {
+      "text": "구간을 쪼개 놓고",
+      "start": 2319.96,
+      "duration": 5.3
+    },
+    {
+      "text": "구간을 나누어 놓고",
+      "start": 2322.3,
+      "duration": 2.96
+    },
+    {
+      "text": "그래프를 한번 그려봤을 때 자 1보다",
+      "start": 2328.119,
+      "duration": 4.581
+    },
+    {
+      "text": "크거나 같고",
+      "start": 2331.72,
+      "duration": 3.74
+    },
+    {
+      "text": "-3보다 작을 때는",
+      "start": 2332.7,
+      "duration": 6.159
+    },
+    {
+      "text": "xx+2다 그럼 대칭축이",
+      "start": 2335.46,
+      "duration": 7
+    },
+    {
+      "text": "-1이기 때문에 그리고 1일 대입하면",
+      "start": 2338.859,
+      "duration": 8.461
+    },
+    {
+      "text": "얼마 3 그래서 이렇게 3에서",
+      "start": 2342.46,
+      "duration": 4.86
+    },
+    {
+      "text": "감속 자 요런 이제 그래프가 되겠고",
+      "start": 2352.18,
+      "duration": 4.73
+    },
+    {
+      "text": "-1과 1 사이에서는",
+      "start": 2355.359,
+      "duration": 3.061
+    },
+    {
+      "text": "[음악]",
+      "start": 2356.91,
+      "duration": 5.53
+    },
+    {
+      "text": "-2와 -3을 가지도록 하면서 자",
+      "start": 2358.42,
+      "duration": 6.419
+    },
+    {
+      "text": "이렇게 대칭축이",
+      "start": 2362.44,
+      "duration": 6.6
+    },
+    {
+      "text": "- 1/2인데 -1을 대입해보면",
+      "start": 2364.839,
+      "duration": 9.561
+    },
+    {
+      "text": "-2 그리고 1을 대입해 보면",
+      "start": 2369.04,
+      "duration": 5.36
+    },
+    {
+      "text": "-12",
+      "start": 2375.16,
+      "duration": 4.14
+    },
+    {
+      "text": "그래서",
+      "start": 2377.56,
+      "duration": 4.34
+    },
+    {
+      "text": "그래프 개형이",
+      "start": 2379.3,
+      "duration": 2.6
+    },
+    {
+      "text": "자 잠시만",
+      "start": 2383.38,
+      "duration": 3.02
+    },
+    {
+      "text": "마이너스 2분의 5가",
+      "start": 2386.56,
+      "duration": 4.98
+    },
+    {
+      "text": "대칭축이군요 그럼 이렇게 이제",
+      "start": 2388.859,
+      "duration": 5.521
+    },
+    {
+      "text": "마이너스 12까지 여기가 -12",
+      "start": 2391.54,
+      "duration": 5.46
+    },
+    {
+      "text": "그래서 이런 식으로 이제 그래프를 다",
+      "start": 2394.38,
+      "duration": 5.08
+    },
+    {
+      "text": "그려 봐주면 되거든 이번에는",
+      "start": 2397,
+      "duration": 3.9
+    },
+    {
+      "text": "0과 -",
+      "start": 2399.46,
+      "duration": 3.54
+    },
+    {
+      "text": "얘도 마이너스 2분의 5고 -3",
+      "start": 2400.9,
+      "duration": 4.52
+    },
+    {
+      "text": "대입하면",
+      "start": 2403,
+      "duration": 2.42
+    },
+    {
+      "text": "6",
+      "start": 2406.119,
+      "duration": 2.061
+    },
+    {
+      "text": "6 그리고 -1 대입하면",
+      "start": 2408.46,
+      "duration": 3.86
+    },
+    {
+      "text": "4 그래서",
+      "start": 2413.68,
+      "duration": 2.24
+    },
+    {
+      "text": "자 이렇게",
+      "start": 2416.56,
+      "duration": 2.6
+    },
+    {
+      "text": "그래프는 여러분들도 충분히",
+      "start": 2419.26,
+      "duration": 3.079
+    },
+    {
+      "text": "구간을 나눠서 그럴 줄 알기 때문에",
+      "start": 2421.119,
+      "duration": 4.381
+    },
+    {
+      "text": "이렇게 이제 가정을 해봤을 때이",
+      "start": 2422.339,
+      "duration": 5.561
+    },
+    {
+      "text": "마이너스 12가 최소값이 되고 싶지만",
+      "start": 2425.5,
+      "duration": 6.079
+    },
+    {
+      "text": "여기서 당연히 보면",
+      "start": 2427.9,
+      "duration": 3.679
+    },
+    {
+      "text": "비어 있기 때문에",
+      "start": 2433.54,
+      "duration": 4.079
+    },
+    {
+      "text": "불연속인데 여기가 지금 비어 있어서",
+      "start": 2435.119,
+      "duration": 4.061
+    },
+    {
+      "text": "최소값이",
+      "start": 2437.619,
+      "duration": 3.921
+    },
+    {
+      "text": "존재하지 않는다는 걸 우리가 직접",
+      "start": 2439.18,
+      "duration": 4.56
+    },
+    {
+      "text": "반례를 통해서 눈으로도 확인해 볼",
+      "start": 2441.54,
+      "duration": 4.299
+    },
+    {
+      "text": "수가 있다 그래서",
+      "start": 2443.74,
+      "duration": 5.52
+    },
+    {
+      "text": "디귿 또한 거짓",
+      "start": 2445.839,
+      "duration": 3.421
+    },
+    {
+      "text": "그러므로 3인",
+      "start": 2451.119,
+      "duration": 5.121
+    },
+    {
+      "text": "보기가 기억밖에 없기 때문에",
+      "start": 2453.76,
+      "duration": 5.78
+    },
+    {
+      "text": "14번의 정답은",
+      "start": 2456.24,
+      "duration": 3.3
+    },
+    {
+      "text": "1번",
+      "start": 2460.78,
+      "duration": 2.72
+    },
+    {
+      "text": "15번 모든 항이 자연수이고 다음",
+      "start": 2472,
+      "duration": 5.76
+    },
+    {
+      "text": "조건에 만족시키는 모든 수열 an에",
+      "start": 2475,
+      "duration": 3.66
+    },
+    {
+      "text": "대하여",
+      "start": 2477.76,
+      "duration": 3.9
+    },
+    {
+      "text": "a9의 최대값과 최소값에 각각",
+      "start": 2478.66,
+      "duration": 5.16
+    },
+    {
+      "text": "라지 m 스몰 에미라 할 때",
+      "start": 2481.66,
+      "duration": 4.74
+    },
+    {
+      "text": "라젠더하기 스몰 m의 값은 그래서",
+      "start": 2483.82,
+      "duration": 6.18
+    },
+    {
+      "text": "가족권을 보면 h는 40이다 나조건",
+      "start": 2486.4,
+      "duration": 6.86
+    },
+    {
+      "text": "모든 자연수에는",
+      "start": 2490,
+      "duration": 3.26
+    },
+    {
+      "text": "am+1+an이다",
+      "start": 2494.76,
+      "duration": 2.14
+    },
+    {
+      "text": "언제",
+      "start": 2496.359,
+      "duration": 2.841
+    },
+    {
+      "text": "am + 1이 3의 배수가 아닐 때",
+      "start": 2496.9,
+      "duration": 6.48
+    },
+    {
+      "text": "또는 3분의 1 an + 1이다",
+      "start": 2499.2,
+      "duration": 6.639
+    },
+    {
+      "text": "언제 an+1이 3의 배수일 때",
+      "start": 2503.38,
+      "duration": 4.56
+    },
+    {
+      "text": "그래서 이때",
+      "start": 2505.839,
+      "duration": 4.5
+    },
+    {
+      "text": "a9의 최대값과 최소값을",
+      "start": 2507.94,
+      "duration": 4.8
+    },
+    {
+      "text": "구하시오",
+      "start": 2510.339,
+      "duration": 5.041
+    },
+    {
+      "text": "자 이렇게 이야기를 했기 때문에",
+      "start": 2512.74,
+      "duration": 4.02
+    },
+    {
+      "text": "결국 우리는",
+      "start": 2515.38,
+      "duration": 6.739
+    },
+    {
+      "text": "am + 1이 3의 배수인가 아닌가를",
+      "start": 2516.76,
+      "duration": 5.359
+    },
+    {
+      "text": "계속 생각을 하면서",
+      "start": 2522.88,
+      "duration": 2.84
+    },
+    {
+      "text": "이제 그 다른",
+      "start": 2526.3,
+      "duration": 2.7
+    },
+    {
+      "text": "항들을",
+      "start": 2528.22,
+      "duration": 2.34
+    },
+    {
+      "text": "추측할 수밖에 없고",
+      "start": 2529,
+      "duration": 3.18
+    },
+    {
+      "text": "추론할 수밖에 없고",
+      "start": 2530.56,
+      "duration": 3.66
+    },
+    {
+      "text": "그렇기 때문에",
+      "start": 2532.18,
+      "duration": 4.2
+    },
+    {
+      "text": "HD 40이니까 이제",
+      "start": 2534.22,
+      "duration": 3.119
+    },
+    {
+      "text": "h",
+      "start": 2536.38,
+      "duration": 3.12
+    },
+    {
+      "text": "앞에 있는 숫자가 3의 배수냐",
+      "start": 2537.339,
+      "duration": 5.701
+    },
+    {
+      "text": "아니냐에 따라서이 뒤에 a8과",
+      "start": 2539.5,
+      "duration": 6.42
+    },
+    {
+      "text": "a9의 값이 달라질 것 같다",
+      "start": 2543.04,
+      "duration": 5.36
+    },
+    {
+      "text": "첫 번째",
+      "start": 2545.92,
+      "duration": 2.48
+    },
+    {
+      "text": "자 그래서 au",
+      "start": 2548.82,
+      "duration": 3.7
+    },
+    {
+      "text": "h",
+      "start": 2551.32,
+      "duration": 3.96
+    },
+    {
+      "text": "A8 A9 이렇게 있을 때",
+      "start": 2552.52,
+      "duration": 3.8
+    },
+    {
+      "text": "먼저",
+      "start": 2555.28,
+      "duration": 4.7
+    },
+    {
+      "text": "a623의 배수인 경우",
+      "start": 2556.32,
+      "duration": 3.66
+    },
+    {
+      "text": "그렇다면 3의 배수라면 이거에 3분의",
+      "start": 2560.5,
+      "duration": 6.06
+    },
+    {
+      "text": "1 배를 한게 다음 왕이 되기 때문에",
+      "start": 2563.859,
+      "duration": 4.441
+    },
+    {
+      "text": "결국 우리는 a가 40인 걸 알 수",
+      "start": 2566.56,
+      "duration": 3
+    },
+    {
+      "text": "있게 되고",
+      "start": 2568.3,
+      "duration": 2.34
+    },
+    {
+      "text": "그렇다면",
+      "start": 2569.56,
+      "duration": 4.08
+    },
+    {
+      "text": "a6이 얼마다 120",
+      "start": 2570.64,
+      "duration": 4.02
+    },
+    {
+      "text": "그러면 이제",
+      "start": 2573.64,
+      "duration": 3.18
+    },
+    {
+      "text": "40이 3의 배수가 아니니까",
+      "start": 2574.66,
+      "duration": 5.34
+    },
+    {
+      "text": "a8이 120 + 40인 160이",
+      "start": 2576.82,
+      "duration": 4.14
+    },
+    {
+      "text": "되고",
+      "start": 2580,
+      "duration": 3.66
+    },
+    {
+      "text": "a8도 3의 배수가 아니기 때문에",
+      "start": 2580.96,
+      "duration": 5.159
+    },
+    {
+      "text": "40 + 160인",
+      "start": 2583.66,
+      "duration": 3.36
+    },
+    {
+      "text": "202",
+      "start": 2586.119,
+      "duration": 3.561
+    },
+    {
+      "text": "a9가 되겠다",
+      "start": 2587.02,
+      "duration": 6.059
+    },
+    {
+      "text": "세제 그럼 a623의 배수일 때는",
+      "start": 2589.68,
+      "duration": 5.439
+    },
+    {
+      "text": "했으니까 그 다음으로",
+      "start": 2593.079,
+      "duration": 6.681
+    },
+    {
+      "text": "a6이 3a + 1일 때",
+      "start": 2595.119,
+      "duration": 4.641
+    },
+    {
+      "text": "1이고 그 다음이",
+      "start": 2600.64,
+      "duration": 3.66
+    },
+    {
+      "text": "40일 때",
+      "start": 2603.099,
+      "duration": 2.581
+    },
+    {
+      "text": "그런데 보니까",
+      "start": 2604.3,
+      "duration": 4.76
+    },
+    {
+      "text": "40은 3으로 나눈 나머지가 얼마야",
+      "start": 2605.68,
+      "duration": 5.78
+    },
+    {
+      "text": "1이고 지금",
+      "start": 2609.06,
+      "duration": 5.14
+    },
+    {
+      "text": "a623a+1 다시 말해서 3으로",
+      "start": 2611.46,
+      "duration": 4.899
+    },
+    {
+      "text": "나눈 나머지가 1 다시 말해서 3의",
+      "start": 2614.2,
+      "duration": 3.72
+    },
+    {
+      "text": "배수가 아니기 때문에",
+      "start": 2616.359,
+      "duration": 3.561
+    },
+    {
+      "text": "그러면",
+      "start": 2617.92,
+      "duration": 2
+    },
+    {
+      "text": "a5까지 한번 생각을 해본다면",
+      "start": 2620.859,
+      "duration": 4.621
+    },
+    {
+      "text": "ao랑",
+      "start": 2623.74,
+      "duration": 4.14
+    },
+    {
+      "text": "a6을 더해서",
+      "start": 2625.48,
+      "duration": 3.599
+    },
+    {
+      "text": "40이 된거다",
+      "start": 2627.88,
+      "duration": 2.34
+    },
+    {
+      "text": "그렇다면",
+      "start": 2629.079,
+      "duration": 2.661
+    },
+    {
+      "text": "a5는 뭐가 될까",
+      "start": 2630.22,
+      "duration": 5.78
+    },
+    {
+      "text": "마이너스 3a + 30",
+      "start": 2631.74,
+      "duration": 4.26
+    },
+    {
+      "text": "9",
+      "start": 2636.7,
+      "duration": 4.02
+    },
+    {
+      "text": "그런데 보니까이 값이 3의 배수이기",
+      "start": 2637.66,
+      "duration": 4.02
+    },
+    {
+      "text": "때문에",
+      "start": 2640.72,
+      "duration": 3.42
+    },
+    {
+      "text": "결국 이걸 3으로 나눈",
+      "start": 2641.68,
+      "duration": 6
+    },
+    {
+      "text": "-a + 13과 3a + 1이 같다",
+      "start": 2644.14,
+      "duration": 6.719
+    },
+    {
+      "text": "이걸 통해서 우리는",
+      "start": 2647.68,
+      "duration": 5.34
+    },
+    {
+      "text": "a가 3인 걸 알 수 있고",
+      "start": 2650.859,
+      "duration": 6
+    },
+    {
+      "text": "a가 3이라면 3a + 1이",
+      "start": 2653.02,
+      "duration": 5.64
+    },
+    {
+      "text": "10이 되면서",
+      "start": 2656.859,
+      "duration": 2.641
+    },
+    {
+      "text": "결국",
+      "start": 2658.66,
+      "duration": 3.659
+    },
+    {
+      "text": "a8은 10 + 40인",
+      "start": 2659.5,
+      "duration": 3.839
+    },
+    {
+      "text": "50",
+      "start": 2662.319,
+      "duration": 2.701
+    },
+    {
+      "text": "그러면 50도 3의 배수가 아니기",
+      "start": 2663.339,
+      "duration": 2.581
+    },
+    {
+      "text": "때문에",
+      "start": 2665.02,
+      "duration": 4.079
+    },
+    {
+      "text": "A 9는 40 + 50인",
+      "start": 2665.92,
+      "duration": 5.48
+    },
+    {
+      "text": "90이다",
+      "start": 2669.099,
+      "duration": 2.301
+    },
+    {
+      "text": "그래서 지금 보니까",
+      "start": 2671.619,
+      "duration": 4.5
+    },
+    {
+      "text": "a6이 아니라 그 앞까지 더 살펴봐야",
+      "start": 2673.78,
+      "duration": 3.5
+    },
+    {
+      "text": "되기 때문에",
+      "start": 2676.119,
+      "duration": 4.941
+    },
+    {
+      "text": "다시 한번 좀 생각을 해보면",
+      "start": 2677.28,
+      "duration": 5.68
+    },
+    {
+      "text": "aoau",
+      "start": 2681.06,
+      "duration": 2.799
+    },
+    {
+      "text": "h",
+      "start": 2682.96,
+      "duration": 3.08
+    },
+    {
+      "text": "a8a고 이렇게 놓고",
+      "start": 2683.859,
+      "duration": 5.76
+    },
+    {
+      "text": "생각을 해보면 여기가 40이다 그럼",
+      "start": 2686.04,
+      "duration": 4.72
+    },
+    {
+      "text": "이번에는",
+      "start": 2689.619,
+      "duration": 3.72
+    },
+    {
+      "text": "a6이 3으로 나는 나머지가 2인",
+      "start": 2690.76,
+      "duration": 3.54
+    },
+    {
+      "text": "경우",
+      "start": 2693.339,
+      "duration": 3.721
+    },
+    {
+      "text": "그렇다면 3의 배수가 아니었기 때문에",
+      "start": 2694.3,
+      "duration": 4.92
+    },
+    {
+      "text": "a5와 a6의 합이 h를 되어야",
+      "start": 2697.06,
+      "duration": 7.62
+    },
+    {
+      "text": "하니까 여기가 -3a + 38",
+      "start": 2699.22,
+      "duration": 5.46
+    },
+    {
+      "text": "그렇다면 a 4까지 한번 생각을 해",
+      "start": 2706.359,
+      "duration": 3.121
+    },
+    {
+      "text": "봤을 때",
+      "start": 2708.4,
+      "duration": 3.6
+    },
+    {
+      "text": "결국 여기도 a5도 3의 배수가",
+      "start": 2709.48,
+      "duration": 3.72
+    },
+    {
+      "text": "아니기 때문에",
+      "start": 2712,
+      "duration": 2.579
+    },
+    {
+      "text": "A4 +",
+      "start": 2713.2,
+      "duration": 3.96
+    },
+    {
+      "text": "a5가 a6이 되려면",
+      "start": 2714.579,
+      "duration": 3.54
+    },
+    {
+      "text": "6a",
+      "start": 2717.16,
+      "duration": 3.48
+    },
+    {
+      "text": "- 36",
+      "start": 2718.119,
+      "duration": 6
+    },
+    {
+      "text": "그럼이 값이 3의 배수이기 때문에",
+      "start": 2720.64,
+      "duration": 4.38
+    },
+    {
+      "text": "결국",
+      "start": 2724.119,
+      "duration": 3.96
+    },
+    {
+      "text": "a5는 a4를 3으로 나눈",
+      "start": 2725.02,
+      "duration": 7.02
+    },
+    {
+      "text": "2A - 12와 똑같다 그래서 여기서",
+      "start": 2728.079,
+      "duration": 6.681
+    },
+    {
+      "text": "계산되는 a는",
+      "start": 2732.04,
+      "duration": 2.72
+    },
+    {
+      "text": "10이기 때문에",
+      "start": 2735.16,
+      "duration": 4.159
+    },
+    {
+      "text": "결국 a6의 값이 얼마가 되고",
+      "start": 2736.66,
+      "duration": 4.62
+    },
+    {
+      "text": "32가 되고",
+      "start": 2739.319,
+      "duration": 4.181
+    },
+    {
+      "text": "그러면 32 +",
+      "start": 2741.28,
+      "duration": 4.74
+    },
+    {
+      "text": "42 바로 a8이 되면서",
+      "start": 2743.5,
+      "duration": 5.46
+    },
+    {
+      "text": "a8이 3의 배수이기 때문에",
+      "start": 2746.02,
+      "duration": 5.76
+    },
+    {
+      "text": "A 9는 72를 3으로 나눈",
+      "start": 2748.96,
+      "duration": 5.1
+    },
+    {
+      "text": "24가",
+      "start": 2751.78,
+      "duration": 3.839
+    },
+    {
+      "text": "될 것이다",
+      "start": 2754.06,
+      "duration": 5.48
+    },
+    {
+      "text": "그러므로 우리가 구할 수 있는 a9는",
+      "start": 2755.619,
+      "duration": 3.921
+    },
+    {
+      "text": "290 그리고 24 이렇게 세",
+      "start": 2759.72,
+      "duration": 4.119
+    },
+    {
+      "text": "종류이기 때문에",
+      "start": 2762.46,
+      "duration": 2.52
+    },
+    {
+      "text": "결국",
+      "start": 2763.839,
+      "duration": 3.801
+    },
+    {
+      "text": "200이 최대값 24가",
+      "start": 2764.98,
+      "duration": 6.5
+    },
+    {
+      "text": "최소값인 걸 알 수 있다",
+      "start": 2767.64,
+      "duration": 3.84
+    },
+    {
+      "text": "그래서 우리한테 최댓값 더하기",
+      "start": 2771.64,
+      "duration": 4.38
+    },
+    {
+      "text": "최소값을 물어봤기 때문에",
+      "start": 2773.619,
+      "duration": 4.141
+    },
+    {
+      "text": "둘의 합을 물어봤기 때문에 우리가",
+      "start": 2776.02,
+      "duration": 3.26
+    },
+    {
+      "text": "구하고자 하는 값은",
+      "start": 2777.76,
+      "duration": 4.079
+    },
+    {
+      "text": "224이므로 보기에서",
+      "start": 2779.28,
+      "duration": 3.42
+    },
+    {
+      "text": "골라 보면",
+      "start": 2781.839,
+      "duration": 4.221
+    },
+    {
+      "text": "15번의 정답은",
+      "start": 2782.7,
+      "duration": 3.36
+    },
+    {
+      "text": "5번 자 이제 이렇게 15번을 끝으로",
+      "start": 2790.54,
+      "duration": 4.38
+    },
+    {
+      "text": "객관식 문항은 모두 풀어봤고 이제",
+      "start": 2792.819,
+      "duration": 3.241
+    },
+    {
+      "text": "우리는",
+      "start": 2794.92,
+      "duration": 5
+    },
+    {
+      "text": "단답형 문항을 같이 풀어보도록 할게",
+      "start": 2796.06,
+      "duration": 3.86
+    },
+    {
+      "text": "16번부터 보게 되면",
+      "start": 2800.16,
+      "duration": 6.82
+    },
+    {
+      "text": "방정식 로그 2의 3x+2는 2 +",
+      "start": 2803.079,
+      "duration": 7.681
+    },
+    {
+      "text": "로그 2의 x-2 이제 우리가 항상",
+      "start": 2806.98,
+      "duration": 6.599
+    },
+    {
+      "text": "로그 방정식을 풀 때는 일단",
+      "start": 2810.76,
+      "duration": 5.099
+    },
+    {
+      "text": "진수 조건은 무조건 정리해 놓고",
+      "start": 2813.579,
+      "duration": 5.641
+    },
+    {
+      "text": "풀도록 하자 그래서 4x+2가",
+      "start": 2815.859,
+      "duration": 6.361
+    },
+    {
+      "text": "0보다 크고 x-2도",
+      "start": 2819.22,
+      "duration": 4.74
+    },
+    {
+      "text": "0보다 커야 하므로",
+      "start": 2822.22,
+      "duration": 5.04
+    },
+    {
+      "text": "x는 어떻다 2보다 크다",
+      "start": 2823.96,
+      "duration": 5.72
+    },
+    {
+      "text": "이때 이제 우변을 좀 정리를 해보면",
+      "start": 2827.26,
+      "duration": 5.339
+    },
+    {
+      "text": "2가 로그 2의 4이기 때문에",
+      "start": 2829.68,
+      "duration": 6
+    },
+    {
+      "text": "결국이 값은 로그 2의",
+      "start": 2832.599,
+      "duration": 6.181
+    },
+    {
+      "text": "4x-2 그럼이 둘의 값이 같으려면",
+      "start": 2835.68,
+      "duration": 6.78
+    },
+    {
+      "text": "3x + 2랑",
+      "start": 2838.78,
+      "duration": 6.6
+    },
+    {
+      "text": "4*x-2가 같아야 하기 때문에 이걸",
+      "start": 2842.46,
+      "duration": 5.1
+    },
+    {
+      "text": "바탕으로 x를 계산해 보면",
+      "start": 2845.38,
+      "duration": 5.88
+    },
+    {
+      "text": "10인 걸 알 수 있고이 10은",
+      "start": 2847.56,
+      "duration": 6.34
+    },
+    {
+      "text": "진수 조건을 만족하기 때문에 우리가",
+      "start": 2851.26,
+      "duration": 4.14
+    },
+    {
+      "text": "구하고자 하는",
+      "start": 2853.9,
+      "duration": 4.679
+    },
+    {
+      "text": "저 방정식의 해는 날마다",
+      "start": 2855.4,
+      "duration": 6.179
+    },
+    {
+      "text": "10이다",
+      "start": 2858.579,
+      "duration": 3
+    },
+    {
+      "text": "그러므로 16번의 정답은",
+      "start": 2861.64,
+      "duration": 3.14
+    },
+    {
+      "text": "10 17번",
+      "start": 2870.64,
+      "duration": 3.06
+    },
+    {
+      "text": "함수 fx에 대하여 f프라임 x가",
+      "start": 2874.78,
+      "duration": 5.16
+    },
+    {
+      "text": "4x³ - 2x이고",
+      "start": 2877.42,
+      "duration": 6.24
+    },
+    {
+      "text": "f0이 3일 때 f2의 값을 구하시오",
+      "start": 2879.94,
+      "duration": 5.879
+    },
+    {
+      "text": "단순 부정적분 문제이기 때문에",
+      "start": 2883.66,
+      "duration": 3.659
+    },
+    {
+      "text": "적군을 해보면",
+      "start": 2885.819,
+      "duration": 2.76
+    },
+    {
+      "text": "fx는",
+      "start": 2887.319,
+      "duration": 5.221
+    },
+    {
+      "text": "x⁴ -x 제곱 플러스 c인데",
+      "start": 2888.579,
+      "duration": 6.421
+    },
+    {
+      "text": "f0이 3이라고 했기 때문에",
+      "start": 2892.54,
+      "duration": 4.68
+    },
+    {
+      "text": "글씨의 값이 3인 걸",
+      "start": 2895,
+      "duration": 3.96
+    },
+    {
+      "text": "쉽게 알 수 있다",
+      "start": 2897.22,
+      "duration": 4.399
+    },
+    {
+      "text": "그러면 구하고자 하는 f2의 값은",
+      "start": 2898.96,
+      "duration": 5.76
+    },
+    {
+      "text": "16-4 + 3이므로",
+      "start": 2901.619,
+      "duration": 4.2
+    },
+    {
+      "text": "얼마",
+      "start": 2904.72,
+      "duration": 2.94
+    },
+    {
+      "text": "15",
+      "start": 2905.819,
+      "duration": 3.241
+    },
+    {
+      "text": "그러므로",
+      "start": 2907.66,
+      "duration": 4.76
+    },
+    {
+      "text": "17번을 정답은",
+      "start": 2909.06,
+      "duration": 3.36
+    },
+    {
+      "text": "18번 2 수열 ambn에 대하여",
+      "start": 2926.7,
+      "duration": 5.379
+    },
+    {
+      "text": "시그마 케이크를 1에서부터 5까지",
+      "start": 2930.4,
+      "duration": 3.36
+    },
+    {
+      "text": "3ak",
+      "start": 2932.079,
+      "duration": 3.841
+    },
+    {
+      "text": "+ 5는 55이고",
+      "start": 2933.76,
+      "duration": 4.5
+    },
+    {
+      "text": "시그마 k 코일에서부터 5까지",
+      "start": 2935.92,
+      "duration": 3.36
+    },
+    {
+      "text": "AK +",
+      "start": 2938.26,
+      "duration": 3.24
+    },
+    {
+      "text": "bk는 32일 때",
+      "start": 2939.28,
+      "duration": 4.88
+    },
+    {
+      "text": "시그마 케이크를",
+      "start": 2941.5,
+      "duration": 2.66
+    },
+    {
+      "text": "구하시오 그럼 첫 번째 식은 좀 더",
+      "start": 2944.619,
+      "duration": 6
+    },
+    {
+      "text": "간단하게 정리를 해보면 3",
+      "start": 2947.74,
+      "duration": 6.42
+    },
+    {
+      "text": "시그마 k 콜린에서부터 5까지 AK",
+      "start": 2950.619,
+      "duration": 4.801
+    },
+    {
+      "text": "+",
+      "start": 2954.16,
+      "duration": 3.48
+    },
+    {
+      "text": "시그마 케이코인에서부터 5까지 5이기",
+      "start": 2955.42,
+      "duration": 3.48
+    },
+    {
+      "text": "때문에",
+      "start": 2957.64,
+      "duration": 4.32
+    },
+    {
+      "text": "5 곱하기 5인 얼마 25가",
+      "start": 2958.9,
+      "duration": 4.32
+    },
+    {
+      "text": "55이다",
+      "start": 2961.96,
+      "duration": 2.1
+    },
+    {
+      "text": "그러므로",
+      "start": 2963.22,
+      "duration": 4.639
+    },
+    {
+      "text": "시그마 k 코드에서부터 5까지",
+      "start": 2964.06,
+      "duration": 3.799
+    },
+    {
+      "text": "K 값이 얼마가 돼 10이다",
+      "start": 2969.52,
+      "duration": 5.4
+    },
+    {
+      "text": "그러면 이제이 두식을",
+      "start": 2972.88,
+      "duration": 4.02
+    },
+    {
+      "text": "시그마는 성질을 뺄 수 있기 때문에",
+      "start": 2974.92,
+      "duration": 3.419
+    },
+    {
+      "text": "시그마의 성질을 빼는 건 가능하기",
+      "start": 2976.9,
+      "duration": 2.76
+    },
+    {
+      "text": "때문에",
+      "start": 2978.339,
+      "duration": 3.841
+    },
+    {
+      "text": "케이콜 1에서부터 5까지",
+      "start": 2979.66,
+      "duration": 4.62
+    },
+    {
+      "text": "dk는 32",
+      "start": 2982.18,
+      "duration": 6.139
+    },
+    {
+      "text": "- 10과 똑같으므로",
+      "start": 2984.28,
+      "duration": 4.039
+    },
+    {
+      "text": "얼마다 22다",
+      "start": 2989.44,
+      "duration": 6.78
+    },
+    {
+      "text": "그러므로 18번의 정답은 얼마 22",
+      "start": 2991.66,
+      "duration": 4.56
+    },
+    {
+      "text": "19번",
+      "start": 3014.78,
+      "duration": 4.539
+    },
+    {
+      "text": "방정식 EX 세제곱 마이너스 6x제곱",
+      "start": 3016.319,
+      "duration": 5.581
+    },
+    {
+      "text": "+ K 퀄 0에 서로 다른 양의",
+      "start": 3019.319,
+      "duration": 5.821
+    },
+    {
+      "text": "실근의 개수가 2가 되도록 하는 정수",
+      "start": 3021.9,
+      "duration": 6.179
+    },
+    {
+      "text": "k의 개수를 구하시오 아무래도 이제",
+      "start": 3025.14,
+      "duration": 4.56
+    },
+    {
+      "text": "그",
+      "start": 3028.079,
+      "duration": 3.421
+    },
+    {
+      "text": "방정식의 해를 직접적으로 구할 수는",
+      "start": 3029.7,
+      "duration": 3.18
+    },
+    {
+      "text": "없는 시기이기 때문에",
+      "start": 3031.5,
+      "duration": 3.119
+    },
+    {
+      "text": "그래프 개형을 통해서 풀어봐야 되니까",
+      "start": 3032.88,
+      "duration": 3.3
+    },
+    {
+      "text": "자",
+      "start": 3034.619,
+      "duration": 4.021
+    },
+    {
+      "text": "fx를",
+      "start": 3036.18,
+      "duration": 4.919
+    },
+    {
+      "text": "이 x³ -",
+      "start": 3038.64,
+      "duration": 5.16
+    },
+    {
+      "text": "6x² + k라고 한다면",
+      "start": 3041.099,
+      "duration": 4.681
+    },
+    {
+      "text": "그래프 계형을 그리기 위해서 미분을",
+      "start": 3043.8,
+      "duration": 3.18
+    },
+    {
+      "text": "해볼게",
+      "start": 3045.78,
+      "duration": 3.839
+    },
+    {
+      "text": "그러면 f'x는 6x 제곱 마이너스",
+      "start": 3046.98,
+      "duration": 4.139
+    },
+    {
+      "text": "12x",
+      "start": 3049.619,
+      "duration": 3.561
+    },
+    {
+      "text": "즉",
+      "start": 3051.119,
+      "duration": 2.061
+    },
+    {
+      "text": "0과 2에서 극값이 갖는다는 걸 알",
+      "start": 3053.579,
+      "duration": 3.48
+    },
+    {
+      "text": "수 있게 되고",
+      "start": 3055.559,
+      "duration": 3.901
+    },
+    {
+      "text": "그래프 개형을 그려본다면",
+      "start": 3057.059,
+      "duration": 6.481
+    },
+    {
+      "text": "자 이렇게 그럼 0 k와 그 다음에",
+      "start": 3059.46,
+      "duration": 7.08
+    },
+    {
+      "text": "2를 대입해 보면",
+      "start": 3063.54,
+      "duration": 6.24
+    },
+    {
+      "text": "16 - 24니까",
+      "start": 3066.54,
+      "duration": 6.059
+    },
+    {
+      "text": "k-8",
+      "start": 3069.78,
+      "duration": 5.42
+    },
+    {
+      "text": "근데 이때 이제",
+      "start": 3072.599,
+      "duration": 2.601
+    },
+    {
+      "text": "x축과 즉 이퀄 0이라는 건",
+      "start": 3076.319,
+      "duration": 5.161
+    },
+    {
+      "text": "FX 이퀄",
+      "start": 3079.859,
+      "duration": 3.181
+    },
+    {
+      "text": "0 다시 말해서",
+      "start": 3081.48,
+      "duration": 4.2
+    },
+    {
+      "text": "x축과의 교점 중에서",
+      "start": 3083.04,
+      "duration": 4.4
+    },
+    {
+      "text": "서로 다른 양의 실근의 개수가 몇 개",
+      "start": 3085.68,
+      "duration": 4.2
+    },
+    {
+      "text": "두 개가 되고 싶다",
+      "start": 3087.44,
+      "duration": 3.7
+    },
+    {
+      "text": "그런데 지금 여기",
+      "start": 3089.88,
+      "duration": 3.84
+    },
+    {
+      "text": "0 콤마 K 다시 말해서 여기가",
+      "start": 3091.14,
+      "duration": 5.179
+    },
+    {
+      "text": "y축이기 때문에",
+      "start": 3093.72,
+      "duration": 2.599
+    },
+    {
+      "text": "양수인 해 두 개를 갖기 위해서는",
+      "start": 3096.359,
+      "duration": 3.941
+    },
+    {
+      "text": "x축이 어디 있어야 한다",
+      "start": 3098.88,
+      "duration": 2.9
+    },
+    {
+      "text": "[음악]",
+      "start": 3100.3,
+      "duration": 4.58
+    },
+    {
+      "text": "이렇게 존재해야지만",
+      "start": 3101.78,
+      "duration": 5.14
+    },
+    {
+      "text": "양의 실근 2개를",
+      "start": 3104.88,
+      "duration": 4.14
+    },
+    {
+      "text": "해로 갖게 되는 걸 알 수가 있겠다",
+      "start": 3106.92,
+      "duration": 5.28
+    },
+    {
+      "text": "그럼 x축이 이렇게",
+      "start": 3109.02,
+      "duration": 4.74
+    },
+    {
+      "text": "존재하기 위해서는",
+      "start": 3112.2,
+      "duration": 4.76
+    },
+    {
+      "text": "k는 0보다 커야 되고",
+      "start": 3113.76,
+      "duration": 3.2
+    },
+    {
+      "text": "k-8은",
+      "start": 3117.319,
+      "duration": 3.641
+    },
+    {
+      "text": "0보다 작아야 되기 때문에",
+      "start": 3119.099,
+      "duration": 2.701
+    },
+    {
+      "text": "결국",
+      "start": 3120.96,
+      "duration": 2.879
+    },
+    {
+      "text": "k는 0보다 크고",
+      "start": 3121.8,
+      "duration": 5.039
+    },
+    {
+      "text": "8보다 작다 그래서 이걸 만족하는",
+      "start": 3123.839,
+      "duration": 6.72
+    },
+    {
+      "text": "정수 k에게 쓰는 총 몇 개",
+      "start": 3126.839,
+      "duration": 6.961
+    },
+    {
+      "text": "7개 1부터 7까지",
+      "start": 3130.559,
+      "duration": 4.161
+    },
+    {
+      "text": "그러므로",
+      "start": 3133.8,
+      "duration": 4.22
+    },
+    {
+      "text": "19만의 정답은",
+      "start": 3134.72,
+      "duration": 3.3
+    },
+    {
+      "text": "20번 수직선 위로 움직이는 점 p에",
+      "start": 3149.819,
+      "duration": 5.461
+    },
+    {
+      "text": "시각 t에서의 속도 vt와 가속도",
+      "start": 3152.64,
+      "duration": 4.76
+    },
+    {
+      "text": "at가 다음 조건을 만족시킨다",
+      "start": 3155.28,
+      "duration": 4.26
+    },
+    {
+      "text": "가족간에 보니까",
+      "start": 3157.4,
+      "duration": 4
+    },
+    {
+      "text": "t가 0보다 크고 2보다 작거나 같을",
+      "start": 3159.54,
+      "duration": 2.7
+    },
+    {
+      "text": "때는",
+      "start": 3161.4,
+      "duration": 4.08
+    },
+    {
+      "text": "vt는 ET 세제곱 마이너스 8t이다",
+      "start": 3162.24,
+      "duration": 5.579
+    },
+    {
+      "text": "t가 2보다 크거나 같을 때는",
+      "start": 3165.48,
+      "duration": 4.98
+    },
+    {
+      "text": "at 즉 가속도가 6t +",
+      "start": 3167.819,
+      "duration": 4.441
+    },
+    {
+      "text": "4이다 이때",
+      "start": 3170.46,
+      "duration": 4.74
+    },
+    {
+      "text": "시각 t코 0에서 t=3까지",
+      "start": 3172.26,
+      "duration": 4.74
+    },
+    {
+      "text": "점 p가 움직인 거리를 구하시오",
+      "start": 3175.2,
+      "duration": 3.96
+    },
+    {
+      "text": "위치에 변화량이 아니라",
+      "start": 3177,
+      "duration": 4.319
+    },
+    {
+      "text": "움직인 거리를 구하시오 이렇게",
+      "start": 3179.16,
+      "duration": 4.74
+    },
+    {
+      "text": "이야기를 했어 그럼 일단",
+      "start": 3181.319,
+      "duration": 4.441
+    },
+    {
+      "text": "속도랑 가속도가 나왔기 때문에",
+      "start": 3183.9,
+      "duration": 5.1
+    },
+    {
+      "text": "처음부터 그 위치를 움직인 거리를",
+      "start": 3185.76,
+      "duration": 5.579
+    },
+    {
+      "text": "바로 계산하기 보다는 일단",
+      "start": 3189,
+      "duration": 3.42
+    },
+    {
+      "text": "vt부터",
+      "start": 3191.339,
+      "duration": 3.901
+    },
+    {
+      "text": "구해놓고 생각을 해보자 그래서 먼저",
+      "start": 3192.42,
+      "duration": 4.74
+    },
+    {
+      "text": "vt는 뭐다이",
+      "start": 3195.24,
+      "duration": 4.319
+    },
+    {
+      "text": "t 세제곱 마이너스 8t이다",
+      "start": 3197.16,
+      "duration": 3.36
+    },
+    {
+      "text": "언제",
+      "start": 3199.559,
+      "duration": 2.661
+    },
+    {
+      "text": "t가 0보다 커나 같고",
+      "start": 3200.52,
+      "duration": 4.26
+    },
+    {
+      "text": "2보다 작거나 같을 때",
+      "start": 3202.22,
+      "duration": 4.78
+    },
+    {
+      "text": "그 다음에 t가 2보다 크다 같을",
+      "start": 3204.78,
+      "duration": 4.46
+    },
+    {
+      "text": "때는",
+      "start": 3207,
+      "duration": 2.24
+    },
+    {
+      "text": "이 가속도를 적분해야지만 vt가 되기",
+      "start": 3209.64,
+      "duration": 3.66
+    },
+    {
+      "text": "때문에",
+      "start": 3212.52,
+      "duration": 3.12
+    },
+    {
+      "text": "적분을 해보면 3t의 제곱 플러스",
+      "start": 3213.3,
+      "duration": 3.66
+    },
+    {
+      "text": "4t인데",
+      "start": 3215.64,
+      "duration": 3.9
+    },
+    {
+      "text": "물론 뒤에 적분 상수가 생기겠지",
+      "start": 3216.96,
+      "duration": 4.34
+    },
+    {
+      "text": "그런데 이제",
+      "start": 3219.54,
+      "duration": 4.2
+    },
+    {
+      "text": "속도라는이 함수는",
+      "start": 3221.3,
+      "duration": 4.059
+    },
+    {
+      "text": "연속이기 때문에",
+      "start": 3223.74,
+      "duration": 2.879
+    },
+    {
+      "text": "물론 여기도 이제 등허가 붙어",
+      "start": 3225.359,
+      "duration": 4.801
+    },
+    {
+      "text": "있으니까 그래서 2의 자극함과 2의",
+      "start": 3226.619,
+      "duration": 6.541
+    },
+    {
+      "text": "우극한의 어떤가 같아야 된다 그래서",
+      "start": 3230.16,
+      "duration": 5.34
+    },
+    {
+      "text": "여기다 2를 대입해 보니까",
+      "start": 3233.16,
+      "duration": 4.14
+    },
+    {
+      "text": "v2가 0이기 때문에",
+      "start": 3235.5,
+      "duration": 5.72
+    },
+    {
+      "text": "결국 그걸 바탕으로 c를 계산해 보면",
+      "start": 3237.3,
+      "duration": 3.92
+    },
+    {
+      "text": "-20이어야지만 이제 연속이 vt가",
+      "start": 3242.059,
+      "duration": 4.841
+    },
+    {
+      "text": "연속인",
+      "start": 3245.76,
+      "duration": 2.819
+    },
+    {
+      "text": "속도 함수가 되는 걸",
+      "start": 3246.9,
+      "duration": 4.34
+    },
+    {
+      "text": "확인할 수 있겠다",
+      "start": 3248.579,
+      "duration": 2.661
+    },
+    {
+      "text": "그럼 이때 우리한테",
+      "start": 3251.339,
+      "duration": 4.201
+    },
+    {
+      "text": "0부터 3까지 p가 움직인 거리라는",
+      "start": 3253.26,
+      "duration": 4.14
+    },
+    {
+      "text": "것은 결국",
+      "start": 3255.54,
+      "duration": 3.299
+    },
+    {
+      "text": "0부터 3까지",
+      "start": 3257.4,
+      "duration": 3.439
+    },
+    {
+      "text": "절댓값 vt",
+      "start": 3258.839,
+      "duration": 4.74
+    },
+    {
+      "text": "dt를 구하라는 건데",
+      "start": 3260.839,
+      "duration": 3.821
+    },
+    {
+      "text": "먼저",
+      "start": 3263.579,
+      "duration": 3.721
+    },
+    {
+      "text": "0부터 2까지 자 저 그래프를 좀",
+      "start": 3264.66,
+      "duration": 5.24
+    },
+    {
+      "text": "생각을 해보면",
+      "start": 3267.3,
+      "duration": 2.6
+    },
+    {
+      "text": "0부터 2까지",
+      "start": 3270.24,
+      "duration": 2.96
+    },
+    {
+      "text": "0부터 2까지의 그래프는",
+      "start": 3276.599,
+      "duration": 5.941
+    },
+    {
+      "text": "이렇다는 걸 알 수 있고 지금 이것은",
+      "start": 3278.52,
+      "duration": 6.36
+    },
+    {
+      "text": "인수분해를 해보면",
+      "start": 3282.54,
+      "duration": 5.039
+    },
+    {
+      "text": "t - 2 3t",
+      "start": 3284.88,
+      "duration": 6.06
+    },
+    {
+      "text": "+10이기 때문에 이렇게",
+      "start": 3287.579,
+      "duration": 5.52
+    },
+    {
+      "text": "증가하는 이러한 그래프가 되기 때문에",
+      "start": 3290.94,
+      "duration": 4.74
+    },
+    {
+      "text": "이게 지금 y콜",
+      "start": 3293.099,
+      "duration": 4.681
+    },
+    {
+      "text": "vt의 그래프이기 때문에",
+      "start": 3295.68,
+      "duration": 4.02
+    },
+    {
+      "text": "0과 2 사이에서 음수",
+      "start": 3297.78,
+      "duration": 4.319
+    },
+    {
+      "text": "즉 부호를 바꿔서 접근을 해야 된다",
+      "start": 3299.7,
+      "duration": 5.1
+    },
+    {
+      "text": "그래서 0부터 2까지는",
+      "start": 3302.099,
+      "duration": 5
+    },
+    {
+      "text": "-2t의 세제곱 +",
+      "start": 3304.8,
+      "duration": 6.18
+    },
+    {
+      "text": "8tdt이고 그 다음에 2부터",
+      "start": 3307.099,
+      "duration": 5.081
+    },
+    {
+      "text": "3까지는",
+      "start": 3310.98,
+      "duration": 5.839
+    },
+    {
+      "text": "양수니까 그냥 적분을 하면 되겠다",
+      "start": 3312.18,
+      "duration": 4.639
+    },
+    {
+      "text": "자 이제 계산만 하면 되겠지",
+      "start": 3320.099,
+      "duration": 4.441
+    },
+    {
+      "text": "그래서",
+      "start": 3323.28,
+      "duration": 2.7
+    },
+    {
+      "text": "-1/2",
+      "start": 3324.54,
+      "duration": 2.7
+    },
+    {
+      "text": "t의 네제곱",
+      "start": 3325.98,
+      "duration": 2.04
+    },
+    {
+      "text": "+",
+      "start": 3327.24,
+      "duration": 2.879
+    },
+    {
+      "text": "4t의 제곱",
+      "start": 3328.02,
+      "duration": 5.4
+    },
+    {
+      "text": "0부터 2까지 더하기",
+      "start": 3330.119,
+      "duration": 6.361
+    },
+    {
+      "text": "t의 세제곱 + 2t의 제곱",
+      "start": 3333.42,
+      "duration": 6.06
+    },
+    {
+      "text": "-20t",
+      "start": 3336.48,
+      "duration": 8.28
+    },
+    {
+      "text": "2부터 3까지 자 이제 계산합시다",
+      "start": 3339.48,
+      "duration": 6.42
+    },
+    {
+      "text": "그러면",
+      "start": 3344.76,
+      "duration": 4.26
+    },
+    {
+      "text": "-8 + 16",
+      "start": 3345.9,
+      "duration": 4.98
+    },
+    {
+      "text": "+",
+      "start": 3349.02,
+      "duration": 5.88
+    },
+    {
+      "text": "19 + 10 -",
+      "start": 3350.88,
+      "duration": 5.82
+    },
+    {
+      "text": "20",
+      "start": 3354.9,
+      "duration": 2.699
+    },
+    {
+      "text": "그렇다면",
+      "start": 3356.7,
+      "duration": 2.82
+    },
+    {
+      "text": "8 +",
+      "start": 3357.599,
+      "duration": 4.321
+    },
+    {
+      "text": "9이기 때문에 우리가",
+      "start": 3359.52,
+      "duration": 3.48
+    },
+    {
+      "text": "구하고자 하는",
+      "start": 3361.92,
+      "duration": 5.159
+    },
+    {
+      "text": "피가 움직인 거리는 얼마 17",
+      "start": 3363,
+      "duration": 4.079
+    },
+    {
+      "text": "그럼으로 20번에 정답은",
+      "start": 3367.8,
+      "duration": 3.559
+    },
+    {
+      "text": "17",
+      "start": 3371.94,
+      "duration": 2.48
+    },
+    {
+      "text": "21번 자연수 n에 대하여 함수",
+      "start": 3385.52,
+      "duration": 4.36
+    },
+    {
+      "text": "fx를",
+      "start": 3388.859,
+      "duration": 2.161
+    },
+    {
+      "text": "fx는",
+      "start": 3389.88,
+      "duration": 3.479
+    },
+    {
+      "text": "절댓값 3의 x + 2 제곱 마이너스",
+      "start": 3391.02,
+      "duration": 2.94
+    },
+    {
+      "text": "n",
+      "start": 3393.359,
+      "duration": 2.821
+    },
+    {
+      "text": "언제 x가 0보다",
+      "start": 3393.96,
+      "duration": 4.98
+    },
+    {
+      "text": "작을 때 그 다음에 절댓값 로그 2X",
+      "start": 3396.18,
+      "duration": 4.439
+    },
+    {
+      "text": "+ 3 - n",
+      "start": 3398.94,
+      "duration": 2.639
+    },
+    {
+      "text": "x가",
+      "start": 3400.619,
+      "duration": 3.541
+    },
+    {
+      "text": "0보다 크거나 같을 때라 하자",
+      "start": 3401.579,
+      "duration": 4.081
+    },
+    {
+      "text": "실수 t에 대하여",
+      "start": 3404.16,
+      "duration": 4.439
+    },
+    {
+      "text": "x에 대한 방정식 FX t에 서로",
+      "start": 3405.66,
+      "duration": 4.56
+    },
+    {
+      "text": "다른 실근의 개수를",
+      "start": 3408.599,
+      "duration": 3.181
+    },
+    {
+      "text": "gt라 할 때",
+      "start": 3410.22,
+      "duration": 3.599
+    },
+    {
+      "text": "함수 gt의 최댓값이",
+      "start": 3411.78,
+      "duration": 4.62
+    },
+    {
+      "text": "4가 되도록 하는 모든 자수 n의",
+      "start": 3413.819,
+      "duration": 5.881
+    },
+    {
+      "text": "값의 합을 구하시오 그럼 우리는",
+      "start": 3416.4,
+      "duration": 5.34
+    },
+    {
+      "text": "새롭게 정의된 gt라는 함수를 다시",
+      "start": 3419.7,
+      "duration": 4.26
+    },
+    {
+      "text": "한번 생각해 봤을 때",
+      "start": 3421.74,
+      "duration": 3.839
+    },
+    {
+      "text": "x에 대한 방정식",
+      "start": 3423.96,
+      "duration": 3.72
+    },
+    {
+      "text": "FX 그 t에",
+      "start": 3425.579,
+      "duration": 4.401
+    },
+    {
+      "text": "서로 다른 실근의 개수를 gt라고",
+      "start": 3427.68,
+      "duration": 4.74
+    },
+    {
+      "text": "하겠다이 말인즉슨",
+      "start": 3429.98,
+      "duration": 4.42
+    },
+    {
+      "text": "그래프로 생각을 해봤을 때",
+      "start": 3432.42,
+      "duration": 3.96
+    },
+    {
+      "text": "y콜 fx와",
+      "start": 3434.4,
+      "duration": 6.38
+    },
+    {
+      "text": "y 코팅 즉이 상수 함수와의",
+      "start": 3436.38,
+      "duration": 4.4
+    },
+    {
+      "text": "교점의 개수를 뭐라고 하겠다",
+      "start": 3441.9,
+      "duration": 6.54
+    },
+    {
+      "text": "gt라고 하겠다라는 말이 된다",
+      "start": 3444.96,
+      "duration": 4.8
+    },
+    {
+      "text": "그런데 지금",
+      "start": 3448.44,
+      "duration": 2.58
+    },
+    {
+      "text": "fx가",
+      "start": 3449.76,
+      "duration": 3.12
+    },
+    {
+      "text": "0보다 작은 곳과 0보다 크나 같은",
+      "start": 3451.02,
+      "duration": 4.14
+    },
+    {
+      "text": "곳에서 두 개의 함수를",
+      "start": 3452.88,
+      "duration": 3.78
+    },
+    {
+      "text": "구분되어 있는데",
+      "start": 3455.16,
+      "duration": 3.24
+    },
+    {
+      "text": "절대값이 지금 다",
+      "start": 3456.66,
+      "duration": 4.02
+    },
+    {
+      "text": "씌워져 있지 근데 이제 절대값을",
+      "start": 3458.4,
+      "duration": 3.84
+    },
+    {
+      "text": "씌우기 전에 함수들을 한번 살펴보게",
+      "start": 3460.68,
+      "duration": 3
+    },
+    {
+      "text": "되면",
+      "start": 3462.24,
+      "duration": 3.66
+    },
+    {
+      "text": "y컬 3의 x + 2 제곱",
+      "start": 3463.68,
+      "duration": 4.2
+    },
+    {
+      "text": "마이너스에는",
+      "start": 3465.9,
+      "duration": 5.459
+    },
+    {
+      "text": "단순 증가하는 그래프이고 마찬가지로",
+      "start": 3467.88,
+      "duration": 5.1
+    },
+    {
+      "text": "와이컬",
+      "start": 3471.359,
+      "duration": 2.941
+    },
+    {
+      "text": "로그 위에",
+      "start": 3472.98,
+      "duration": 2.94
+    },
+    {
+      "text": "x+4 -",
+      "start": 3474.3,
+      "duration": 2.819
+    },
+    {
+      "text": "n도",
+      "start": 3475.92,
+      "duration": 2.159
+    },
+    {
+      "text": "단순",
+      "start": 3477.119,
+      "duration": 2.881
+    },
+    {
+      "text": "증가하는 그래프이다",
+      "start": 3478.079,
+      "duration": 3.421
+    },
+    {
+      "text": "그러면 이렇게 절댓값을 씌우기",
+      "start": 3480,
+      "duration": 2.88
+    },
+    {
+      "text": "전이라면",
+      "start": 3481.5,
+      "duration": 4.74
+    },
+    {
+      "text": "y콜 p와의 교점이",
+      "start": 3482.88,
+      "duration": 6.06
+    },
+    {
+      "text": "0보다 작은 곳에서도 최대 1개",
+      "start": 3486.24,
+      "duration": 4.7
+    },
+    {
+      "text": "0보다 크나 같은 곳에서도 최대",
+      "start": 3488.94,
+      "duration": 6.06
+    },
+    {
+      "text": "1개이기 때문에이 경우에는 최대",
+      "start": 3490.94,
+      "duration": 6.94
+    },
+    {
+      "text": "GTA 값이 얼마가 된다 2가 되겠다",
+      "start": 3495,
+      "duration": 3.98
+    },
+    {
+      "text": "그런데 지금",
+      "start": 3497.88,
+      "duration": 3.9
+    },
+    {
+      "text": "fx는이 각각의 함수들의 절댓값이",
+      "start": 3498.98,
+      "duration": 5.28
+    },
+    {
+      "text": "씌워져 있기 때문에",
+      "start": 3501.78,
+      "duration": 2.48
+    },
+    {
+      "text": "음수인 부분을 접어 올리는 그래프라고",
+      "start": 3505.559,
+      "duration": 5.881
+    },
+    {
+      "text": "볼 수 있겠지 그래서",
+      "start": 3509.22,
+      "duration": 4.5
+    },
+    {
+      "text": "음수인 부분을 접어 올려서",
+      "start": 3511.44,
+      "duration": 4.98
+    },
+    {
+      "text": "교점의 개수를 최대 몇 개까지",
+      "start": 3513.72,
+      "duration": 5.66
+    },
+    {
+      "text": "4개까지 되도록 하려면",
+      "start": 3516.42,
+      "duration": 2.96
+    },
+    {
+      "text": "이렇게 지금",
+      "start": 3520.2,
+      "duration": 4.2
+    },
+    {
+      "text": "음수인 부분이 있었어야지만 이렇게",
+      "start": 3521.88,
+      "duration": 4.939
+    },
+    {
+      "text": "접어 올려서",
+      "start": 3524.4,
+      "duration": 2.419
+    },
+    {
+      "text": "0보다 작은 곳에서는 이러한 그래프가",
+      "start": 3527.04,
+      "duration": 5.279
+    },
+    {
+      "text": "그리고 0보다 큰 곳에서는",
+      "start": 3528.9,
+      "duration": 7.02
+    },
+    {
+      "text": "이러한 그래프가 되어야지만",
+      "start": 3532.319,
+      "duration": 6.081
+    },
+    {
+      "text": "y컬",
+      "start": 3535.92,
+      "duration": 2.48
+    },
+    {
+      "text": "ty 교점이",
+      "start": 3538.619,
+      "duration": 2.96
+    },
+    {
+      "text": "4개 최대 4개가 될 수 있다고 말할",
+      "start": 3541.859,
+      "duration": 3.141
+    },
+    {
+      "text": "수 있다",
+      "start": 3543.96,
+      "duration": 5.28
+    },
+    {
+      "text": "그럼 이런 그래프가 되려면 이런",
+      "start": 3545,
+      "duration": 6.94
+    },
+    {
+      "text": "그래프가 되려면 일단",
+      "start": 3549.24,
+      "duration": 4.68
+    },
+    {
+      "text": "원래 이제 그 정근선이",
+      "start": 3551.94,
+      "duration": 2.94
+    },
+    {
+      "text": "원래이",
+      "start": 3553.92,
+      "duration": 2.46
+    },
+    {
+      "text": "첫 번째 0보다 작은 곳에서 하면서",
+      "start": 3554.88,
+      "duration": 6.3
+    },
+    {
+      "text": "정면선이 -n이었기 때문에 지금",
+      "start": 3556.38,
+      "duration": 4.8
+    },
+    {
+      "text": "여기 접근선은",
+      "start": 3561.599,
+      "duration": 4.321
+    },
+    {
+      "text": "플러스 n이고",
+      "start": 3563.94,
+      "duration": 5.1
+    },
+    {
+      "text": "그 다음에이 음수인계",
+      "start": 3565.92,
+      "duration": 5.639
+    },
+    {
+      "text": "-n이 음수인게 접어 올라가서 플러스",
+      "start": 3569.04,
+      "duration": 5.16
+    },
+    {
+      "text": "n이 점근선이 된 거고",
+      "start": 3571.559,
+      "duration": 4.381
+    },
+    {
+      "text": "그럼 이때이",
+      "start": 3574.2,
+      "duration": 4.08
+    },
+    {
+      "text": "y축과 만나는",
+      "start": 3575.94,
+      "duration": 4.5
+    },
+    {
+      "text": "9-n이 어때야 된다",
+      "start": 3578.28,
+      "duration": 3
+    },
+    {
+      "text": "0보다",
+      "start": 3580.44,
+      "duration": 3.44
+    },
+    {
+      "text": "커야지만 이렇게 0보다 작은 곳에서",
+      "start": 3581.28,
+      "duration": 5.46
+    },
+    {
+      "text": "두 개의 교점이 생길 수 있겠다",
+      "start": 3583.88,
+      "duration": 5.02
+    },
+    {
+      "text": "해서 먼저 9 -에는",
+      "start": 3586.74,
+      "duration": 3.78
+    },
+    {
+      "text": "어때야 된다 0보다",
+      "start": 3588.9,
+      "duration": 3.959
+    },
+    {
+      "text": "커야 된다 이번에는",
+      "start": 3590.52,
+      "duration": 4.799
+    },
+    {
+      "text": "0보다 크거나 같은 곳에서 이런",
+      "start": 3592.859,
+      "duration": 4.2
+    },
+    {
+      "text": "그래프에서 지금 접어 올라가서 이렇게",
+      "start": 3595.319,
+      "duration": 4.101
+    },
+    {
+      "text": "된 거기 때문에",
+      "start": 3597.059,
+      "duration": 2.361
+    },
+    {
+      "text": "원래 2-n인",
+      "start": 3599.7,
+      "duration": 2.82
+    },
+    {
+      "text": "부분이",
+      "start": 3601.38,
+      "duration": 2.699
+    },
+    {
+      "text": "접혀 올라가서",
+      "start": 3602.52,
+      "duration": 4.62
+    },
+    {
+      "text": "n - 2가 된 거지",
+      "start": 3604.079,
+      "duration": 5.24
+    },
+    {
+      "text": "다시 말해서 원래",
+      "start": 3607.14,
+      "duration": 4.62
+    },
+    {
+      "text": "2-n이 어땠어야",
+      "start": 3609.319,
+      "duration": 3.3
+    },
+    {
+      "text": "0보다",
+      "start": 3611.76,
+      "duration": 3.839
+    },
+    {
+      "text": "작았어야지만이 음수인 구간이",
+      "start": 3612.619,
+      "duration": 5.261
+    },
+    {
+      "text": "접혀 올라가서 이렇게",
+      "start": 3615.599,
+      "duration": 4.26
+    },
+    {
+      "text": "y코 TY 교점이",
+      "start": 3617.88,
+      "duration": 4.76
+    },
+    {
+      "text": "4개가 될 수가 있다",
+      "start": 3619.859,
+      "duration": 2.781
+    },
+    {
+      "text": "그러므로이를 바탕으로 n의 범위를",
+      "start": 3622.88,
+      "duration": 4.959
+    },
+    {
+      "text": "조사해보면 2보다 크고",
+      "start": 3624.9,
+      "duration": 5.699
+    },
+    {
+      "text": "9보다 작은데 우리한테 구하라고 한",
+      "start": 3627.839,
+      "duration": 3.441
+    },
+    {
+      "text": "값이",
+      "start": 3630.599,
+      "duration": 4.2
+    },
+    {
+      "text": "모든 자연수 n의 값의 합이기 때문에",
+      "start": 3631.28,
+      "duration": 7.24
+    },
+    {
+      "text": "결국 3부터 어디까지",
+      "start": 3634.799,
+      "duration": 6.481
+    },
+    {
+      "text": "팔까지 합을 구하면 되겠지 그래서",
+      "start": 3638.52,
+      "duration": 4.62
+    },
+    {
+      "text": "등차수열의 합이기 때문에",
+      "start": 3641.28,
+      "duration": 4.5
+    },
+    {
+      "text": "쉽게 계산을 해본다면 그 합은 얼마가",
+      "start": 3643.14,
+      "duration": 4.699
+    },
+    {
+      "text": "된다",
+      "start": 3645.78,
+      "duration": 2.059
+    },
+    {
+      "text": "44가 되겠다",
+      "start": 3648.119,
+      "duration": 2.661
+    },
+    {
+      "text": "21번의 정답은",
+      "start": 3657.799,
+      "duration": 3.3
+    },
+    {
+      "text": "33",
+      "start": 3662.16,
+      "duration": 2.6
+    },
+    {
+      "text": "차 드디어 공통령의 마지막 22번",
+      "start": 3680.64,
+      "duration": 5.76
+    },
+    {
+      "text": "문제 22번 최고창의 개수가 1인",
+      "start": 3683.16,
+      "duration": 5.76
+    },
+    {
+      "text": "3차 함수 fx와 실수 전체의",
+      "start": 3686.4,
+      "duration": 5.04
+    },
+    {
+      "text": "집합에서 연속인 함수 gx가",
+      "start": 3688.92,
+      "duration": 4.439
+    },
+    {
+      "text": "다음 조건에 만족시킬 때",
+      "start": 3691.44,
+      "duration": 4.379
+    },
+    {
+      "text": "f4의 값을 구하시오 그래서",
+      "start": 3693.359,
+      "duration": 4.861
+    },
+    {
+      "text": "가족관부터 보면 모든 실수 x에",
+      "start": 3695.819,
+      "duration": 3.3
+    },
+    {
+      "text": "대하여",
+      "start": 3698.22,
+      "duration": 4.859
+    },
+    {
+      "text": "fx는 F1 + x-1 f'",
+      "start": 3699.119,
+      "duration": 6.061
+    },
+    {
+      "text": "gx이다 나",
+      "start": 3703.079,
+      "duration": 6.061
+    },
+    {
+      "text": "함수 gx의 최소값은 1/2이다 다",
+      "start": 3705.18,
+      "duration": 4.919
+    },
+    {
+      "text": "조건",
+      "start": 3709.14,
+      "duration": 2.28
+    },
+    {
+      "text": "f0은",
+      "start": 3710.099,
+      "duration": 4.581
+    },
+    {
+      "text": "-3 f7은 6이다",
+      "start": 3711.42,
+      "duration": 6.419
+    },
+    {
+      "text": "그래서 이제 일단 가족관에서 많은",
+      "start": 3714.68,
+      "duration": 5.8
+    },
+    {
+      "text": "정보를 얻어야 될 것 같은데 가족관을",
+      "start": 3717.839,
+      "duration": 5.301
+    },
+    {
+      "text": "보기에 앞서서",
+      "start": 3720.48,
+      "duration": 2.66
+    },
+    {
+      "text": "fx랑 gx가 주어진 조건들을 먼저",
+      "start": 3723.72,
+      "duration": 3.06
+    },
+    {
+      "text": "보면",
+      "start": 3725.64,
+      "duration": 5.1
+    },
+    {
+      "text": "fx는 최고차의 1인 3차수이고",
+      "start": 3726.78,
+      "duration": 4.92
+    },
+    {
+      "text": "gx는",
+      "start": 3730.74,
+      "duration": 3.379
+    },
+    {
+      "text": "실수 전체의 집합에서 연속이 함수다",
+      "start": 3731.7,
+      "duration": 5.58
+    },
+    {
+      "text": "자 이걸 알고 있는 상태에서 가족과는",
+      "start": 3734.119,
+      "duration": 4.901
+    },
+    {
+      "text": "조금",
+      "start": 3737.28,
+      "duration": 4.68
+    },
+    {
+      "text": "살펴보면 자 지금",
+      "start": 3739.02,
+      "duration": 5.279
+    },
+    {
+      "text": "f1을 이항시킨 다음에 x-1로",
+      "start": 3741.96,
+      "duration": 4.56
+    },
+    {
+      "text": "나누면 평균 변화율의 형태를 띠기",
+      "start": 3744.299,
+      "duration": 3.361
+    },
+    {
+      "text": "때문에",
+      "start": 3746.52,
+      "duration": 4.02
+    },
+    {
+      "text": "x-1로 나누어서 정리를 해보면",
+      "start": 3747.66,
+      "duration": 5.159
+    },
+    {
+      "text": "당연히 이제 x-1로 나눌 거니까",
+      "start": 3750.54,
+      "duration": 4.5
+    },
+    {
+      "text": "x가 뭐가 아니어야 돼 1이",
+      "start": 3752.819,
+      "duration": 4.201
+    },
+    {
+      "text": "아니어야겠지 그렇지 그래서 x가 1이",
+      "start": 3755.04,
+      "duration": 3.779
+    },
+    {
+      "text": "아닐 때에는",
+      "start": 3757.02,
+      "duration": 3.839
+    },
+    {
+      "text": "x - 1분의",
+      "start": 3758.819,
+      "duration": 5.701
+    },
+    {
+      "text": "FX - f1이 어떻다",
+      "start": 3760.859,
+      "duration": 6.541
+    },
+    {
+      "text": "F 프라임 gx와 같다",
+      "start": 3764.52,
+      "duration": 3.539
+    },
+    {
+      "text": "그런데",
+      "start": 3767.4,
+      "duration": 3.3
+    },
+    {
+      "text": "gx가 실수 전체의 집합에서 연속이고",
+      "start": 3768.059,
+      "duration": 5.641
+    },
+    {
+      "text": "f'x도 마찬가지이기 때문에이 우변",
+      "start": 3770.7,
+      "duration": 5.46
+    },
+    {
+      "text": "다시 말해서 f' gx가",
+      "start": 3773.7,
+      "duration": 4.5
+    },
+    {
+      "text": "실수 전체의 집합에서 연속",
+      "start": 3776.16,
+      "duration": 5.22
+    },
+    {
+      "text": "그러므로 1일 때 극한값과 함수값이",
+      "start": 3778.2,
+      "duration": 6.359
+    },
+    {
+      "text": "어떻다 같다 그래서",
+      "start": 3781.38,
+      "duration": 5.58
+    },
+    {
+      "text": "극한값 즉 리미트 x가 1로 다가갈",
+      "start": 3784.559,
+      "duration": 4.341
+    },
+    {
+      "text": "때",
+      "start": 3786.96,
+      "duration": 4.32
+    },
+    {
+      "text": "x-1보다 FX -",
+      "start": 3788.9,
+      "duration": 4.62
+    },
+    {
+      "text": "F1",
+      "start": 3791.28,
+      "duration": 2.24
+    },
+    {
+      "text": "즉",
+      "start": 3794.04,
+      "duration": 2.819
+    },
+    {
+      "text": "f' 1이",
+      "start": 3794.7,
+      "duration": 3.54
+    },
+    {
+      "text": "함수값인",
+      "start": 3796.859,
+      "duration": 5.76
+    },
+    {
+      "text": "F 프라인 g가 어떻다 같다",
+      "start": 3798.24,
+      "duration": 4.379
+    },
+    {
+      "text": "그런데 지금 가족관에서 f형이",
+      "start": 3803.64,
+      "duration": 4.86
+    },
+    {
+      "text": "마이너스 3이라고 했기 때문에",
+      "start": 3805.799,
+      "duration": 4.141
+    },
+    {
+      "text": "fx를",
+      "start": 3808.5,
+      "duration": 2.64
+    },
+    {
+      "text": "x³",
+      "start": 3809.94,
+      "duration": 3.179
+    },
+    {
+      "text": "+ ax의 제곱",
+      "start": 3811.14,
+      "duration": 3.8
+    },
+    {
+      "text": "+",
+      "start": 3813.119,
+      "duration": 4.101
+    },
+    {
+      "text": "bx-3이라고 두고",
+      "start": 3814.94,
+      "duration": 5.34
+    },
+    {
+      "text": "f'x를 먼저 계산을 해보면",
+      "start": 3817.22,
+      "duration": 7.26
+    },
+    {
+      "text": "3x의 제곱 플러스 2ax + b가",
+      "start": 3820.28,
+      "duration": 8.2
+    },
+    {
+      "text": "되는데이 2차 함수는 대칭축 즉 -",
+      "start": 3824.48,
+      "duration": 7.2
+    },
+    {
+      "text": "3분의 a에 대해서 대칭이다",
+      "start": 3828.48,
+      "duration": 5.099
+    },
+    {
+      "text": "그랬을 때",
+      "start": 3831.68,
+      "duration": 4
+    },
+    {
+      "text": "f프라임 1과 F 프라임 g1이",
+      "start": 3833.579,
+      "duration": 4.821
+    },
+    {
+      "text": "같다는 이야기는",
+      "start": 3835.68,
+      "duration": 2.72
+    },
+    {
+      "text": "g1이 그냥 1이던가",
+      "start": 3839.52,
+      "duration": 4.86
+    },
+    {
+      "text": "아니면이 대칭축의 대칭시킨 값 다시",
+      "start": 3841.339,
+      "duration": 6.78
+    },
+    {
+      "text": "말해서 마이너스 3분의 2A",
+      "start": 3844.38,
+      "duration": 5.52
+    },
+    {
+      "text": "-1이던가",
+      "start": 3848.119,
+      "duration": 4.661
+    },
+    {
+      "text": "그런데 이제 나 조건에서",
+      "start": 3849.9,
+      "duration": 4.98
+    },
+    {
+      "text": "gx의 최소값이 2분의 5라고 했기",
+      "start": 3852.78,
+      "duration": 3.72
+    },
+    {
+      "text": "때문에이",
+      "start": 3854.88,
+      "duration": 3.66
+    },
+    {
+      "text": "g1이 1이 될 수 없으므로",
+      "start": 3856.5,
+      "duration": 2.88
+    },
+    {
+      "text": "결국",
+      "start": 3858.54,
+      "duration": 3.38
+    },
+    {
+      "text": "g1은",
+      "start": 3859.38,
+      "duration": 2.54
+    },
+    {
+      "text": "- 3분의 2A - 1이다",
+      "start": 3862.74,
+      "duration": 4.099
+    },
+    {
+      "text": "그런데 이제 나 조건이 단순히 주일이",
+      "start": 3867.48,
+      "duration": 4.74
+    },
+    {
+      "text": "1이 아니라는 것만 알려주려고",
+      "start": 3869.7,
+      "duration": 5.46
+    },
+    {
+      "text": "했다기에는 최소값이 2분의 5라고",
+      "start": 3872.22,
+      "duration": 3.72
+    },
+    {
+      "text": "명확하게",
+      "start": 3875.16,
+      "duration": 4.5
+    },
+    {
+      "text": "지칭되어 있기 때문에 우리는 이제",
+      "start": 3875.94,
+      "duration": 5.04
+    },
+    {
+      "text": "왜 이렇게",
+      "start": 3879.66,
+      "duration": 3.54
+    },
+    {
+      "text": "디테일한 조건이 주어졌는지 가족과는",
+      "start": 3880.98,
+      "duration": 6.119
+    },
+    {
+      "text": "좀 더 분석을 해보자면 자 여기 있는",
+      "start": 3883.2,
+      "duration": 7.32
+    },
+    {
+      "text": "지금이 평균 변화율이라는 거는",
+      "start": 3887.099,
+      "duration": 6.841
+    },
+    {
+      "text": "그래프로 봤을 때 x fx와 1 F1",
+      "start": 3890.52,
+      "duration": 5.24
+    },
+    {
+      "text": "사이에",
+      "start": 3893.94,
+      "duration": 4.26
+    },
+    {
+      "text": "두 점 사이의 기울기 다시 말해서",
+      "start": 3895.76,
+      "duration": 6.18
+    },
+    {
+      "text": "선분의 기울기를 의미하기 때문에",
+      "start": 3898.2,
+      "duration": 3.74
+    },
+    {
+      "text": "그래프 개형을 간략하게 그런 생각을",
+      "start": 3902.52,
+      "duration": 5.039
+    },
+    {
+      "text": "해보면 예를 들어서 yfor fx가",
+      "start": 3904.14,
+      "duration": 6
+    },
+    {
+      "text": "이렇게 생겼다고 했을 때 여기 이제",
+      "start": 3907.559,
+      "duration": 5.641
+    },
+    {
+      "text": "1 f1이 있다면",
+      "start": 3910.14,
+      "duration": 6.78
+    },
+    {
+      "text": "이 FX 위에 점들과 1 f1을",
+      "start": 3913.2,
+      "duration": 4.619
+    },
+    {
+      "text": "연결한",
+      "start": 3916.92,
+      "duration": 3.48
+    },
+    {
+      "text": "기울기의 값이 보다 바로",
+      "start": 3917.819,
+      "duration": 3.361
+    },
+    {
+      "text": "f'",
+      "start": 3920.4,
+      "duration": 1.98
+    },
+    {
+      "text": "gx이다",
+      "start": 3921.18,
+      "duration": 3.54
+    },
+    {
+      "text": "그러면 언제이 기울기가 최소인지 한번",
+      "start": 3922.38,
+      "duration": 5.06
+    },
+    {
+      "text": "살펴보니까",
+      "start": 3924.72,
+      "duration": 2.72
+    },
+    {
+      "text": "이렇게",
+      "start": 3928.2,
+      "duration": 7.2
+    },
+    {
+      "text": "그 다른 점에서 접할 때 바로이",
+      "start": 3931.2,
+      "duration": 7.08
+    },
+    {
+      "text": "평균 변화율이 최소가 되는 걸",
+      "start": 3935.4,
+      "duration": 4.64
+    },
+    {
+      "text": "확인할 수 있겠고",
+      "start": 3938.28,
+      "duration": 4.68
+    },
+    {
+      "text": "그러면이 최소가 됐을 때",
+      "start": 3940.04,
+      "duration": 3.94
+    },
+    {
+      "text": "f'",
+      "start": 3942.96,
+      "duration": 2.46
+    },
+    {
+      "text": "gx가",
+      "start": 3943.98,
+      "duration": 4.22
+    },
+    {
+      "text": "이 값과 같기 위해서는",
+      "start": 3945.42,
+      "duration": 5.639
+    },
+    {
+      "text": "결국이 gx가 될 수 있는 곳이 자",
+      "start": 3948.2,
+      "duration": 6.659
+    },
+    {
+      "text": "여기 평행한 이점 그래서 여기 또는",
+      "start": 3951.059,
+      "duration": 7.04
+    },
+    {
+      "text": "여기가 바로",
+      "start": 3954.859,
+      "duration": 3.24
+    },
+    {
+      "text": "이 평균 변화율이 최소일 때",
+      "start": 3959.46,
+      "duration": 3.78
+    },
+    {
+      "text": "즉",
+      "start": 3962.7,
+      "duration": 2.94
+    },
+    {
+      "text": "F 프라임 gx가",
+      "start": 3963.24,
+      "duration": 5.4
+    },
+    {
+      "text": "최소",
+      "start": 3965.64,
+      "duration": 3
+    },
+    {
+      "text": "즉 m일 때이 gx가 알파 아니면",
+      "start": 3969.18,
+      "duration": 4.76
+    },
+    {
+      "text": "베타이다",
+      "start": 3978.48,
+      "duration": 2.42
+    },
+    {
+      "text": "그럼 이때 만약에",
+      "start": 3981.9,
+      "duration": 3.08
+    },
+    {
+      "text": "gx의 최소값이 2분의 5라고 했기",
+      "start": 3986.579,
+      "duration": 4.581
+    },
+    {
+      "text": "때문에",
+      "start": 3988.98,
+      "duration": 2.18
+    },
+    {
+      "text": "2분의 5의 위치를 2분의 5의",
+      "start": 3991.2,
+      "duration": 6.379
+    },
+    {
+      "text": "위치를 만약에 뭐",
+      "start": 3993.96,
+      "duration": 3.619
+    },
+    {
+      "text": "이런 곳에 2분의 5라고 생각을",
+      "start": 3998.299,
+      "duration": 5.04
+    },
+    {
+      "text": "해보게 된다면",
+      "start": 4000.74,
+      "duration": 2.599
+    },
+    {
+      "text": "f'",
+      "start": 4004.339,
+      "duration": 2.361
+    },
+    {
+      "text": "즉",
+      "start": 4007.039,
+      "duration": 3.3
+    },
+    {
+      "text": "gx가 1/2 이상일 때 접선의",
+      "start": 4007.94,
+      "duration": 5.52
+    },
+    {
+      "text": "기울기가 이렇게",
+      "start": 4010.339,
+      "duration": 5.46
+    },
+    {
+      "text": "이 m보다도 작은 곳이 존재한단",
+      "start": 4013.46,
+      "duration": 3.54
+    },
+    {
+      "text": "말이지",
+      "start": 4015.799,
+      "duration": 2.161
+    },
+    {
+      "text": "그러면",
+      "start": 4017,
+      "duration": 4.02
+    },
+    {
+      "text": "m보다도 작은 곳은이",
+      "start": 4017.96,
+      "duration": 5.04
+    },
+    {
+      "text": "값이 F 프라임 gx가",
+      "start": 4021.02,
+      "duration": 4.26
+    },
+    {
+      "text": "m보다도 작게 되면 그걸 만족하는",
+      "start": 4023,
+      "duration": 4.68
+    },
+    {
+      "text": "좌변의 값이 없기 때문에 2분의 5가",
+      "start": 4025.28,
+      "duration": 5.88
+    },
+    {
+      "text": "이런 곳에 있으면이 가족관에이식이",
+      "start": 4027.68,
+      "duration": 4.859
+    },
+    {
+      "text": "성립할 수 없다는 걸 알 수 있게",
+      "start": 4031.16,
+      "duration": 2.28
+    },
+    {
+      "text": "되고",
+      "start": 4032.539,
+      "duration": 2.701
+    },
+    {
+      "text": "결국은 2분의 5가 이곳에 있으면 안",
+      "start": 4033.44,
+      "duration": 4.379
+    },
+    {
+      "text": "되기 때문에 그럼 마찬가지로 이곳에",
+      "start": 4035.24,
+      "duration": 5.099
+    },
+    {
+      "text": "있더라도 알파가 베타 사이에 2분의",
+      "start": 4037.819,
+      "duration": 5
+    },
+    {
+      "text": "5가 있더라도",
+      "start": 4040.339,
+      "duration": 2.48
+    },
+    {
+      "text": "2분의 5일 때",
+      "start": 4043.119,
+      "duration": 5.521
+    },
+    {
+      "text": "gx가 2분의 5일 때의 값과",
+      "start": 4045.799,
+      "duration": 5.221
+    },
+    {
+      "text": "똑같은이 평균 변화율 값이 존재하지",
+      "start": 4048.64,
+      "duration": 3.88
+    },
+    {
+      "text": "않기 때문에",
+      "start": 4051.02,
+      "duration": 4.2
+    },
+    {
+      "text": "결론적으로 2분의 5는 알파 베타",
+      "start": 4052.52,
+      "duration": 4.92
+    },
+    {
+      "text": "사이에 있어도 안되고 알파보다 작은",
+      "start": 4055.22,
+      "duration": 4.379
+    },
+    {
+      "text": "곳에 있어도 안 된다",
+      "start": 4057.44,
+      "duration": 4.08
+    },
+    {
+      "text": "그렇다면",
+      "start": 4059.599,
+      "duration": 2.821
+    },
+    {
+      "text": "그렇다면",
+      "start": 4061.52,
+      "duration": 3.18
+    },
+    {
+      "text": "베타보다 큰 곳에 있으면 안 되는가",
+      "start": 4062.42,
+      "duration": 4.08
+    },
+    {
+      "text": "근데 여기서 보니까",
+      "start": 4064.7,
+      "duration": 5.099
+    },
+    {
+      "text": "gx가 알파 또는 베타라는 값은",
+      "start": 4066.5,
+      "duration": 5.64
+    },
+    {
+      "text": "적어도 하나는 가지고 있어야 하기",
+      "start": 4069.799,
+      "duration": 3.481
+    },
+    {
+      "text": "때문에",
+      "start": 4072.14,
+      "duration": 2.64
+    },
+    {
+      "text": "결론적으로 우리는",
+      "start": 4073.28,
+      "duration": 2.48
+    },
+    {
+      "text": "결론적으로",
+      "start": 4074.78,
+      "duration": 4.559
+    },
+    {
+      "text": "우리는이 상황을 통해서",
+      "start": 4075.76,
+      "duration": 6.88
+    },
+    {
+      "text": "베타가 얼마일 수밖에 없다 2분의",
+      "start": 4079.339,
+      "duration": 5.46
+    },
+    {
+      "text": "5일 수밖에 없다 다 다시 한번",
+      "start": 4082.64,
+      "duration": 4.679
+    },
+    {
+      "text": "얘기하자면 만약에",
+      "start": 4084.799,
+      "duration": 5.581
+    },
+    {
+      "text": "베타가 2분의 5가 아니라 알파나",
+      "start": 4087.319,
+      "duration": 5.581
+    },
+    {
+      "text": "베타 중에 적어도 하나를 그 gx가",
+      "start": 4090.38,
+      "duration": 4.56
+    },
+    {
+      "text": "가져야 되기 때문에",
+      "start": 4092.9,
+      "duration": 3.899
+    },
+    {
+      "text": "베타보다 작은 곳의 분명히 이분의",
+      "start": 4094.94,
+      "duration": 3.359
+    },
+    {
+      "text": "5가 있을 텐데",
+      "start": 4096.799,
+      "duration": 3.781
+    },
+    {
+      "text": "베타보다 작은 곳에 2분의 5를 잡게",
+      "start": 4098.299,
+      "duration": 3.321
+    },
+    {
+      "text": "된다면",
+      "start": 4100.58,
+      "duration": 4.8
+    },
+    {
+      "text": "이 F 프라임 2분의 5를 만족하는",
+      "start": 4101.62,
+      "duration": 7.3
+    },
+    {
+      "text": "F 프라임 1/2를 만족하는이",
+      "start": 4105.38,
+      "duration": 8.76
+    },
+    {
+      "text": "x - 1분의 fx - f1이",
+      "start": 4108.92,
+      "duration": 5.22
+    },
+    {
+      "text": "존재하지 않는다 왜 얘가이 값의",
+      "start": 4114.259,
+      "duration": 5.06
+    },
+    {
+      "text": "최소값인",
+      "start": 4116.719,
+      "duration": 2.6
+    },
+    {
+      "text": "얘가 n보다 크거나 같다고 했는데",
+      "start": 4120.259,
+      "duration": 4.621
+    },
+    {
+      "text": "얘가 어떻게 때문에 m보다",
+      "start": 4122.48,
+      "duration": 5.779
+    },
+    {
+      "text": "작기 때문에 이걸 만족하는",
+      "start": 4124.88,
+      "duration": 3.379
+    },
+    {
+      "text": "x 값이 존재하지 않게 돼서",
+      "start": 4129.62,
+      "duration": 4.079
+    },
+    {
+      "text": "결국은 이곳에 2분의 5가 있을 수",
+      "start": 4131.54,
+      "duration": 3.42
+    },
+    {
+      "text": "없으므로",
+      "start": 4133.699,
+      "duration": 4.881
+    },
+    {
+      "text": "베타가 2분의 5일 수밖에 없다",
+      "start": 4134.96,
+      "duration": 3.62
+    },
+    {
+      "text": "그러면",
+      "start": 4140,
+      "duration": 2.64
+    },
+    {
+      "text": "우리는이",
+      "start": 4140.92,
+      "duration": 4.419
+    },
+    {
+      "text": "접선이 직선의 방정식은",
+      "start": 4142.64,
+      "duration": 6.86
+    },
+    {
+      "text": "y컬 MX + n이라고 한다면",
+      "start": 4145.339,
+      "duration": 4.161
+    },
+    {
+      "text": "FX",
+      "start": 4150.199,
+      "duration": 4.881
+    },
+    {
+      "text": "= MX +",
+      "start": 4151.64,
+      "duration": 8.4
+    },
+    {
+      "text": "n의 방정식의 해가 1과 2분의",
+      "start": 4155.08,
+      "duration": 6.88
+    },
+    {
+      "text": "5 물론 여기서 2분의 5는 중근이기",
+      "start": 4160.04,
+      "duration": 3.06
+    },
+    {
+      "text": "때문에",
+      "start": 4161.96,
+      "duration": 2.219
+    },
+    {
+      "text": "결국",
+      "start": 4163.1,
+      "duration": 3.42
+    },
+    {
+      "text": "FX 컬",
+      "start": 4164.179,
+      "duration": 3.66
+    },
+    {
+      "text": "0에",
+      "start": 4166.52,
+      "duration": 3.38
+    },
+    {
+      "text": "1차의",
+      "start": 4167.839,
+      "duration": 5.281
+    },
+    {
+      "text": "계수와이 창의 개수는",
+      "start": 4169.9,
+      "duration": 4.66
+    },
+    {
+      "text": "똑같기 때문에",
+      "start": 4173.12,
+      "duration": 2.219
+    },
+    {
+      "text": "결국",
+      "start": 4174.56,
+      "duration": 3.179
+    },
+    {
+      "text": "fx에이 창의 개수인",
+      "start": 4175.339,
+      "duration": 4.561
+    },
+    {
+      "text": "a가이 세 근의 합의 부호가 반대",
+      "start": 4177.739,
+      "duration": 3.96
+    },
+    {
+      "text": "다시 말해서",
+      "start": 4179.9,
+      "duration": 3.6
+    },
+    {
+      "text": "-6인 거를",
+      "start": 4181.699,
+      "duration": 3.901
+    },
+    {
+      "text": "계산해 낼 수 있다",
+      "start": 4183.5,
+      "duration": 3.299
+    },
+    {
+      "text": "그럼",
+      "start": 4185.6,
+      "duration": 5.96
+    },
+    {
+      "text": "a가 -6이 되니까 아까 구한",
+      "start": 4186.799,
+      "duration": 4.761
+    },
+    {
+      "text": "g1의 값은 얼마가 되지",
+      "start": 4193.04,
+      "duration": 3.139
+    },
+    {
+      "text": "g의 값은",
+      "start": 4196.82,
+      "duration": 2.48
+    },
+    {
+      "text": "3이 된다 그럼 이제 우리는 거의 다",
+      "start": 4203.06,
+      "duration": 5.7
+    },
+    {
+      "text": "끝났는데 다시 정리를 해보면",
+      "start": 4206.06,
+      "duration": 3.96
+    },
+    {
+      "text": "fx는",
+      "start": 4208.76,
+      "duration": 2.54
+    },
+    {
+      "text": "x 세제곱",
+      "start": 4210.02,
+      "duration": 3
+    },
+    {
+      "text": "-6x의 제곱",
+      "start": 4211.3,
+      "duration": 2.52
+    },
+    {
+      "text": "+",
+      "start": 4213.02,
+      "duration": 3.659
+    },
+    {
+      "text": "bx-3이고 자 다 조건에서 아주",
+      "start": 4213.82,
+      "duration": 5.44
+    },
+    {
+      "text": "우리가 쓰지 않은 조건이 있었지 바로",
+      "start": 4216.679,
+      "duration": 5.581
+    },
+    {
+      "text": "f-726이다",
+      "start": 4219.26,
+      "duration": 3
+    },
+    {
+      "text": "즉",
+      "start": 4222.62,
+      "duration": 3.74
+    },
+    {
+      "text": "F G1",
+      "start": 4223.64,
+      "duration": 2.72
+    },
+    {
+      "text": "즉 f3이",
+      "start": 4226.699,
+      "duration": 4.141
+    },
+    {
+      "text": "6이라고 했기 때문에 대입을 해본다면",
+      "start": 4228.5,
+      "duration": 5.34
+    },
+    {
+      "text": "3B",
+      "start": 4230.84,
+      "duration": 3
+    },
+    {
+      "text": "-32",
+      "start": 4234.38,
+      "duration": 3.799
+    },
+    {
+      "text": "6이다 그래서 우리는 b가 12",
+      "start": 4236.179,
+      "duration": 3.901
+    },
+    {
+      "text": "그래서 결국",
+      "start": 4238.179,
+      "duration": 3.941
+    },
+    {
+      "text": "b까지 모두 구했기 때문에",
+      "start": 4240.08,
+      "duration": 4.639
+    },
+    {
+      "text": "fx를",
+      "start": 4242.12,
+      "duration": 2.599
+    },
+    {
+      "text": "구했다는 말이 되고",
+      "start": 4244.82,
+      "duration": 2.78
+    },
+    {
+      "text": "이때 우리한테",
+      "start": 4248.8,
+      "duration": 4.419
+    },
+    {
+      "text": "f4의 값을 물어봤기 때문에",
+      "start": 4250.94,
+      "duration": 5.279
+    },
+    {
+      "text": "f4를 계산해 보게 되면 16",
+      "start": 4253.219,
+      "duration": 6.061
+    },
+    {
+      "text": "- 3이니까 얼마 13",
+      "start": 4256.219,
+      "duration": 7.041
+    },
+    {
+      "text": "그러므로 마지막 22번에 정답은",
+      "start": 4259.28,
+      "duration": 3.98
+    },
+    {
+      "text": "3",
+      "start": 4265.94,
+      "duration": 2
+    },
+    {
+      "text": "자 이렇게 공통영역 22번 즉",
+      "start": 4275.3,
+      "duration": 5.46
+    },
+    {
+      "text": "공통영역 마지막 문학 22번의 끝으로",
+      "start": 4278.54,
+      "duration": 4.08
+    },
+    {
+      "text": "이제 모든 공통적인 문제를 같이",
+      "start": 4280.76,
+      "duration": 4.16
+    },
+    {
+      "text": "풀어봤는데",
+      "start": 4282.62,
+      "duration": 2.3
+    },
+    {
+      "text": "확실히 이제 최근 수능이나 모의고사",
+      "start": 4285.739,
+      "duration": 6.96
+    },
+    {
+      "text": "트렌드가 이제 유형화되지 않은 문제들",
+      "start": 4288.92,
+      "duration": 4.92
+    },
+    {
+      "text": "4점짜리 문제들 같은 경우에는",
+      "start": 4292.699,
+      "duration": 3.061
+    },
+    {
+      "text": "유형화되지 않는 문제들을 출제하기",
+      "start": 4293.84,
+      "duration": 4.379
+    },
+    {
+      "text": "위해서 노력한 흔적이 보이기 때문에",
+      "start": 4295.76,
+      "duration": 4.74
+    },
+    {
+      "text": "학생들의 체감 난이도는 이제 한 문제",
+      "start": 4298.219,
+      "duration": 4.921
+    },
+    {
+      "text": "한 문제 파고드렸을 때 난이도 보다는",
+      "start": 4300.5,
+      "duration": 4.26
+    },
+    {
+      "text": "훨씬 더 어렵게 느껴졌을 거라고",
+      "start": 4303.14,
+      "duration": 5.22
+    },
+    {
+      "text": "생각을 해 그래서 이제 아무래도 끝난",
+      "start": 4304.76,
+      "duration": 6.12
+    },
+    {
+      "text": "시험이다 보니까 너무 이제 큰 뭐",
+      "start": 4308.36,
+      "duration": 4.68
+    },
+    {
+      "text": "미련보다는",
+      "start": 4310.88,
+      "duration": 3.779
+    },
+    {
+      "text": "결과를 겸허히 받아들일 줄 아는",
+      "start": 4313.04,
+      "duration": 4.94
+    },
+    {
+      "text": "자세도 필요하다고 생각을 하고",
+      "start": 4314.659,
+      "duration": 3.321
+    },
+    {
+      "text": "이제 아무래도 상대 평가이다 보니까",
+      "start": 4318.32,
+      "duration": 3.48
+    },
+    {
+      "text": "이제",
+      "start": 4320.179,
+      "duration": 3.421
+    },
+    {
+      "text": "본인의 점수만 가지고 잘 봤다 못",
+      "start": 4321.8,
+      "duration": 5.399
+    },
+    {
+      "text": "봤다를 말하기보다는 이제 그",
+      "start": 4323.6,
+      "duration": 5.76
+    },
+    {
+      "text": "앞으로 나오게 될",
+      "start": 4327.199,
+      "duration": 5.161
+    },
+    {
+      "text": "등극하신다 이런 것들을 참고해서 잘",
+      "start": 4329.36,
+      "duration": 5.28
+    },
+    {
+      "text": "입시전략을 짤 수 있길 바랄게 그럼",
+      "start": 4332.36,
+      "duration": 3.42
+    },
+    {
+      "text": "이제 우리는",
+      "start": 4334.64,
+      "duration": 3.559
+    },
+    {
+      "text": "다음 영상에서 선택과목으로 다시",
+      "start": 4335.78,
+      "duration": 4.64
+    },
+    {
+      "text": "만나볼 수 있도록 하자",
+      "start": 4338.199,
+      "duration": 6.721
+    },
+    {
+      "text": "다들 모두 수능 보느라 고생했어",
+      "start": 4340.42,
+      "duration": 4.5
+    },
+    {
+      "text": "안녕",
+      "start": 4345.14,
+      "duration": 2
+    },
+    {
+      "text": "[음악]",
+      "start": 4350.68,
+      "duration": 12.5
+    },
+    {
+      "text": "[박수]",
+      "start": 4360.59,
+      "duration": 6.98
+    },
+    {
+      "text": "[음악]",
+      "start": 4363.18,
+      "duration": 8.32
+    },
+    {
+      "text": "[박수]",
+      "start": 4367.57,
+      "duration": 11.32
+    },
+    {
+      "text": "[음악]",
+      "start": 4371.5,
+      "duration": 7.39
+    }
+  ],
+  "non_timestamped": "[음악] [박수] [음악] [박수] [음악] [박수] [음악] 자 이번 시간 우리가 같이 풀어볼 문제는 드디어 대망의 2023학년도 대학 수학능력시험 수학 영역 문제가 되겠다 그래서 이제이 수능이라는 것은 결국 우리의 초중고의 마지막 결실을 맺는 가장 중요한 시험이기 때문에 거두절미하고 1번부터 같이 살펴보도록 할게 1번 2의 루트 2 제곱 분의 4의 2+루트 2 제곱의 값은 그래서 간단한 지수 계산 문제이기 때문에 먼저 밑으로 되어 있는 부분을 정리해보면 2에 2-루트 2 제곱이 되고이 값의 2+루트 2 제곱이기 때문에 지수끼리 곱하게 되면 2의 제곱해서 계산하면 얼마가 되겠다 4가 되겠다 그러므로 1번의 정답은 2번 리미트 x가 무한대로 갈 때 x + 5분의 루트 x 제곱 마이너스 2 + 3x의 값은 자 우리가 흔히 보는 무한대분의 무한대 극한값 계산이기 때문에 결국 최고창에 계속 원래 이제 정석대로 풀자면 분모 분자를 x로 나눠야겠지만 우리는 단순 계산으로 최고 차량의 개수만 비교해도 된다는 걸 알고 있다 그래서 분모 분자 모두 최고창을 1차라고 볼 수 있기 때문에 분모 일창의 개수 1 분자 1차항의 계수 물론 루트 안에 있지만 루트 1이기 때문에 루트 1 + 3 그래서 계산하면 얼마다 4가 되겠다 그러므로 이번에 정답은 4 이름을 알 수 있다 그런데 문제에서 공비가 양수인 등비수열이라고 했기 때문에 결국 공비알은 얼마가 되겠다 2분의 1이 되겠다 그럼 이제 우리는 공비가 1/2인 걸 알았기 때문에 이걸 이용해서 첫 번째 A2 + a4를 간단히 나타내보면 결국 2분의 1 a + 1/2의 세제곱 즉 8분의 1 a 그래서 8분의 5 a가 30이라는 말이기 때문에 결국 우리가 구하고자 하는 첫 번째 항인 a는 얼마가 되겠다 8 그래서 3번의 정답은 1번 4번 다음 fx에 대하여 함수 gx를 gx는 x제곱 fx라 하자 f2가 1 f'2가 3일 때 g프라임 이해 값은 그래서 이제 gx가 x 제곱과 fx의 곱으로 주어졌기 때문에 곱미분을 이용하게 되면 g프라임 x는 앞에 거 미분하고 뒤에는 그냥 쓰고 + 이번에는 앞에 거 그냥 쓰고 뒤에꺼 미분하고 그랬을 때 g프라임 e라는 것은 4f22 + 4f 프라임 2인데 이때 fe랑 f'2가 주어졌으므로 대입을 해보게 되면 간단하게 16인 걸 알 수 있다 그래서 4번의 정답은 3번 5번 탄젠트 세타가 0보다 작고 코사인 2분의 파이 더하기 세타가 5분의 루트 5일 때 코사인 세타의 값은 자 지금 코사인 2분의 파이 더하기 세타는 간단히 나타내보면 -사인 세타이기 때문에이 값이 5분의 루트 5라는 것은 사인 세타가 - 5분의 루트 5라는 것이 되고 지금 탄젠트 세타가 0보다 작다고 했는데 탄젠트 세타가 코사인 분의 사인인데 사인도 음수이기 때문에 결국 우린 이걸 통해서 코사인 스타는 0보다 큰 양수인 걸 알 수 있다 그리고 이때 사인적으로 더하기 코사인 제곱이 1인 걸 이용해서 코사인 세타를 계산해 보면 결국 우리가 구하고자 하는 코사인 세타는 얼마 5분의 2루트 그래서 5번의 정답은 5 6번 함수 fx는 2x³ - 9x² + ax + 5는 x=1에서 극대이고 x의 컬 b에서 극소이다 a+b의 값은 그래서 그때 극소이니까이 3차 함수가 극대 극소인 점에서는 미분계수가 0이기 때문에 미분을 해보면 f'x는 6x의 제곱 마이너스 18x + a가 되고 이때 XD 코 1에서 극대이므로 f'1 즉 a - 12가 0이 되어야 된다 그래서 a의 값은 얼마 12 그럼 a를 대입을 해서 미분을 해보면 6x-1 x -2이기 때문에 1에서 극대 2에서 극소 다시 말해서 b의 값이 얼마 2 그러므로 구하고자 하는 a+b의 값은 12 + 2니까 14가 되므로 6번의 정답은 2 번 7번 모든 항이 양수이고 첫째항과 공차가 같은 등차수열 an이 시그마 k 퀄리 1에서부터 15까지 루트 AK + 루트 ak+1은 2를 만족시킬 때 a4의 값은 그래서 첫 모든 항이 양수이면서 첫 장과 공차가 같은 등차수열이라고 했기 때문에 우리는 a에는 a 곱하기 n이라고 둘 수가 있겠고 그래서 문제에서 시그마 값을 정리해보면 시그마 k 코일에서부터 15까지 자 루트 AK + 루트 AK + 1분의 1 그러면 [음악] 계산의 편의성을 위해서 루트 a분의 1을 앞으로 끄집어 낸 다음에 계산을 해보면 루트 a분의 1 시그마 k 코디에서부터 15까지 루트 K +루트 k+1이다 그러면이 값이 분모의 유리화를 통해서 루트 k+1 - 루트 k로 정리해 줄 수가 있겠고 이때 1부터 15까지 대입을 하게 되면 가운데는 다 날라가고 루트 16과 -1만 남기 때문에 즉 마이너스 루트 1만 남기 때문에 결국 루트 a분의 3이 그래서 결국 a를 계산해 보면 a가 4분의 9라는 이야기가 되고 우리가 원하는이 사의 값은 4a를 묶고 있는 거기 때문에 구하고자 하는 a4는 얼마가 되겠다 9가 되겠다 그래서 보기에서 골라 보면 7번의 정답은 4번 8번 점 0 콤마 4에서 곡선 y는 x³ -x + 2의 근 접선의 x 절편은 그래서 곡선밖에 한 점에서 그은 접선의 방식을 일단 구해야 되기 때문에 먼저 주어진 3차 함수를 미분해 보면 3x²-1이고 저 3차 함수 위에 처음 t 콤마 t^3 - t + 2에서의 접선의 방식을 계산해 보게 되면 y콜 3t 제곱 마이너스 1 X t를 넣어서이 값이 나와야 되니까 -2t의 세제곱 + 2 이렇게 이제 접선의 방식을 구해줄 수 있고이 접선의 방정식이 0 4를 지나야 되기 때문에 0을 대입해 보게 되면 4는 -2p의 세제곱 더하기 2 즉 et의 세제곱이 -2이기 때문에 t의 세제곱이 -1이니까 t가 얼마다 -1이다 그래서 대입을 해서 결국 접선의 방식을 구해 보면이 X + 4가 되고이 접선은 x절편을 물어봤기 때문에이 값이 0이 되는 x를 계산하면 얼마 -2 그러므로 8번의 정답은 4번 9번 함수 fx는 a - 루트 3z ex가 닫힌구간 -6분의 파이부터 b까지 해서 최대값 7 최솟값 3을 가질 때 a 곱하기 b의 값은 자 지금 탄젠트 ex가 들어간 함수이기 때문에 주기가 2분의 파이가 되고 그래서 그 주기 안에 마이너스 6분의 파이랑 b가 모두 있어야지만 자 지금 점근 생각을 해보면 xical -2분의 파이랑 아니지 - 4분의 파이 그 다음에 x= 1/4이 사이에 지금 FX 그래프는 이런 탄젠트 그래프가 되는데 만약에 이제 저 다친 구간의 범위가이 범위를 벗어나게 된다면 최댓값 최소값이 존재하지 않는다 즉 -6분의 파이부터 b까지 다 친구간에이 마이너스 4분의 파이와 4분의 파이 안에서만 정의를 했을 때 최대 최소가 존재할 수 있고이 4분의 파일을 넘는 순간 최대 최소 모두 존재하지 않게 되므로 결국 이제 우리가 알고 있는 b는 우리가 구해야 하는 b는 기본적으로 어떻다 4분의 파이 보다는 작다 이때이 다친 구간에서 주어진 함수 fx가 단순하게 감소하는 함수이기 때문에 결국 최대값은 -6분의 파이일 때 최대값을 갖게 되고 그래서 테이블에서 계산을 해보면 a - 루트 3 곱하기 탄젠트 - 3분의 파이 그래서 a + 3인 거를 정리할 수 있겠고이 값이 7이 되어야 하기 때문에 a의 값은 얼마가 된다 4가 되겠다 그리고 이때이 다친 구간에서 b의 뜻 최소이기 때문에 결국 최소값은 fb가 되고 fb는 a 마이너스 루트 3 탄젠트이 b인데이 값이 3이다 근데 이제 우리는 a가 4라는 걸 알고 있기 때문에 탄젠트이 b가 3분의 루트 3이 되어야 하므로이 1/4보다 작은 비의 값 중에 물론 6분의 파이보다는 큰 b이겠지 그러한 값 중에 3분의 루트 3이 되도록 하는 b는 얼마가 된다 탄젠트 6분의 파이가 3분의 루트 3이니까 b는 12분의 그래서 이렇게 a랑 b를 모두 구했기 때문에 우리가 구하고자 하는 a 곱하기 b의 값은 얼마가 된다 3분의 파이가 된다 그래서 보기에서 골라 보니까 9번에 정답은 3번 10번 두 곡선 y=x^3 + x제곱 y는 -x² + k와 y축으로 둘러싸인 부분의 넓이를 a 그 다음에 마찬가지로이 두 곡선과 이번엔 직선 x=2로 둘러싼 부분의 넓이를 b라 하자 ab의 넓이가 같을 때 상수 k의 값은 그래서 단 k는 4보다는 크고 5보다는 작다 그래서 두 그 부분에 넓이 즉 a랑 b의 넓이가 같기 때문에 결국 우리는 0부터 2까지 0부터 2까지 x³ + X 제곱에서 -x 제곱을 더 x 제곱 + k를 적분한 값이 얼마가 나와야 한다 0이 나와야 한다는 걸 알고 있다 그래서 계산을 해보면 4분의 1 x의 4제곱 그 다음에 + 2x 제곱이니까 3분의 2x 세제곱 마이너스 kx 0부터 2까지 그래서 계산을 해보면 4 + 3분의 16 -2k가 0이므로 k는 2 + 3분의 8 다시 말해서 3분의 14인 거를 구할 수 있겠다 보기에서 골라 보면 10번의 정답은 4 번 11번 그림과 같이 사각형 abcd가 한 원에 내접하고 ab의 길이가 5 그 다음에 반지름의 길이는 그래서 문제에서 말한 조건들을 그림에 나타내 보면 ab의 길이 5 b의 길이 3루트 5 ad의 길이 7 그리고 이때요 각각요 각이 같다 그래서이 두각을 모두 세타라고 했을 때 자 그러면 우리가 알고 있는 코사인 법칙을 쓰기 위해서 이제이 bc의 길이를 a라고 한다면 원주각이 같기 때문에 cd의 길이 또한 a 그래서 삼각형 abc와 삼각형 act에서 모두 코사인 법칙을 써보게 되면 a의 제곱은 5의 제곱 즉 25 + 3루트 5의 제곱 45 - 2 곱하기 5 곱하기 3루트 5니까 36.5 코사인 세타 그 다음에 이번에는 삼각형 acd에서 해보게 되면 45 + 7의 제곱 49 - 2 곱하기 7 곱하기 3루트 즉 42루트 코사인 세타가 같다 그래서 11 루트 코사인 세타가 24이기 때문에 결국 코사인 세타는 루트 오븐에 2가 되고 이걸 이제 대입을 해서 a²을 계산을 해보면 루트 나누고 이러고 보면 60을 빼면 되겠지 그래서 a²의 10이기 때문에 a의 길이가 얼마 루트 10 그러면 우리는 우리가 구하고자 하는 거는이 삼각형 abc의 외접원의 반지름의 길이라고 볼 수 있기 때문에 사인 법칙을 통해서 sine 세타 분의 맞은편에 있는 길이 즉 a는 루트 10이 값이이 r과 같다는 걸 알 수 있는데 지금 코사인 세타가 루트 5분의 2인 걸 통해서 사인 스타는 1인 거를 쉽게 계산할 수 있다 그래서 이걸 통해서 결국 r을 계산해 본다면 2분의 루트 50 즉 1/2가 우리가 구하고자 하는 저 외접원의 반지름이 되겠다 그래서 보기에서 골라 보니까 11번에 정답은 1번 12번 실수 전체의 집합에서 연속인 함수 fx가 다음 조건을 만족시킨다 조건을 보니까 x가 n-1보다 커나 같고 n보다 작을 때 절댓값 fx는 6x-n + 1 x-n이다 단에는 자연수 열린 구간 0부터 4 사이에서 정의된 함수 gx는 인테그랄 0부터 x까지 ftdt-∫ 먼저 우리는 gx로 가기 전에 일단 FX 먼저 생각을 해볼 필요가 있는데 절댓값 fx는 절댓값 6x-n + 1 x-n 그래서 지금이 안에 있는 2차 함수가 n-1과 n일 때 모두 0인데 절대값 a가 절댓값 b라는 말은 a가 B 또는 -b라는 말이기 때문에 결국 fx는 n-1부터 n 사이에서 이렇게 아래로 블록인 2차함을 쓰일 수도 있고 아니면 이렇게 위로 블록이 참을 수도 있다 그런데 그건 지금 n-1부터 n까지씩 구간이 달라질 때마다 아래로 부르는지 위로 볼록인지는 이제 아래에 있는 조건을 보고 판단을 해야겠지 이때 열린 구간 0부터 사이에서 정의당하면서 gx가 이와 같이 생겼는데 자 그런데 지금 gx를 잠깐 다시 써보면 0부터 x까지 ft dt고 자 미분의 편의성을 위해서 마이너스를 플러스로 바꾸고 아래 끝 위 끝을 바꿔서 써보면 4부터 x까지 ft DT 이렇게 쓸 수 있기 때문에 우리는 gx를 미분했을 때 왼쪽 미분에도 FX 오른쪽 그 항을 미분해도 FX 즉 efx인 걸 알게 되고 이제 F 자연수는 당연히 0이기 때문에 f2가 0이면서 극소라고 했어 g프라임이 gx가 x=2에서 극소값 0 극소값이자 최소값이 0을 갖는다는 말은 g프라임 x가 f가 g프라임 2가 0이면서 극소가 되려면 그 전에는 - 그 이후엔 + 그래야지만 감소하다가 증가하기 때문에 극소라고 확인할 수 있다 그럼 이걸 바탕으로 fx의 그래프를 생각을 해 본다면 0부터 4까지 자이 바로 직전에는 음수니까 이렇게 아래로 블록인 그래프라는 이야기고이 이후에는 플러스니까 이렇게 위로 블록인 그래프라는 이야기다 그때이 g2의 값이 0이라고 했는데 g2의 값이 0이라는 거는 0부터 2까지 부호가 있는 넓이에서 2부터 4까지 부호가 있는 넓이를 뺐을 때 0이다 다시 말해서 이쪽 부분에 넓이와 이쪽 부분에 보호가 있는 넓이가 어떻다 같다 그래서 그렇게 될 수 있도록 아래로 블록을 정리해주면 결국 이쪽 위로 불로 이쪽 아래로 블록일 때이 g2의 값이 0이 될 수 있다는 걸 알 수 있다 이때만 0이 될 수 있다는 걸 알 수 있다 그래서 이렇게 이제 우리는 와이코 fx의 그래프를 각 구간별로 위로별로 아래로 블록을 정리해 줄 수가 있겠고 이때 우리한테 인테그랄 1/2부터 4까지 FX dx를 물어봤기 때문에 결국 여기서부터이 4까지 정적분을 계산해 된다는 건데 일단 1/2부터 4까지 FX dx라는 것은 쪼개서 생각을 해보면 0부터 4까지 FX dx에서 0부터 1/2까지 FX dx를 빼달라는 말과 같고 지금이 그래프에서 보다시피 똑같은 넓이를 갖는 이차함수를 둘러싸인 부분이 더하기 빼기 더하기 빼기 때문에 0부터 4까지 fxdx의 값이 0 그래서 우리가 구하고자 하는 값은 결국 0부터 1/2까지 FX dx의 - 값이다 그래서 이제요 부분만 적분을 해주면 되는데 당연히 이제 이거는 0부터 1/2까지 -xx-1 dx이고 이건 이제 직접 적분을 통해서 계산을 하셔도 되고 아니면이 2차 함수가 직선과 둘러싸인 즉 여기서 이제 x축과 둘러싸인요 넓이의 절반 이 넓이의 절반으로 계산을 해 보게 되면 결국 -6분의 6 곱하기 1의 세제곱의 1/2 그래서 결국 우리가 구하고자 하는 값은 얼마 -2분의 1이다 그래서 보기에서 골라 보니까 12번의 정답은 2번 [음악] 13번 자연수 m은 2보다 크거나 같다에 대하여 m의 12제곱의 n제곱근 중에서 정수가 존재하도록 하는이 이상의 자연수 n의 개수를 fm이라 할 때 시그마 에미콜 2에서부터 9까지 fm의 값은 자 그래서 문제에서 말한 조건을 정리해보면 m의 12제곱의 n제곱근 물론 이제 n이 홀수이면 n제곱근 m의 12이고 그 다음에 n이 짝수일 때는 플러스 마이너스 n제곱근 m의 12제곱 12제곱 이렇게 이제 존재하게 되는데 이때이 값이 정수가 되도록 하는이 이상의 자연수 n 그럼 조건의 정수이기 때문에 굳이 우리가 부호는 의식할 필요가 없겠다 그렇다면 우리는 이제이 각 다시 말해서 m의 n 분의 12제곱이 p라고 했을 때이 값이 뭐 정수가 되도록 하는 n의 개수를 구해보자 이게 무슨 말이냐면 예를 들어서 m이 2라고 한다면 2의 n분의 12제곱이 정수 그럼 자연수를 넣어서이 값이 정수가 되려면 n분의 12제곱이 자연수가 되어야 하고 그 말인즉슨 n이 뭐가 되어야 한다 12의 약수가 되어야 한다 대신 조심해야 할 부분은 n은 2 이상의 자연수다 왜냐하면 1제곱근이라는 표현 자체는 없기 때문에 n이 223 그러면 모든 약수 중에는 1이 존재하기 때문에 그 일은 제외하자 그래서 12의 약수의 개수를 이용해서 계산을 하게 되면 되는데 12는 2의 제곱 곱하기 3이기 때문에 우리가 구하고자 하는 n의 개수 즉 f2는 12의 약수의 개수 다시 말해서 3 곱하기 2에서 이 이상이니까 1 하나는 빼 줘야 된다 그래서 이렇게 계산을 해 본다면 fe가 얼마 5인 걸 알 수 있다 그러면 이렇게 지금 m이 어떤 자연수의 거듭제곱이 아닌 2부터 그 사이에서 자연스의 거듭제곱이 아닌 2 3 5 6 7 같은 아이들은 모두 다 fm의 값이 얼마가 된다 5가 된다 그렇다면 m이 4 즉 2의 제곱 또는 3의 제곱을 생각해 보면 얘는 이 정수가 된다는 이야기는 결국 이번에는 n이 24의 약수가 되어야 하기 때문에 24가 2의 세제곱 곱하기 3의 1제곱이므로 결국 이때의 1 하나를 빼준 실이 되겠다 마지막으로 8 즉 2의 세제곱의 경우에는 2 n 분의 36제곱 즉 다시 말해서 36 즉 2의 제곱 곱하기 3의 제곱의 약수 에서 f8은 3x3이 개수에서 1 하나 제외해야 되니까 f8은 얼마가 된다 8이 되겠다 이로써 이제 우리는 2부터 9 사이의 모든 함수값을 다 구해 됐지 그래서이 5개의 숫자들에 대한 f값은 5이고 그 다음에이 두 제곱 숫자들에 대한 F 값은 7이며 그 다음에 마지막으로 세제곱인 f8은 8이다 그 문제에서 원하는 데미콘 위에서부터 9까지 fm을 계산해 본다면 fm의 값이 5인게 몇 개 5개 그 다음에 7인건 2개 8인게 한 개 그러므로 25 + 22니깐 총 얼마 47 그러므로 13번의 정답은 3번 14번 다항암스 fx에 대하여 함수 gx를 다음과 같이 정의한다 그래서 gx는 x 언제 x가 -1보다 작다 또는 x가 1보다 크다 그리고 FX 현재 x가 -1보다 커났고 1보다 작거나 같다 이때 함수 hx를 리미트 t가 0 플러스로 다가갈 때 gx+t 곱하기 리미트 t가 2 +로 다가갈 때 GX + t라 한다면 다음 보기 중에서 옳은 것만을 있는 대로 고른 것은 그래서 먼저 보기를 보기에 앞서서 hx를 먼저 간단히 좀 정리를 해보고 가려고 하는데 자 리미트 t가 영웅 플러스로 다가갈 때 gx+t라는 것은 결국 x + gx+ 다시 말해서 g의 x에서 우극한 곱하기 마찬가지로이 + 즉 t가 2+로 다가갈 때 gx+t라는 것은 gx+2+ 다시 말해서 x+2에서 우극한이 둘의 두 우극한들의 곱을 뭐라고 하겠다 hx라고 하겠다 그러면이 둘을 곱하고 싶으니까 gx+1을 먼저 정리를 해보면 gx+2라는 것은 위에 있는 gx에서 x 대신에 x + 2를 대입하면 되기 때문에 x + 2 FX + 2 그 다음에 범위에도 x + 1을 대입하면 x가 -3보다 작다 또는 x가 -1보다 크다 얘는 -3보다 크다 같고 -1보다는 작거나 같다 조심할게 hx가 그 g의 함숫값들의 곱이 아니라 값들의 곱이기 때문에 등호를 잘 붙여줘야 되거든 그래서 hx를 다시금 정리를 해 본다면 먼저이 둘의 겹치는 부분을 통해서 범위를 구해줘야 되는데 x가 1보다 크나 같을 때 그리고 -1보다 크거나 같고 1보다 작을 때 그 다음에 -3보다 커다랗고 -1보다 작을 때 마지막으로 x가 -3보다 작을 때 이렇게 총 4개의 구간으로 나누어서 hx를 정의할 수 있겠다 그래서 x가 1보다 크거나 같을 때는 왜 여기 이제 등호가 1에 붙어 있냐면 우 극한값이기 때문에 등호가 x가 1 이상인 곳에 붙은 거야 그건 이제 우리 아이들이 그래프를 그려서 조금만 생각해보면 알 수 있는 거니까 넘어가도록 하고 그래서 x가 1 이상일 때는 x 그 다음에 여기서도 x+2 그러니까 이때 hx의 값은 뭐가 된다 x 곱하기 x + 2 이번에는 -1보다 커너가 작을 때 그러면 fx고 그 다음에 우극하는 여기니까 이번에도 x+2 즉 X + 2fx 그 다음에 -3보다 커 나왔고 -1보다 작을 때 그러면 여기는 x고 그 다음에 여기는 FX + 2 그 다음에 -3보다 작을 때는 x와 x + 2 드디어 이제 우리는 hx가 무엇인지를 명확하게 구분을 해봤고 이제 이걸 바탕으로 보기를 한번 보도록 하자 그래서 첫 번째 기업 h1의 값은 3인가 그래서 지금 여기 1에다가 대입을 해보면 1*3이니까 얼마 3 그럼으로 기역은 [음악] 참 니은 함수 hx는 실수 전체의 집합에서 연속이다 자 일단 1일 때만 보더라도 1일 때만 보더라도 h1이 3이었는데 리미트 h가 1-1 때 hx 즉 자극하는 살펴보면 3F 1 근데 우리는 f1이 1이라는 조건이 문제 어디에도 없기 때문에이 두 값이 항상 같다고 말할 수는 없다 그래서 1에서도 충분히 불연속이 될 수 있으므로 항상 연속이라고 말할 수는 걷겠다 그러므로 너희는 거짓 그 다음에 디귿 gx가 다친 구간 -1부터 1까지 해서 감소하고 g-1이 -2라면 함수 hx는 실수 전체의 집합에서 최소값을 갖는다 그럼 g-1이 -2라는 거는 f-1이 -2라는 이야기이기 때문에 자 g-1이 f-1이니까이 값이 -2인데 자 이제 우리는 어떤 그 명제가 참인 걸 증명하려면 일반화시켜서 증명을 해야 되고 거짓인 걸 증명할 때는 관리 하나만 보이면 되지 그래서 지금이 주어진 조건만 가지고는 항상 최소값을 갖는다고 생각하기 어렵기 때문에 관리를 한번 생각해 볼 수가 있겠다 그래서 가장 간단하게 이제 -1과 1 사이에서 감소하면서 f-1이 -2가 되는 f를 정리해보면 가장 단순하게 1차 함수 즉 - x -3이라고 생각을 해 봤을 때 자 이걸 바탕으로 hx를 한번 적어보자 그래서 빠르게 정리를 해보면 xx+2 그 다음에 -1보다 커너 같고 1보다 작을 때는 -x + 2X + 3 -3보다 커너 같고 -1보다 작을 때는 여기다 x + 1 대입하면 -x x + 5 그 다음에 마지막으로 -3보다 작을 때는 xx + 2 자 이렇게 이제 hx를 해놓고 그래프를 그려본다면 자 여기 -1 1 -3 이렇게 구간을 쪼개 놓고 구간을 나누어 놓고 그래프를 한번 그려봤을 때 자 1보다 크거나 같고 -3보다 작을 때는 xx+2다 그럼 대칭축이 -1이기 때문에 그리고 1일 대입하면 얼마 3 그래서 이렇게 3에서 감속 자 요런 이제 그래프가 되겠고 -1과 1 사이에서는 [음악] -2와 -3을 가지도록 하면서 자 이렇게 대칭축이 - 1/2인데 -1을 대입해보면 -2 그리고 1을 대입해 보면 -12 그래서 그래프 개형이 자 잠시만 마이너스 2분의 5가 대칭축이군요 그럼 이렇게 이제 마이너스 12까지 여기가 -12 그래서 이런 식으로 이제 그래프를 다 그려 봐주면 되거든 이번에는 0과 - 얘도 마이너스 2분의 5고 -3 대입하면 6 6 그리고 -1 대입하면 4 그래서 자 이렇게 그래프는 여러분들도 충분히 구간을 나눠서 그럴 줄 알기 때문에 이렇게 이제 가정을 해봤을 때이 마이너스 12가 최소값이 되고 싶지만 여기서 당연히 보면 비어 있기 때문에 불연속인데 여기가 지금 비어 있어서 최소값이 존재하지 않는다는 걸 우리가 직접 반례를 통해서 눈으로도 확인해 볼 수가 있다 그래서 디귿 또한 거짓 그러므로 3인 보기가 기억밖에 없기 때문에 14번의 정답은 1번 15번 모든 항이 자연수이고 다음 조건에 만족시키는 모든 수열 an에 대하여 a9의 최대값과 최소값에 각각 라지 m 스몰 에미라 할 때 라젠더하기 스몰 m의 값은 그래서 가족권을 보면 h는 40이다 나조건 모든 자연수에는 am+1+an이다 언제 am + 1이 3의 배수가 아닐 때 또는 3분의 1 an + 1이다 언제 an+1이 3의 배수일 때 그래서 이때 a9의 최대값과 최소값을 구하시오 자 이렇게 이야기를 했기 때문에 결국 우리는 am + 1이 3의 배수인가 아닌가를 계속 생각을 하면서 이제 그 다른 항들을 추측할 수밖에 없고 추론할 수밖에 없고 그렇기 때문에 HD 40이니까 이제 h 앞에 있는 숫자가 3의 배수냐 아니냐에 따라서이 뒤에 a8과 a9의 값이 달라질 것 같다 첫 번째 자 그래서 au h A8 A9 이렇게 있을 때 먼저 a623의 배수인 경우 그렇다면 3의 배수라면 이거에 3분의 1 배를 한게 다음 왕이 되기 때문에 결국 우리는 a가 40인 걸 알 수 있게 되고 그렇다면 a6이 얼마다 120 그러면 이제 40이 3의 배수가 아니니까 a8이 120 + 40인 160이 되고 a8도 3의 배수가 아니기 때문에 40 + 160인 202 a9가 되겠다 세제 그럼 a623의 배수일 때는 했으니까 그 다음으로 a6이 3a + 1일 때 1이고 그 다음이 40일 때 그런데 보니까 40은 3으로 나눈 나머지가 얼마야 1이고 지금 a623a+1 다시 말해서 3으로 나눈 나머지가 1 다시 말해서 3의 배수가 아니기 때문에 그러면 a5까지 한번 생각을 해본다면 ao랑 a6을 더해서 40이 된거다 그렇다면 a5는 뭐가 될까 마이너스 3a + 30 9 그런데 보니까이 값이 3의 배수이기 때문에 결국 이걸 3으로 나눈 -a + 13과 3a + 1이 같다 이걸 통해서 우리는 a가 3인 걸 알 수 있고 a가 3이라면 3a + 1이 10이 되면서 결국 a8은 10 + 40인 50 그러면 50도 3의 배수가 아니기 때문에 A 9는 40 + 50인 90이다 그래서 지금 보니까 a6이 아니라 그 앞까지 더 살펴봐야 되기 때문에 다시 한번 좀 생각을 해보면 aoau h a8a고 이렇게 놓고 생각을 해보면 여기가 40이다 그럼 이번에는 a6이 3으로 나는 나머지가 2인 경우 그렇다면 3의 배수가 아니었기 때문에 a5와 a6의 합이 h를 되어야 하니까 여기가 -3a + 38 그렇다면 a 4까지 한번 생각을 해 봤을 때 결국 여기도 a5도 3의 배수가 아니기 때문에 A4 + a5가 a6이 되려면 6a - 36 그럼이 값이 3의 배수이기 때문에 결국 a5는 a4를 3으로 나눈 2A - 12와 똑같다 그래서 여기서 계산되는 a는 10이기 때문에 결국 a6의 값이 얼마가 되고 32가 되고 그러면 32 + 42 바로 a8이 되면서 a8이 3의 배수이기 때문에 A 9는 72를 3으로 나눈 24가 될 것이다 그러므로 우리가 구할 수 있는 a9는 290 그리고 24 이렇게 세 종류이기 때문에 결국 200이 최대값 24가 최소값인 걸 알 수 있다 그래서 우리한테 최댓값 더하기 최소값을 물어봤기 때문에 둘의 합을 물어봤기 때문에 우리가 구하고자 하는 값은 224이므로 보기에서 골라 보면 15번의 정답은 5번 자 이제 이렇게 15번을 끝으로 객관식 문항은 모두 풀어봤고 이제 우리는 단답형 문항을 같이 풀어보도록 할게 16번부터 보게 되면 방정식 로그 2의 3x+2는 2 + 로그 2의 x-2 이제 우리가 항상 로그 방정식을 풀 때는 일단 진수 조건은 무조건 정리해 놓고 풀도록 하자 그래서 4x+2가 0보다 크고 x-2도 0보다 커야 하므로 x는 어떻다 2보다 크다 이때 이제 우변을 좀 정리를 해보면 2가 로그 2의 4이기 때문에 결국이 값은 로그 2의 4x-2 그럼이 둘의 값이 같으려면 3x + 2랑 4*x-2가 같아야 하기 때문에 이걸 바탕으로 x를 계산해 보면 10인 걸 알 수 있고이 10은 진수 조건을 만족하기 때문에 우리가 구하고자 하는 저 방정식의 해는 날마다 10이다 그러므로 16번의 정답은 10 17번 함수 fx에 대하여 f프라임 x가 4x³ - 2x이고 f0이 3일 때 f2의 값을 구하시오 단순 부정적분 문제이기 때문에 적군을 해보면 fx는 x⁴ -x 제곱 플러스 c인데 f0이 3이라고 했기 때문에 글씨의 값이 3인 걸 쉽게 알 수 있다 그러면 구하고자 하는 f2의 값은 16-4 + 3이므로 얼마 15 그러므로 17번을 정답은 18번 2 수열 ambn에 대하여 시그마 케이크를 1에서부터 5까지 3ak + 5는 55이고 시그마 k 코일에서부터 5까지 AK + bk는 32일 때 시그마 케이크를 구하시오 그럼 첫 번째 식은 좀 더 간단하게 정리를 해보면 3 시그마 k 콜린에서부터 5까지 AK + 시그마 케이코인에서부터 5까지 5이기 때문에 5 곱하기 5인 얼마 25가 55이다 그러므로 시그마 k 코드에서부터 5까지 K 값이 얼마가 돼 10이다 그러면 이제이 두식을 시그마는 성질을 뺄 수 있기 때문에 시그마의 성질을 빼는 건 가능하기 때문에 케이콜 1에서부터 5까지 dk는 32 - 10과 똑같으므로 얼마다 22다 그러므로 18번의 정답은 얼마 22 19번 방정식 EX 세제곱 마이너스 6x제곱 + K 퀄 0에 서로 다른 양의 실근의 개수가 2가 되도록 하는 정수 k의 개수를 구하시오 아무래도 이제 그 방정식의 해를 직접적으로 구할 수는 없는 시기이기 때문에 그래프 개형을 통해서 풀어봐야 되니까 자 fx를 이 x³ - 6x² + k라고 한다면 그래프 계형을 그리기 위해서 미분을 해볼게 그러면 f'x는 6x 제곱 마이너스 12x 즉 0과 2에서 극값이 갖는다는 걸 알 수 있게 되고 그래프 개형을 그려본다면 자 이렇게 그럼 0 k와 그 다음에 2를 대입해 보면 16 - 24니까 k-8 근데 이때 이제 x축과 즉 이퀄 0이라는 건 FX 이퀄 0 다시 말해서 x축과의 교점 중에서 서로 다른 양의 실근의 개수가 몇 개 두 개가 되고 싶다 그런데 지금 여기 0 콤마 K 다시 말해서 여기가 y축이기 때문에 양수인 해 두 개를 갖기 위해서는 x축이 어디 있어야 한다 [음악] 이렇게 존재해야지만 양의 실근 2개를 해로 갖게 되는 걸 알 수가 있겠다 그럼 x축이 이렇게 존재하기 위해서는 k는 0보다 커야 되고 k-8은 0보다 작아야 되기 때문에 결국 k는 0보다 크고 8보다 작다 그래서 이걸 만족하는 정수 k에게 쓰는 총 몇 개 7개 1부터 7까지 그러므로 19만의 정답은 20번 수직선 위로 움직이는 점 p에 시각 t에서의 속도 vt와 가속도 at가 다음 조건을 만족시킨다 가족간에 보니까 t가 0보다 크고 2보다 작거나 같을 때는 vt는 ET 세제곱 마이너스 8t이다 t가 2보다 크거나 같을 때는 at 즉 가속도가 6t + 4이다 이때 시각 t코 0에서 t=3까지 점 p가 움직인 거리를 구하시오 위치에 변화량이 아니라 움직인 거리를 구하시오 이렇게 이야기를 했어 그럼 일단 속도랑 가속도가 나왔기 때문에 처음부터 그 위치를 움직인 거리를 바로 계산하기 보다는 일단 vt부터 구해놓고 생각을 해보자 그래서 먼저 vt는 뭐다이 t 세제곱 마이너스 8t이다 언제 t가 0보다 커나 같고 2보다 작거나 같을 때 그 다음에 t가 2보다 크다 같을 때는 이 가속도를 적분해야지만 vt가 되기 때문에 적분을 해보면 3t의 제곱 플러스 4t인데 물론 뒤에 적분 상수가 생기겠지 그런데 이제 속도라는이 함수는 연속이기 때문에 물론 여기도 이제 등허가 붙어 있으니까 그래서 2의 자극함과 2의 우극한의 어떤가 같아야 된다 그래서 여기다 2를 대입해 보니까 v2가 0이기 때문에 결국 그걸 바탕으로 c를 계산해 보면 -20이어야지만 이제 연속이 vt가 연속인 속도 함수가 되는 걸 확인할 수 있겠다 그럼 이때 우리한테 0부터 3까지 p가 움직인 거리라는 것은 결국 0부터 3까지 절댓값 vt dt를 구하라는 건데 먼저 0부터 2까지 자 저 그래프를 좀 생각을 해보면 0부터 2까지 0부터 2까지의 그래프는 이렇다는 걸 알 수 있고 지금 이것은 인수분해를 해보면 t - 2 3t +10이기 때문에 이렇게 증가하는 이러한 그래프가 되기 때문에 이게 지금 y콜 vt의 그래프이기 때문에 0과 2 사이에서 음수 즉 부호를 바꿔서 접근을 해야 된다 그래서 0부터 2까지는 -2t의 세제곱 + 8tdt이고 그 다음에 2부터 3까지는 양수니까 그냥 적분을 하면 되겠다 자 이제 계산만 하면 되겠지 그래서 -1/2 t의 네제곱 + 4t의 제곱 0부터 2까지 더하기 t의 세제곱 + 2t의 제곱 -20t 2부터 3까지 자 이제 계산합시다 그러면 -8 + 16 + 19 + 10 - 20 그렇다면 8 + 9이기 때문에 우리가 구하고자 하는 피가 움직인 거리는 얼마 17 그럼으로 20번에 정답은 17 21번 자연수 n에 대하여 함수 fx를 fx는 절댓값 3의 x + 2 제곱 마이너스 n 언제 x가 0보다 작을 때 그 다음에 절댓값 로그 2X + 3 - n x가 0보다 크거나 같을 때라 하자 실수 t에 대하여 x에 대한 방정식 FX t에 서로 다른 실근의 개수를 gt라 할 때 함수 gt의 최댓값이 4가 되도록 하는 모든 자수 n의 값의 합을 구하시오 그럼 우리는 새롭게 정의된 gt라는 함수를 다시 한번 생각해 봤을 때 x에 대한 방정식 FX 그 t에 서로 다른 실근의 개수를 gt라고 하겠다이 말인즉슨 그래프로 생각을 해봤을 때 y콜 fx와 y 코팅 즉이 상수 함수와의 교점의 개수를 뭐라고 하겠다 gt라고 하겠다라는 말이 된다 그런데 지금 fx가 0보다 작은 곳과 0보다 크나 같은 곳에서 두 개의 함수를 구분되어 있는데 절대값이 지금 다 씌워져 있지 근데 이제 절대값을 씌우기 전에 함수들을 한번 살펴보게 되면 y컬 3의 x + 2 제곱 마이너스에는 단순 증가하는 그래프이고 마찬가지로 와이컬 로그 위에 x+4 - n도 단순 증가하는 그래프이다 그러면 이렇게 절댓값을 씌우기 전이라면 y콜 p와의 교점이 0보다 작은 곳에서도 최대 1개 0보다 크나 같은 곳에서도 최대 1개이기 때문에이 경우에는 최대 GTA 값이 얼마가 된다 2가 되겠다 그런데 지금 fx는이 각각의 함수들의 절댓값이 씌워져 있기 때문에 음수인 부분을 접어 올리는 그래프라고 볼 수 있겠지 그래서 음수인 부분을 접어 올려서 교점의 개수를 최대 몇 개까지 4개까지 되도록 하려면 이렇게 지금 음수인 부분이 있었어야지만 이렇게 접어 올려서 0보다 작은 곳에서는 이러한 그래프가 그리고 0보다 큰 곳에서는 이러한 그래프가 되어야지만 y컬 ty 교점이 4개 최대 4개가 될 수 있다고 말할 수 있다 그럼 이런 그래프가 되려면 이런 그래프가 되려면 일단 원래 이제 그 정근선이 원래이 첫 번째 0보다 작은 곳에서 하면서 정면선이 -n이었기 때문에 지금 여기 접근선은 플러스 n이고 그 다음에이 음수인계 -n이 음수인게 접어 올라가서 플러스 n이 점근선이 된 거고 그럼 이때이 y축과 만나는 9-n이 어때야 된다 0보다 커야지만 이렇게 0보다 작은 곳에서 두 개의 교점이 생길 수 있겠다 해서 먼저 9 -에는 어때야 된다 0보다 커야 된다 이번에는 0보다 크거나 같은 곳에서 이런 그래프에서 지금 접어 올라가서 이렇게 된 거기 때문에 원래 2-n인 부분이 접혀 올라가서 n - 2가 된 거지 다시 말해서 원래 2-n이 어땠어야 0보다 작았어야지만이 음수인 구간이 접혀 올라가서 이렇게 y코 TY 교점이 4개가 될 수가 있다 그러므로이를 바탕으로 n의 범위를 조사해보면 2보다 크고 9보다 작은데 우리한테 구하라고 한 값이 모든 자연수 n의 값의 합이기 때문에 결국 3부터 어디까지 팔까지 합을 구하면 되겠지 그래서 등차수열의 합이기 때문에 쉽게 계산을 해본다면 그 합은 얼마가 된다 44가 되겠다 21번의 정답은 33 차 드디어 공통령의 마지막 22번 문제 22번 최고창의 개수가 1인 3차 함수 fx와 실수 전체의 집합에서 연속인 함수 gx가 다음 조건에 만족시킬 때 f4의 값을 구하시오 그래서 가족관부터 보면 모든 실수 x에 대하여 fx는 F1 + x-1 f' gx이다 나 함수 gx의 최소값은 1/2이다 다 조건 f0은 -3 f7은 6이다 그래서 이제 일단 가족관에서 많은 정보를 얻어야 될 것 같은데 가족관을 보기에 앞서서 fx랑 gx가 주어진 조건들을 먼저 보면 fx는 최고차의 1인 3차수이고 gx는 실수 전체의 집합에서 연속이 함수다 자 이걸 알고 있는 상태에서 가족과는 조금 살펴보면 자 지금 f1을 이항시킨 다음에 x-1로 나누면 평균 변화율의 형태를 띠기 때문에 x-1로 나누어서 정리를 해보면 당연히 이제 x-1로 나눌 거니까 x가 뭐가 아니어야 돼 1이 아니어야겠지 그렇지 그래서 x가 1이 아닐 때에는 x - 1분의 FX - f1이 어떻다 F 프라임 gx와 같다 그런데 gx가 실수 전체의 집합에서 연속이고 f'x도 마찬가지이기 때문에이 우변 다시 말해서 f' gx가 실수 전체의 집합에서 연속 그러므로 1일 때 극한값과 함수값이 어떻다 같다 그래서 극한값 즉 리미트 x가 1로 다가갈 때 x-1보다 FX - F1 즉 f' 1이 함수값인 F 프라인 g가 어떻다 같다 그런데 지금 가족관에서 f형이 마이너스 3이라고 했기 때문에 fx를 x³ + ax의 제곱 + bx-3이라고 두고 f'x를 먼저 계산을 해보면 3x의 제곱 플러스 2ax + b가 되는데이 2차 함수는 대칭축 즉 - 3분의 a에 대해서 대칭이다 그랬을 때 f프라임 1과 F 프라임 g1이 같다는 이야기는 g1이 그냥 1이던가 아니면이 대칭축의 대칭시킨 값 다시 말해서 마이너스 3분의 2A -1이던가 그런데 이제 나 조건에서 gx의 최소값이 2분의 5라고 했기 때문에이 g1이 1이 될 수 없으므로 결국 g1은 - 3분의 2A - 1이다 그런데 이제 나 조건이 단순히 주일이 1이 아니라는 것만 알려주려고 했다기에는 최소값이 2분의 5라고 명확하게 지칭되어 있기 때문에 우리는 이제 왜 이렇게 디테일한 조건이 주어졌는지 가족과는 좀 더 분석을 해보자면 자 여기 있는 지금이 평균 변화율이라는 거는 그래프로 봤을 때 x fx와 1 F1 사이에 두 점 사이의 기울기 다시 말해서 선분의 기울기를 의미하기 때문에 그래프 개형을 간략하게 그런 생각을 해보면 예를 들어서 yfor fx가 이렇게 생겼다고 했을 때 여기 이제 1 f1이 있다면 이 FX 위에 점들과 1 f1을 연결한 기울기의 값이 보다 바로 f' gx이다 그러면 언제이 기울기가 최소인지 한번 살펴보니까 이렇게 그 다른 점에서 접할 때 바로이 평균 변화율이 최소가 되는 걸 확인할 수 있겠고 그러면이 최소가 됐을 때 f' gx가 이 값과 같기 위해서는 결국이 gx가 될 수 있는 곳이 자 여기 평행한 이점 그래서 여기 또는 여기가 바로 이 평균 변화율이 최소일 때 즉 F 프라임 gx가 최소 즉 m일 때이 gx가 알파 아니면 베타이다 그럼 이때 만약에 gx의 최소값이 2분의 5라고 했기 때문에 2분의 5의 위치를 2분의 5의 위치를 만약에 뭐 이런 곳에 2분의 5라고 생각을 해보게 된다면 f' 즉 gx가 1/2 이상일 때 접선의 기울기가 이렇게 이 m보다도 작은 곳이 존재한단 말이지 그러면 m보다도 작은 곳은이 값이 F 프라임 gx가 m보다도 작게 되면 그걸 만족하는 좌변의 값이 없기 때문에 2분의 5가 이런 곳에 있으면이 가족관에이식이 성립할 수 없다는 걸 알 수 있게 되고 결국은 2분의 5가 이곳에 있으면 안 되기 때문에 그럼 마찬가지로 이곳에 있더라도 알파가 베타 사이에 2분의 5가 있더라도 2분의 5일 때 gx가 2분의 5일 때의 값과 똑같은이 평균 변화율 값이 존재하지 않기 때문에 결론적으로 2분의 5는 알파 베타 사이에 있어도 안되고 알파보다 작은 곳에 있어도 안 된다 그렇다면 그렇다면 베타보다 큰 곳에 있으면 안 되는가 근데 여기서 보니까 gx가 알파 또는 베타라는 값은 적어도 하나는 가지고 있어야 하기 때문에 결론적으로 우리는 결론적으로 우리는이 상황을 통해서 베타가 얼마일 수밖에 없다 2분의 5일 수밖에 없다 다 다시 한번 얘기하자면 만약에 베타가 2분의 5가 아니라 알파나 베타 중에 적어도 하나를 그 gx가 가져야 되기 때문에 베타보다 작은 곳의 분명히 이분의 5가 있을 텐데 베타보다 작은 곳에 2분의 5를 잡게 된다면 이 F 프라임 2분의 5를 만족하는 F 프라임 1/2를 만족하는이 x - 1분의 fx - f1이 존재하지 않는다 왜 얘가이 값의 최소값인 얘가 n보다 크거나 같다고 했는데 얘가 어떻게 때문에 m보다 작기 때문에 이걸 만족하는 x 값이 존재하지 않게 돼서 결국은 이곳에 2분의 5가 있을 수 없으므로 베타가 2분의 5일 수밖에 없다 그러면 우리는이 접선이 직선의 방정식은 y컬 MX + n이라고 한다면 FX = MX + n의 방정식의 해가 1과 2분의 5 물론 여기서 2분의 5는 중근이기 때문에 결국 FX 컬 0에 1차의 계수와이 창의 개수는 똑같기 때문에 결국 fx에이 창의 개수인 a가이 세 근의 합의 부호가 반대 다시 말해서 -6인 거를 계산해 낼 수 있다 그럼 a가 -6이 되니까 아까 구한 g1의 값은 얼마가 되지 g의 값은 3이 된다 그럼 이제 우리는 거의 다 끝났는데 다시 정리를 해보면 fx는 x 세제곱 -6x의 제곱 + bx-3이고 자 다 조건에서 아주 우리가 쓰지 않은 조건이 있었지 바로 f-726이다 즉 F G1 즉 f3이 6이라고 했기 때문에 대입을 해본다면 3B -32 6이다 그래서 우리는 b가 12 그래서 결국 b까지 모두 구했기 때문에 fx를 구했다는 말이 되고 이때 우리한테 f4의 값을 물어봤기 때문에 f4를 계산해 보게 되면 16 - 3이니까 얼마 13 그러므로 마지막 22번에 정답은 3 자 이렇게 공통영역 22번 즉 공통영역 마지막 문학 22번의 끝으로 이제 모든 공통적인 문제를 같이 풀어봤는데 확실히 이제 최근 수능이나 모의고사 트렌드가 이제 유형화되지 않은 문제들 4점짜리 문제들 같은 경우에는 유형화되지 않는 문제들을 출제하기 위해서 노력한 흔적이 보이기 때문에 학생들의 체감 난이도는 이제 한 문제 한 문제 파고드렸을 때 난이도 보다는 훨씬 더 어렵게 느껴졌을 거라고 생각을 해 그래서 이제 아무래도 끝난 시험이다 보니까 너무 이제 큰 뭐 미련보다는 결과를 겸허히 받아들일 줄 아는 자세도 필요하다고 생각을 하고 이제 아무래도 상대 평가이다 보니까 이제 본인의 점수만 가지고 잘 봤다 못 봤다를 말하기보다는 이제 그 앞으로 나오게 될 등극하신다 이런 것들을 참고해서 잘 입시전략을 짤 수 있길 바랄게 그럼 이제 우리는 다음 영상에서 선택과목으로 다시 만나볼 수 있도록 하자 다들 모두 수능 보느라 고생했어 안녕 [음악] [박수] [음악] [박수] [음악]",
+  "source_type": "Auto-generated",
+  "snippet_count": 1617,
+  "duration_human": "1h 12m 58s",
+  "url": "https://www.youtube.com/watch?v=pF9lxqNlSik",
+  "title": "2023학년도 수능 - 공통 (22년 11월 시행) 전문항 해설... 기본에 충실한 쉬운 풀이, 친절한 설명...",
+  "description": "2023학년도 수능  - 공통 (22년 11월 시행) 전문항 해설입니다...\n문제 난이도에 맞는 기본적인 개념으로 최대한 쉽게 설명하였습니다...\n이어서 선택과목 전문항 해설도 업로드 예정입니다...\n\n앞으로도 고3 모의고사를 비롯하여 강남권 고등학교 내신 기출, EBS 수능완성, 수능특강 등 고등 수학을 배우는데 있어 필요한 영상들을 업로드 할 수 있도록 노력하겠습니다...\n\n본 영상 속 문제들에 대한 질문이나 추가로 올려주었으면 하는 고등 수학 관련 영상이 있으면 댓글로 남겨주시면 최대한 반영할 수 있도록 하겠습니다...\n\n안녕하세요... 알티씨 수학입니다...\n대치동 일대일 수업 (과외식 수업) 11년 경력의 강사가 여러분을 기다리고 있습니다.\n오프라인으로 수업을 받고 싶은 경우 아래의 방법으로 연락주시면 감사하겠습니다.\n\n블로그 : blog.naver.com/rtc_math\n이메일 : rtc_math@naver.com\n문의전화 : 02 - 563 - 2925\n\n#알티씨수학 #대치고등수학 #일대일수업 #과외식수업 #고등수학전문",
+  "channel_name": "김재연 수학",
+  "channel_id": "UCBIqbeYRATA8qayRQbhalMw",
+  "channel_url": "https://www.youtube.com/channel/UCBIqbeYRATA8qayRQbhalMw",
+  "view_count": 127,
+  "video_duration_seconds": 4378,
+  "thumbnail_url": "https://i.ytimg.com/vi/pF9lxqNlSik/sddefault.jpg?sqp=-oaymwEmCIAFEOAD8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGGAgYChgMA8=&rs=AOn4CLB_TEBVYYpXdwrACkJaLGfz0r0tTg",
+  "tags": [
+    "수능",
+    "고3",
+    "일대일 수업",
+    "대치동 수학",
+    "고등 수학",
+    "모의고사 공통",
+    "전문항 해설",
+    "알티씨 수학",
+    "수능 공통",
+    "2023학년도 수능",
+    "2023 수능 수학",
+    "2023학년도 수학",
+    "과외식 수업",
+    "소수 정예",
+    "고등 선행",
+    "고등 내신"
+  ],
+  "was_live": false,
+  "metadata_source": "innertube",
+  "timestamp": "2026-12-16T22:58:14.380052",
+  "success": true,
+  "cached": false,
+  "fetched_at": "2026-12-16T22:58:14.380067+00:00"
+}]

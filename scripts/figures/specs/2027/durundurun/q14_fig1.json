@@ -1,0 +1,339 @@
+{
+ "title": "2027학년도 수능 공통 14번 풀이 그래프",
+ "panels": [
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 0,
+     "domain": [
+      "4.6",
+      "7.5"
+     ],
+     "expr": "6*log(x-4)/log(3.5)+1",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 1,
+     "domain": [
+      "-1.51",
+      "3.9"
+     ],
+     "expr": "6*log(x+2)/log(3.5)+2",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 4,
+     "filled": true,
+     "points": [
+      [
+       "5",
+       "1"
+      ],
+      [
+       "-1",
+       "2"
+      ],
+      [
+       "3/2",
+       "8"
+      ]
+     ],
+     "style": "dotted",
+     "type": "polygon"
+    },
+    {
+     "color": 2,
+     "from": [
+      "-2.2",
+      "2.2"
+     ],
+     "style": "solid",
+     "to": [
+      "6.8",
+      "0.7"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 3,
+     "from": [
+      "0.3",
+      "10.4"
+     ],
+     "style": "solid",
+     "to": [
+      "5.9",
+      "-0.8"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 4,
+     "from": [
+      "-0.7",
+      "-1.4"
+     ],
+     "style": "dashed",
+     "to": [
+      "4.5",
+      "9.0"
+     ],
+     "type": "segment"
+    },
+    {
+     "arrow": true,
+     "color": 5,
+     "from": [
+      "5",
+      "1"
+     ],
+     "style": "dashed",
+     "to": [
+      "-1",
+      "1"
+     ],
+     "type": "segment"
+    },
+    {
+     "arrow": true,
+     "color": 5,
+     "from": [
+      "-1",
+      "1"
+     ],
+     "style": "dashed",
+     "to": [
+      "-1",
+      "2"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "5",
+      "1"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "-1",
+      "2"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "3/2",
+      "8"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "11/6",
+      "11/3"
+     ],
+     "color": 4,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "6.4",
+      "5.19"
+     ],
+     "color": 0,
+     "offset": [
+      6,
+      -14
+     ],
+     "text": "① $y=f(x)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-0.3",
+      "4.54"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      -58,
+      12
+     ],
+     "text": "② $y=g(x)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "5",
+      "1"
+     ],
+     "color": 0,
+     "offset": [
+      14,
+      10
+     ],
+     "text": "③ $\\mathrm{P}(5,1)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2.6",
+      "1.4"
+     ],
+     "callout": true,
+     "color": 2,
+     "offset": [
+      4,
+      14
+     ],
+     "text": "④ 기울기 $-\\frac{1}{6}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-1",
+      "2"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      -54,
+      14
+     ],
+     "text": "⑤ $\\mathrm{Q}(-1,2)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "3/2",
+      "8"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      -18,
+      22
+     ],
+     "text": "⑥ $\\mathrm{R}(\\frac{3}{2}, 8)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "11/6",
+      "11/3"
+     ],
+     "callout": true,
+     "color": 4,
+     "offset": [
+      -38,
+      10
+     ],
+     "text": "⑦ $\\mathrm{G}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "3.8",
+      "3.4"
+     ],
+     "color": 3,
+     "offset": [
+      8,
+      4
+     ],
+     "text": "$y=-2x+11$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "4.3",
+      "8.6"
+     ],
+     "color": 4,
+     "offset": [
+      6,
+      2
+     ],
+     "text": "$y=2x$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2.0",
+      "1.0"
+     ],
+     "color": 5,
+     "offset": [
+      0,
+      -14
+     ],
+     "text": "$-6$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-1.0",
+      "1.45"
+     ],
+     "color": 5,
+     "offset": [
+      6,
+      -4
+     ],
+     "text": "$+1$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "두 로그함수의 평행이동과 삼각형 PQR의 무게중심",
+   "xlim": [
+    "-2.8",
+    "7.5"
+   ],
+   "xticks": [
+    {
+     "at": "-1",
+     "label": "$-1$"
+    },
+    {
+     "at": "3/2",
+     "label": "$\\frac{3}{2}$"
+    },
+    {
+     "at": "5",
+     "label": "$5$"
+    }
+   ],
+   "ylim": [
+    "-1.5",
+    "11.0"
+   ],
+   "yticks": [
+    {
+     "at": "1",
+     "label": "$1$"
+    },
+    {
+     "at": "2",
+     "label": "$2$"
+    },
+    {
+     "at": "8",
+     "label": "$8$"
+    }
+   ]
+  }
+ ]
+}

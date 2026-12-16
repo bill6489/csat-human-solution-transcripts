@@ -1,0 +1,144 @@
+{
+ "year": 2027,
+ "lecturer": "durundurun",
+ "channel_name": "두런두런 수학",
+ "title": "2027학년도 수능 수학 공통과목 전 문항 손풀이 | 1~22번",
+ "video_id": "whL0yqwqOLI",
+ "url": "https://www.youtube.com/watch?v=whL0yqwqOLI",
+ "video_duration_seconds": 3305,
+ "caption": "auto-generated",
+ "questions": {
+  "1": {
+   "video_id": "whL0yqwqOLI",
+   "raw": "raw/2027/whL0yqwqOLI_durundurun_raw.json",
+   "start_sec": 13.5,
+   "end_sec": 43.6
+  },
+  "2": {
+   "video_id": "whL0yqwqOLI",
+   "raw": "raw/2027/whL0yqwqOLI_durundurun_raw.json",
+   "start_sec": 43.6,
+   "end_sec": 69.2
+  },
+  "3": {
+   "video_id": "whL0yqwqOLI",
+   "raw": "raw/2027/whL0yqwqOLI_durundurun_raw.json",
+   "start_sec": 69.2,
+   "end_sec": 101.8
+  },
+  "4": {
+   "video_id": "whL0yqwqOLI",
+   "raw": "raw/2027/whL0yqwqOLI_durundurun_raw.json",
+   "start_sec": 101.8,
+   "end_sec": 124.5
+  },
+  "5": {
+   "video_id": "whL0yqwqOLI",
+   "raw": "raw/2027/whL0yqwqOLI_durundurun_raw.json",
+   "start_sec": 124.5,
+   "end_sec": 164.8
+  },
+  "6": {
+   "video_id": "whL0yqwqOLI",
+   "raw": "raw/2027/whL0yqwqOLI_durundurun_raw.json",
+   "start_sec": 164.8,
+   "end_sec": 197.3
+  },
+  "7": {
+   "video_id": "whL0yqwqOLI",
+   "raw": "raw/2027/whL0yqwqOLI_durundurun_raw.json",
+   "start_sec": 197.3,
+   "end_sec": 263.9
+  },
+  "8": {
+   "video_id": "whL0yqwqOLI",
+   "raw": "raw/2027/whL0yqwqOLI_durundurun_raw.json",
+   "start_sec": 263.9,
+   "end_sec": 319.9
+  },
+  "9": {
+   "video_id": "whL0yqwqOLI",
+   "raw": "raw/2027/whL0yqwqOLI_durundurun_raw.json",
+   "start_sec": 319.9,
+   "end_sec": 402.6
+  },
+  "10": {
+   "video_id": "whL0yqwqOLI",
+   "raw": "raw/2027/whL0yqwqOLI_durundurun_raw.json",
+   "start_sec": 402.6,
+   "end_sec": 548.5
+  },
+  "11": {
+   "video_id": "whL0yqwqOLI",
+   "raw": "raw/2027/whL0yqwqOLI_durundurun_raw.json",
+   "start_sec": 548.5,
+   "end_sec": 611.6
+  },
+  "12": {
+   "video_id": "whL0yqwqOLI",
+   "raw": "raw/2027/whL0yqwqOLI_durundurun_raw.json",
+   "start_sec": 611.6,
+   "end_sec": 766.8
+  },
+  "13": {
+   "video_id": "whL0yqwqOLI",
+   "raw": "raw/2027/whL0yqwqOLI_durundurun_raw.json",
+   "start_sec": 766.8,
+   "end_sec": 1114.4
+  },
+  "14": {
+   "video_id": "whL0yqwqOLI",
+   "raw": "raw/2027/whL0yqwqOLI_durundurun_raw.json",
+   "start_sec": 1114.4,
+   "end_sec": 1332.3
+  },
+  "15": {
+   "video_id": "whL0yqwqOLI",
+   "raw": "raw/2027/whL0yqwqOLI_durundurun_raw.json",
+   "start_sec": 1332.3,
+   "end_sec": 1549.4
+  },
+  "16": {
+   "video_id": "whL0yqwqOLI",
+   "raw": "raw/2027/whL0yqwqOLI_durundurun_raw.json",
+   "start_sec": 1549.4,
+   "end_sec": 1566.7
+  },
+  "17": {
+   "video_id": "whL0yqwqOLI",
+   "raw": "raw/2027/whL0yqwqOLI_durundurun_raw.json",
+   "start_sec": 1566.7,
+   "end_sec": 1589.3
+  },
+  "18": {
+   "video_id": "whL0yqwqOLI",
+   "raw": "raw/2027/whL0yqwqOLI_durundurun_raw.json",
+   "start_sec": 1589.3,
+   "end_sec": 1620.9
+  },
+  "19": {
+   "video_id": "whL0yqwqOLI",
+   "raw": "raw/2027/whL0yqwqOLI_durundurun_raw.json",
+   "start_sec": 1620.9,
+   "end_sec": 1681.7
+  },
+  "20": {
+   "video_id": "whL0yqwqOLI",
+   "raw": "raw/2027/whL0yqwqOLI_durundurun_raw.json",
+   "start_sec": 1681.7,
+   "end_sec": 2050.9
+  },
+  "21": {
+   "video_id": "whL0yqwqOLI",
+   "raw": "raw/2027/whL0yqwqOLI_durundurun_raw.json",
+   "start_sec": 2050.9,
+   "end_sec": 2779
+  },
+  "22": {
+   "video_id": "whL0yqwqOLI",
+   "raw": "raw/2027/whL0yqwqOLI_durundurun_raw.json",
+   "start_sec": 2779,
+   "end_sec": 3300.7
+  }
+ }
+}

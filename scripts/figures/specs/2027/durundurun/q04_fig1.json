@@ -1,0 +1,285 @@
+{
+ "title": "함수 $y=f(x)$의 그래프에서 좌극한과 우극한 읽기",
+ "panels": [
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 5,
+     "from": [
+      "-1",
+      "2"
+     ],
+     "style": "dashed",
+     "to": [
+      "1",
+      "2"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 5,
+     "from": [
+      "-1",
+      "1"
+     ],
+     "style": "dashed",
+     "to": [
+      "1",
+      "1"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 5,
+     "from": [
+      "-1",
+      "0"
+     ],
+     "style": "dashed",
+     "to": [
+      "-1",
+      "2"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 5,
+     "from": [
+      "1",
+      "0"
+     ],
+     "style": "dashed",
+     "to": [
+      "1",
+      "2"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 0,
+     "from": [
+      "-1",
+      "1"
+     ],
+     "style": "solid",
+     "to": [
+      "-2.2",
+      "2.2"
+     ],
+     "type": "segment"
+    },
+    {
+     "center": [
+      "0",
+      "2"
+     ],
+     "color": 0,
+     "domain": [
+      "90",
+      "180"
+     ],
+     "r": "1",
+     "style": "solid",
+     "type": "arc"
+    },
+    {
+     "color": 0,
+     "from": [
+      "0",
+      "0"
+     ],
+     "style": "solid",
+     "to": [
+      "1",
+      "2"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 0,
+     "from": [
+      "1",
+      "1"
+     ],
+     "style": "solid",
+     "to": [
+      "2.3",
+      "2.3"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "-1",
+      "1"
+     ],
+     "color": 0,
+     "filled": false,
+     "type": "point"
+    },
+    {
+     "at": [
+      "-1",
+      "2"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "0",
+      "3"
+     ],
+     "color": 0,
+     "filled": false,
+     "type": "point"
+    },
+    {
+     "at": [
+      "0",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "1",
+      "2"
+     ],
+     "color": 0,
+     "filled": false,
+     "type": "point"
+    },
+    {
+     "at": [
+      "1",
+      "1"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "arrow": true,
+     "color": 1,
+     "from": [
+      "-0.65",
+      "2.95"
+     ],
+     "style": "solid",
+     "to": [
+      "-0.12",
+      "3.15"
+     ],
+     "type": "segment"
+    },
+    {
+     "arrow": true,
+     "color": 2,
+     "from": [
+      "1.75",
+      "1.55"
+     ],
+     "style": "solid",
+     "to": [
+      "1.18",
+      "0.98"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "0",
+      "0"
+     ],
+     "color": 0,
+     "offset": [
+      -10,
+      -12
+     ],
+     "text": "$O$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2.0",
+      "2.4"
+     ],
+     "color": 0,
+     "offset": [
+      0,
+      4
+     ],
+     "text": "$y=f(x)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0",
+      "3"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      24,
+      14
+     ],
+     "text": "① $\\lim_{x \\to 0-} f(x) = 3$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1",
+      "1"
+     ],
+     "callout": true,
+     "color": 2,
+     "offset": [
+      28,
+      -28
+     ],
+     "text": "② $\\lim_{x \\to 1+} f(x) = 1$",
+     "type": "text"
+    }
+   ],
+   "equal": true,
+   "title": "함수 $y=f(x)$의 그래프와 좌극한·우극한",
+   "xlim": [
+    "-2.3",
+    "2.9"
+   ],
+   "xticks": [
+    {
+     "at": "-1",
+     "label": "$-1$"
+    },
+    {
+     "at": "1",
+     "label": "$1$"
+    }
+   ],
+   "ylim": [
+    "-0.6",
+    "3.8"
+   ],
+   "yticks": [
+    {
+     "at": "1",
+     "label": "$1$"
+    },
+    {
+     "at": "2",
+     "label": "$2$"
+    },
+    {
+     "at": "3",
+     "label": "$3$"
+    }
+   ]
+  }
+ ]
+}

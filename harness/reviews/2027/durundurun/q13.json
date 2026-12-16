@@ -1,0 +1,98 @@
+{
+ "final": "pass",
+ "rounds": [
+  {
+   "round": 1,
+   "by": "mechanical",
+   "verdict": "revise",
+   "recall": 0.899,
+   "issues": [
+    {
+     "severity": "blocker",
+     "category": "format",
+     "where": "기계 검사",
+     "problem": "그림 2: mark '⑬'는 원문자 하나여야 함",
+     "fix": "지적된 항목을 고쳐라"
+    },
+    {
+     "severity": "blocker",
+     "category": "format",
+     "where": "기계 검사",
+     "problem": "그림 3: mark '⑭'는 원문자 하나여야 함",
+     "fix": "지적된 항목을 고쳐라"
+    },
+    {
+     "severity": "blocker",
+     "category": "format",
+     "where": "기계 검사",
+     "problem": "그림 3: mark '⑮'는 원문자 하나여야 함",
+     "fix": "지적된 항목을 고쳐라"
+    },
+    {
+     "severity": "blocker",
+     "category": "format",
+     "where": "기계 검사",
+     "problem": "그림 3: mark '⑯'는 원문자 하나여야 함",
+     "fix": "지적된 항목을 고쳐라"
+    },
+    {
+     "severity": "blocker",
+     "category": "format",
+     "where": "기계 검사",
+     "problem": "그림 3: mark '⑰'는 원문자 하나여야 함",
+     "fix": "지적된 항목을 고쳐라"
+    },
+    {
+     "severity": "blocker",
+     "category": "format",
+     "where": "기계 검사",
+     "problem": "그림 3: mark '⑱'는 원문자 하나여야 함",
+     "fix": "지적된 항목을 고쳐라"
+    },
+    {
+     "severity": "blocker",
+     "category": "format",
+     "where": "기계 검사",
+     "problem": "그림 3: mark '⑲'는 원문자 하나여야 함",
+     "fix": "지적된 항목을 고쳐라"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "by": "claude",
+   "verdict": "pass",
+   "recall": 0.902,
+   "issues": [
+    {
+     "severity": "minor",
+     "category": "fidelity",
+     "where": "[16:14] 단락 첫 문장",
+     "problem": "원 자막은 '인테그랄 마이너스 인테그랄 뭐다? 0에서 2까지 f(x) dx 하잖아요'인데 원고에서 추임새 '뭐다?'가 빠졌다. 의미 손실은 없지만 다른 곳의 '뭐다?'는 모두 살려 두었다.",
+     "fix": "'자, 자, 인테그랄 마이너스 인테그랄 뭐다? $-\\int_{0}^{2} f(x)\\,dx$ 하잖아요.'처럼 '뭐다?'를 되살린다."
+    },
+    {
+     "severity": "minor",
+     "category": "stt",
+     "where": "[12:46] 단락 '$0$에서 T까지 [불명확]' 및 교정 메모",
+     "problem": "뒤따르는 블록이 적분 구간을 0부터 2까지로 밝혀 수학적 오해는 없다. 다만 'T까지'가 '2까지'의 오인식이거나 말실수일 수 있다는 설명이 블록과 교정 메모 어디에도 없다.",
+     "fix": "블록에 '자막의 \"T까지\"는 문항상 \"2까지\"여야 한다'를 덧붙이거나, 교정 메모에 13:03 항목을 추가한다."
+    },
+    {
+     "severity": "minor",
+     "category": "figure",
+     "where": "fig2.png 왼쪽 패널, fig3.png 양쪽 패널의 y축 눈금",
+     "problem": "눈금 글자 '-3'과 'α' 위로 수평 점선·파선이 지나가 글자에 줄이 그어진 것처럼 보인다. fig3의 x축 눈금 '2', '4'도 점선이나 곡선과 살짝 겹친다. 읽을 수는 있고 'y=-3', 'y=f(1)', 'y=α' 라벨이 따로 있어 의미는 전달된다.",
+     "fix": "눈금 라벨에 흰 배경을 깔고 zorder를 선보다 높이거나, 기준선을 y축(x=0)부터 시작하게 한다."
+    },
+    {
+     "severity": "minor",
+     "category": "figure",
+     "where": "fig3.png 오른쪽 패널 '⑩ y=α' 라벨, fig1.png '(2,1)' 라벨",
+     "problem": "라벨의 흰 배경이 곡선·직선 일부를 가려 그래프가 잠깐 끊긴 것처럼 보인다(fig3은 y=α와 곡선의 오른쪽 교점 바로 위, fig1은 (2,1) 바로 오른쪽).",
+     "fix": "'⑩ y=α' 라벨을 왼쪽(x≈2.8 부근)으로, '(2,1)' 라벨을 점의 오른쪽 아래로 옮겨 선과 겹치지 않게 한다."
+    }
+   ]
+  }
+ ]
+}

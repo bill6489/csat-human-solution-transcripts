@@ -1,0 +1,35 @@
+{
+ "final": "pass",
+ "rounds": [
+  {
+   "round": 1,
+   "by": "mechanical",
+   "verdict": "revise",
+   "recall": 0.583,
+   "issues": [
+    {
+     "severity": "blocker",
+     "category": "format",
+     "where": "기계 검사",
+     "problem": "원 자막 한글 발화 보존율 58% (<62%): 요약되거나 빠진 발화가 있다. 빠진 부분을 원문 순서대로 복원하라.",
+     "fix": "지적된 항목을 고쳐라"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "by": "claude",
+   "verdict": "pass",
+   "recall": 0.708,
+   "issues": [
+    {
+     "severity": "minor",
+     "category": "fidelity",
+     "where": "전사 본문 끝, [26:29]",
+     "problem": "원 자막의 마지막 발화 '자, 그다음 18 번입니다.'가 원고에 없고, 생략했다는 표시도 없다. 다음 문항으로 넘어가는 멘트라 17번 풀이의 내용이나 논리에는 영향이 없다. 나머지 발화는 순서대로 모두 남아 있다.",
+     "fix": "본문 끝에 '**[26:29]** 자, 그다음 18번입니다.'를 추가하거나, 교정 메모에 다음 문항 전환 멘트라서 제외했다고 적는다."
+    }
+   ]
+  }
+ ]
+}

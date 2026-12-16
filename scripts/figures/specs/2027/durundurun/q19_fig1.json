@@ -1,0 +1,194 @@
+{
+ "title": "삼차함수 그래프와 교점이 2개인 직선 y=k",
+ "panels": [
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 0,
+     "domain": [
+      "-5.43",
+      "7.48"
+     ],
+     "expr": "x**3 - 3*x**2 - 24*x + 3",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "at": "31",
+     "color": 1,
+     "style": "dashed",
+     "type": "hline"
+    },
+    {
+     "at": "-77",
+     "color": 2,
+     "style": "dashed",
+     "type": "hline"
+    },
+    {
+     "color": 5,
+     "from": [
+      "-2",
+      "0"
+     ],
+     "style": "dotted",
+     "to": [
+      "-2",
+      "31"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 5,
+     "from": [
+      "4",
+      "0"
+     ],
+     "style": "dotted",
+     "to": [
+      "4",
+      "-77"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "-2",
+      "31"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "7",
+      "31"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "4",
+      "-77"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "-5",
+      "-77"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "6.8",
+      "15.512"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      -80,
+      0
+     ],
+     "text": "① $y=x^3-3x^2-24x+3$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "3.5",
+      "31"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      0,
+      18
+     ],
+     "text": "② $y=k=31$ (교점 2개, $k>0$)",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-1",
+      "-77"
+     ],
+     "callout": true,
+     "color": 2,
+     "offset": [
+      0,
+      -18
+     ],
+     "text": "③ $y=-77$ (교점 2개, $k<0$)",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-2",
+      "31"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      -42,
+      18
+     ],
+     "text": "④ 극대점 $(-2, 31)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "4",
+      "-77"
+     ],
+     "callout": true,
+     "color": 2,
+     "offset": [
+      42,
+      -16
+     ],
+     "text": "극소점 $(4, -77)$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "곡선 $y=x^3-3x^2-24x+3$과 직선 $y=k$의 교점",
+   "xlim": [
+    "-7",
+    "9.5"
+   ],
+   "xticks": [
+    {
+     "at": "-2",
+     "label": "$-2$"
+    },
+    {
+     "at": "4",
+     "label": "$4$"
+    }
+   ],
+   "ylim": [
+    "-115",
+    "75"
+   ],
+   "yticks": [
+    {
+     "at": "-77",
+     "label": "$-77$"
+    },
+    {
+     "at": "31",
+     "label": "$31$"
+    }
+   ]
+  }
+ ]
+}

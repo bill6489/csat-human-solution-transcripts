@@ -1,0 +1,456 @@
+{
+ "title": "2027학년도 수능 공통 20번 그래프 개형 및 대칭성",
+ "panels": [
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 0,
+     "domain": [
+      "0",
+      "18"
+     ],
+     "expr": "30*sin(pi*x/9)",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 1,
+     "domain": [
+      "0",
+      "19.5"
+     ],
+     "expr": "x**2 - 20*x + 171/4",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 2,
+     "from": [
+      "0",
+      "18"
+     ],
+     "style": "dashed",
+     "to": [
+      "18",
+      "-18"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "3/2",
+      "15"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "33/2",
+      "-15"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "9",
+      "0"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "4.5",
+      "30"
+     ],
+     "callout": false,
+     "color": 0,
+     "offset": [
+      10,
+      8
+     ],
+     "text": "① $y=f(x)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "11.5",
+      "-55"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      16,
+      -4
+     ],
+     "text": "② $y=g(x)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "3/2",
+      "15"
+     ],
+     "callout": true,
+     "color": 3,
+     "offset": [
+      18,
+      2
+     ],
+     "text": "③ A$(x_1, y_1)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "33/2",
+      "-15"
+     ],
+     "callout": true,
+     "color": 3,
+     "offset": [
+      10,
+      -20
+     ],
+     "text": "B$(x_2, y_2)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "12.5",
+      "-7"
+     ],
+     "callout": true,
+     "color": 2,
+     "offset": [
+      14,
+      18
+     ],
+     "text": "⑤ 직선 $l$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "9",
+      "0"
+     ],
+     "callout": false,
+     "color": 2,
+     "offset": [
+      10,
+      12
+     ],
+     "text": "$(b, 0)$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "두 곡선의 교점과 직선 $l$ ($b=9$ 예시)",
+   "xlim": [
+    "-1.5",
+    "21.5"
+   ],
+   "xticks": [
+    {
+     "at": "0",
+     "label": "$0$"
+    },
+    {
+     "at": "9",
+     "label": "$b$"
+    },
+    {
+     "at": "18",
+     "label": "$2b$"
+    }
+   ],
+   "ylim": [
+    "-65",
+    "45"
+   ],
+   "yticks": [
+    {
+     "at": "0",
+     "label": "$0$"
+    }
+   ]
+  },
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 0,
+     "domain": [
+      "0",
+      "18"
+     ],
+     "expr": "30*sin(pi*x/9)",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 2,
+     "from": [
+      "0",
+      "18"
+     ],
+     "style": "solid",
+     "to": [
+      "18",
+      "-18"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 4,
+     "from": [
+      "0",
+      "0"
+     ],
+     "style": "dashed",
+     "to": [
+      "3/2",
+      "15"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 4,
+     "from": [
+      "0",
+      "0"
+     ],
+     "style": "dashed",
+     "to": [
+      "33/2",
+      "-15"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 5,
+     "from": [
+      "3/2",
+      "15"
+     ],
+     "style": "dotted",
+     "to": [
+      "3/2",
+      "0"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 5,
+     "from": [
+      "33/2",
+      "-15"
+     ],
+     "style": "dotted",
+     "to": [
+      "33/2",
+      "0"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "0",
+      "0"
+     ],
+     "color": 4,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "3/2",
+      "15"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "9",
+      "0"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "33/2",
+      "-15"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "0",
+      "0"
+     ],
+     "callout": false,
+     "color": 4,
+     "offset": [
+      -14,
+      -14
+     ],
+     "text": "O",
+     "type": "text"
+    },
+    {
+     "at": [
+      "4.5",
+      "30"
+     ],
+     "callout": false,
+     "color": 0,
+     "offset": [
+      8,
+      6
+     ],
+     "text": "$y=f(x)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "3/2",
+      "15"
+     ],
+     "callout": true,
+     "color": 3,
+     "offset": [
+      16,
+      4
+     ],
+     "text": "A$(x_1, y_1)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "33/2",
+      "-15"
+     ],
+     "callout": true,
+     "color": 3,
+     "offset": [
+      10,
+      -18
+     ],
+     "text": "B$(x_2, y_2)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "3/2",
+      "0"
+     ],
+     "callout": false,
+     "color": 5,
+     "offset": [
+      6,
+      6
+     ],
+     "text": "$x_1$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "33/2",
+      "0"
+     ],
+     "callout": false,
+     "color": 5,
+     "offset": [
+      -6,
+      8
+     ],
+     "text": "$x_2$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0.75",
+      "7.5"
+     ],
+     "callout": false,
+     "color": 4,
+     "offset": [
+      -22,
+      2
+     ],
+     "text": "OA",
+     "type": "text"
+    },
+    {
+     "at": [
+      "6.6",
+      "-6"
+     ],
+     "callout": true,
+     "color": 4,
+     "offset": [
+      -26,
+      -24
+     ],
+     "text": "④ 직선 OA, OB",
+     "type": "text"
+    },
+    {
+     "at": [
+      "9",
+      "0"
+     ],
+     "callout": true,
+     "color": 2,
+     "offset": [
+      16,
+      18
+     ],
+     "text": "⑥ $(b, 0)$ (중점)",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "점 $(b, 0)$ 대칭성과 직선 OA, OB",
+   "xlim": [
+    "-2.5",
+    "21.5"
+   ],
+   "xticks": [
+    {
+     "at": "0",
+     "label": "$0$"
+    },
+    {
+     "at": "9",
+     "label": "$b$"
+    },
+    {
+     "at": "18",
+     "label": "$2b$"
+    }
+   ],
+   "ylim": [
+    "-36",
+    "36"
+   ],
+   "yticks": [
+    {
+     "at": "0",
+     "label": "$0$"
+    }
+   ]
+  }
+ ]
+}

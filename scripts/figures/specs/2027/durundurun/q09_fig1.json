@@ -1,0 +1,403 @@
+{
+ "title": "속도 $v(t)=3t^2-18t+15$의 그래프와 움직인 거리",
+ "panels": [
+  {
+   "axes": false,
+   "elements": [
+    {
+     "color": 1,
+     "domain": [
+      "0",
+      "1"
+     ],
+     "expr": "3*x**2-18*x+15",
+     "expr2": "0",
+     "type": "fill"
+    },
+    {
+     "color": 2,
+     "domain": [
+      "1",
+      "2"
+     ],
+     "expr": "3*x**2-18*x+15",
+     "expr2": "0",
+     "type": "fill"
+    },
+    {
+     "arrow": true,
+     "color": 0,
+     "from": [
+      "-0.6",
+      "0"
+     ],
+     "style": "solid",
+     "to": [
+      "6.15",
+      "0"
+     ],
+     "type": "segment"
+    },
+    {
+     "arrow": true,
+     "color": 0,
+     "from": [
+      "0",
+      "-15.2"
+     ],
+     "style": "solid",
+     "to": [
+      "0",
+      "19.2"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 0,
+     "from": [
+      "3",
+      "-0.35"
+     ],
+     "style": "solid",
+     "to": [
+      "3",
+      "0.35"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 0,
+     "from": [
+      "-0.08",
+      "-12"
+     ],
+     "style": "solid",
+     "to": [
+      "0.08",
+      "-12"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 0,
+     "from": [
+      "-0.08",
+      "-9"
+     ],
+     "style": "solid",
+     "to": [
+      "0.08",
+      "-9"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 0,
+     "from": [
+      "-0.08",
+      "15"
+     ],
+     "style": "solid",
+     "to": [
+      "0.08",
+      "15"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 3,
+     "from": [
+      "2",
+      "0"
+     ],
+     "style": "dashed",
+     "to": [
+      "2",
+      "-9"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 3,
+     "from": [
+      "0",
+      "-9"
+     ],
+     "style": "dotted",
+     "to": [
+      "2",
+      "-9"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "0",
+      "5.6"
+     ],
+     "expr": "3*x**2-18*x+15",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "at": [
+      "0",
+      "15"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "1",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2",
+      "0"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2",
+      "-9"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "5",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "6.15",
+      "0"
+     ],
+     "color": 0,
+     "offset": [
+      11,
+      0
+     ],
+     "text": "$t$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0",
+      "19.2"
+     ],
+     "color": 0,
+     "offset": [
+      0,
+      11
+     ],
+     "text": "$v(t)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0",
+      "0"
+     ],
+     "color": 0,
+     "offset": [
+      -11,
+      -12
+     ],
+     "text": "$0$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1",
+      "0"
+     ],
+     "color": 0,
+     "offset": [
+      0,
+      -13
+     ],
+     "text": "$1$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2",
+      "0"
+     ],
+     "color": 0,
+     "offset": [
+      10,
+      -13
+     ],
+     "text": "$2$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "3",
+      "0"
+     ],
+     "color": 0,
+     "offset": [
+      0,
+      -13
+     ],
+     "text": "$3$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "5",
+      "0"
+     ],
+     "color": 0,
+     "offset": [
+      0,
+      -13
+     ],
+     "text": "$5$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0",
+      "-12"
+     ],
+     "color": 0,
+     "offset": [
+      -18,
+      0
+     ],
+     "text": "$-12$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0",
+      "-9"
+     ],
+     "color": 0,
+     "offset": [
+      -15,
+      0
+     ],
+     "text": "$-9$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0",
+      "15"
+     ],
+     "color": 0,
+     "offset": [
+      -15,
+      0
+     ],
+     "text": "$15$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "5.3",
+      "3.87"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      -102,
+      32
+     ],
+     "text": "① $v(t)=3t^2-18t+15$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1",
+      "0"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      14,
+      24
+     ],
+     "text": "② $t=1$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2",
+      "0"
+     ],
+     "callout": true,
+     "color": 2,
+     "offset": [
+      22,
+      24
+     ],
+     "text": "③ $t=2$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0.35",
+      "5.5"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      55,
+      54
+     ],
+     "text": "④ $v(t)\\geq 0$ (넓이 $7$)",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1.65",
+      "-3.5"
+     ],
+     "callout": true,
+     "color": 2,
+     "offset": [
+      64,
+      -8
+     ],
+     "text": "⑤ $v(t)\\leq 0$\n(넓이 $5$)",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "$v(t)=3t^2-18t+15$와 $[0, 2]$의 부호 구간",
+   "xlim": [
+    "-0.9",
+    "6.65"
+   ],
+   "xticks": [],
+   "ylim": [
+    "-16",
+    "21.8"
+   ],
+   "yticks": []
+  }
+ ]
+}

@@ -1,0 +1,622 @@
+{
+ "title": "2027학년도 수능 공통 21번: $f(x)$의 개형과 $g(t)$ 구간 분할 및 확정 그래프",
+ "panels": [
+  {
+   "axes": false,
+   "elements": [
+    {
+     "color": 0,
+     "domain": [
+      "-2.05",
+      "1.35"
+     ],
+     "expr": "(x+1)**2*(x-1)-9",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "at": [
+      "1.3",
+      "-7.41"
+     ],
+     "color": 0,
+     "offset": [
+      0,
+      0
+     ],
+     "text": "$y=f(x)$",
+     "type": "text"
+    },
+    {
+     "at": "-0.35",
+     "color": 1,
+     "style": "dashed",
+     "type": "vline"
+    },
+    {
+     "at": [
+      "-0.35",
+      "-9.570375"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "-0.35",
+      "-7.6"
+     ],
+     "color": 1,
+     "offset": [
+      6,
+      0
+     ],
+     "text": "① $x=t$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-1",
+      "-9"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "-1",
+      "-9"
+     ],
+     "callout": true,
+     "color": 2,
+     "offset": [
+      -48,
+      22
+     ],
+     "text": "② 좌측 최댓값",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1/3",
+      "-275/27"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "1/3",
+      "-275/27"
+     ],
+     "callout": true,
+     "color": 3,
+     "offset": [
+      14,
+      -28
+     ],
+     "text": "③ 우측 최솟값",
+     "type": "text"
+    },
+    {
+     "arrow": true,
+     "color": 2,
+     "from": [
+      "-0.35",
+      "-11.8"
+     ],
+     "style": "solid",
+     "to": [
+      "-1.45",
+      "-11.8"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "-0.95",
+      "-11.8"
+     ],
+     "color": 2,
+     "offset": [
+      -16,
+      -14
+     ],
+     "text": "$(-\\infty, t]$",
+     "type": "text"
+    },
+    {
+     "arrow": true,
+     "color": 3,
+     "from": [
+      "-0.35",
+      "-11.8"
+     ],
+     "style": "solid",
+     "to": [
+      "0.95",
+      "-11.8"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "0.35",
+      "-11.8"
+     ],
+     "color": 3,
+     "offset": [
+      -14,
+      -14
+     ],
+     "text": "$[t, \\infty)$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "$g(t)$의 정의 ($t$ 기준 좌최대·우최소)",
+   "xlim": [
+    "-2.2",
+    "1.65"
+   ],
+   "xticks": [],
+   "ylim": [
+    "-12.5",
+    "-7.0"
+   ],
+   "yticks": []
+  },
+  {
+   "axes": false,
+   "elements": [
+    {
+     "color": 0,
+     "domain": [
+      "-1.95",
+      "1.32"
+     ],
+     "expr": "(x+1)**2*(x-1)-9",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "at": "-9",
+     "color": 2,
+     "style": "dashed",
+     "type": "hline"
+    },
+    {
+     "at": "-275/27",
+     "color": 3,
+     "style": "dashed",
+     "type": "hline"
+    },
+    {
+     "at": "-5/3",
+     "color": 4,
+     "style": "dotted",
+     "type": "vline"
+    },
+    {
+     "at": "-1",
+     "color": 4,
+     "style": "dotted",
+     "type": "vline"
+    },
+    {
+     "at": "1/3",
+     "color": 4,
+     "style": "dotted",
+     "type": "vline"
+    },
+    {
+     "at": "1",
+     "color": 4,
+     "style": "dotted",
+     "type": "vline"
+    },
+    {
+     "at": [
+      "1.22",
+      "-9"
+     ],
+     "color": 2,
+     "offset": [
+      0,
+      6
+     ],
+     "text": "④ $y=M$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1.22",
+      "-275/27"
+     ],
+     "color": 3,
+     "offset": [
+      0,
+      -14
+     ],
+     "text": "⑤ $y=m$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-5/3",
+      "-275/27"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "-5/3",
+      "-275/27"
+     ],
+     "color": 1,
+     "offset": [
+      -14,
+      8
+     ],
+     "text": "⑥",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-1",
+      "-9"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "-1",
+      "-9"
+     ],
+     "color": 2,
+     "offset": [
+      -4,
+      10
+     ],
+     "text": "⑦",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1/3",
+      "-275/27"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "1/3",
+      "-275/27"
+     ],
+     "color": 3,
+     "offset": [
+      -4,
+      -16
+     ],
+     "text": "⑧",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1",
+      "-9"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "1",
+      "-9"
+     ],
+     "color": 1,
+     "offset": [
+      -14,
+      10
+     ],
+     "text": "⑨",
+     "type": "text"
+    },
+    {
+     "color": 5,
+     "from": [
+      "-1",
+      "-7.7"
+     ],
+     "style": "solid",
+     "to": [
+      "1/3",
+      "-7.7"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "-1/3",
+      "-7.7"
+     ],
+     "color": 5,
+     "offset": [
+      -32,
+      8
+     ],
+     "text": "⑩ $g'=0$ 구간",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-1.96",
+      "-12.6"
+     ],
+     "color": 4,
+     "offset": [
+      -6,
+      0
+     ],
+     "text": "$f^2$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-1.33",
+      "-12.6"
+     ],
+     "color": 4,
+     "offset": [
+      -8,
+      0
+     ],
+     "text": "$mf$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-0.33",
+      "-12.6"
+     ],
+     "color": 4,
+     "offset": [
+      -10,
+      0
+     ],
+     "text": "$Mm$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0.67",
+      "-12.6"
+     ],
+     "color": 4,
+     "offset": [
+      -8,
+      0
+     ],
+     "text": "$Mf$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1.32",
+      "-12.6"
+     ],
+     "color": 4,
+     "offset": [
+      -6,
+      0
+     ],
+     "text": "$f^2$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "$g(t)$의 구간 분할 (4개의 경계점)",
+   "xlim": [
+    "-2.25",
+    "1.68"
+   ],
+   "xticks": [],
+   "ylim": [
+    "-13.2",
+    "-6.8"
+   ],
+   "yticks": []
+  },
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 0,
+     "domain": [
+      "-2.05",
+      "2.18"
+     ],
+     "expr": "(x+1)**2*(x-1)-9",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "at": [
+      "2.1",
+      "2.0"
+     ],
+     "color": 0,
+     "offset": [
+      -54,
+      4
+     ],
+     "text": "$y=f(x)$",
+     "type": "text"
+    },
+    {
+     "at": "-9",
+     "color": 2,
+     "style": "dashed",
+     "type": "hline"
+    },
+    {
+     "color": 2,
+     "from": [
+      "-1",
+      "0"
+     ],
+     "style": "dotted",
+     "to": [
+      "-1",
+      "-9"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 1,
+     "from": [
+      "1",
+      "0"
+     ],
+     "style": "dotted",
+     "to": [
+      "1",
+      "-9"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "-1",
+      "-9"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "1/3",
+      "-275/27"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "1",
+      "-9"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2",
+      "0"
+     ],
+     "color": 5,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "-1.75",
+      "0"
+     ],
+     "color": 4,
+     "offset": [
+      0,
+      10
+     ],
+     "text": "⑪ $x$축 ($y=0$)",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-1",
+      "-9"
+     ],
+     "callout": true,
+     "color": 2,
+     "offset": [
+      -52,
+      18
+     ],
+     "text": "$(-1, M)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2",
+      "0"
+     ],
+     "callout": true,
+     "color": 5,
+     "offset": [
+      10,
+      -24
+     ],
+     "text": "⑫ $(2, 0)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1",
+      "-9"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      14,
+      -22
+     ],
+     "text": "$(a, M)$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "확정된 $y=f(x)$와 $x$축의 위치",
+   "xlim": [
+    "-2.2",
+    "2.65"
+   ],
+   "xticks": [
+    {
+     "at": "-1",
+     "label": "$-1$"
+    },
+    {
+     "at": "1",
+     "label": "$a=1$"
+    },
+    {
+     "at": "2",
+     "label": "$2$"
+    }
+   ],
+   "ylim": [
+    "-12.5",
+    "3.2"
+   ],
+   "yticks": [
+    {
+     "at": "-9",
+     "label": "$M=-9$"
+    }
+   ]
+  }
+ ]
+}

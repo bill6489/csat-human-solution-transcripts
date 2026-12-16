@@ -1,0 +1,35 @@
+{
+ "final": "pass",
+ "rounds": [
+  {
+   "round": 1,
+   "by": "mechanical",
+   "verdict": "revise",
+   "recall": 0.514,
+   "issues": [
+    {
+     "severity": "blocker",
+     "category": "format",
+     "where": "기계 검사",
+     "problem": "원 자막 한글 발화 보존율 51% (<62%): 요약되거나 빠진 발화가 있다. 빠진 부분을 원문 순서대로 복원하라.",
+     "fix": "지적된 항목을 고쳐라"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "by": "claude",
+   "verdict": "pass",
+   "recall": 0.843,
+   "issues": [
+    {
+     "severity": "minor",
+     "category": "fidelity",
+     "where": "[26:51] 문단 끝 '$5$가'",
+     "problem": "원 자막이 '5가'에서 끊겨 있어 원고도 문장이 미완으로 끝난다. 원고는 자막에 충실하지만, 끊긴 이유가 표시되지 않아 전사 누락처럼 보일 수 있다.",
+     "fix": "발화를 지어내 채우지 말고, 교정 메모에 '26:56 자막이 \"5가\"에서 끊김(구간 끝)'이라고 한 줄 덧붙인다."
+    }
+   ]
+  }
+ ]
+}

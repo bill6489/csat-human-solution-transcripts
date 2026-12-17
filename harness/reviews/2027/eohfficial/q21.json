@@ -1,0 +1,98 @@
+{
+ "final": "pass",
+ "rounds": [
+  {
+   "round": 1,
+   "by": "mechanical",
+   "verdict": "revise",
+   "recall": 0.941,
+   "issues": [
+    {
+     "severity": "blocker",
+     "category": "format",
+     "where": "기계 검사",
+     "problem": "그림 2: mark '⑬'는 원문자 하나여야 함",
+     "fix": "지적된 항목을 고쳐라"
+    },
+    {
+     "severity": "blocker",
+     "category": "format",
+     "where": "기계 검사",
+     "problem": "그림 2: mark '⑭'는 원문자 하나여야 함",
+     "fix": "지적된 항목을 고쳐라"
+    },
+    {
+     "severity": "blocker",
+     "category": "format",
+     "where": "기계 검사",
+     "problem": "그림 2: mark '⑮'는 원문자 하나여야 함",
+     "fix": "지적된 항목을 고쳐라"
+    },
+    {
+     "severity": "blocker",
+     "category": "format",
+     "where": "기계 검사",
+     "problem": "그림 2: mark '⑯'는 원문자 하나여야 함",
+     "fix": "지적된 항목을 고쳐라"
+    },
+    {
+     "severity": "blocker",
+     "category": "format",
+     "where": "기계 검사",
+     "problem": "그림 2: mark '⑰'는 원문자 하나여야 함",
+     "fix": "지적된 항목을 고쳐라"
+    },
+    {
+     "severity": "blocker",
+     "category": "format",
+     "where": "기계 검사",
+     "problem": "그림 2: mark '⑱'는 원문자 하나여야 함",
+     "fix": "지적된 항목을 고쳐라"
+    },
+    {
+     "severity": "blocker",
+     "category": "format",
+     "where": "기계 검사",
+     "problem": "그림 2: mark '⑲'는 원문자 하나여야 함",
+     "fix": "지적된 항목을 고쳐라"
+    },
+    {
+     "severity": "blocker",
+     "category": "format",
+     "where": "기계 검사",
+     "problem": "그림 2: mark '⑳'는 원문자 하나여야 함",
+     "fix": "지적된 항목을 고쳐라"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "by": "claude",
+   "verdict": "pass",
+   "recall": 0.942,
+   "issues": [
+    {
+     "severity": "minor",
+     "category": "figure",
+     "where": "fig1.png ⑦·⑧, fig2.png 케이스 1 패널",
+     "problem": "본문과 라벨은 '파랑'·'분홍'인데 실제 표시는 ⑦ x₁(파랑)과 케이스 1의 점·선이 빨간색, ⑧ x₂(분홍)와 케이스 2가 보라색이다. 위치와 수식은 맞지만 색 지시어와 어긋난다.",
+     "fix": "x₁·케이스 1 표시는 파란색으로, x₂·케이스 2 표시는 분홍색으로 바꾼다. 곡선 f(x)는 검정이나 회색으로 두면 구분된다."
+    },
+    {
+     "severity": "minor",
+     "category": "figure",
+     "where": "fig2.png 오른쪽 두 패널의 가로축",
+     "problem": "그래프가 a에 대한 함수 y=(a+1)(a-2)², y=(2-a)(a+1)²인데 가로축 이름이 x로 되어 있다.",
+     "fix": "오른쪽 두 패널의 가로축 라벨을 a로 바꾼다."
+    },
+    {
+     "severity": "minor",
+     "category": "figure",
+     "where": "fig2.png 케이스 1 오른쪽 패널의 '(3, 4) (모순)' 라벨",
+     "problem": "라벨 상자의 오른쪽 끝이 곡선에 살짝 닿는다. 글자는 읽을 수 있다.",
+     "fix": "라벨을 왼쪽으로 조금 옮겨 곡선과 떨어뜨린다."
+    }
+   ]
+  }
+ ]
+}

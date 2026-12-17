@@ -1,0 +1,696 @@
+{
+ "title": "속도 그래프와 구간 $[1, 2]$ 넓이 분할",
+ "panels": [
+  {
+   "axes": false,
+   "elements": [
+    {
+     "arrow": true,
+     "color": 5,
+     "from": [
+      "-0.65",
+      "0"
+     ],
+     "style": "solid",
+     "to": [
+      "5.75",
+      "0"
+     ],
+     "type": "segment"
+    },
+    {
+     "arrow": true,
+     "color": 5,
+     "from": [
+      "0",
+      "-13.8"
+     ],
+     "style": "solid",
+     "to": [
+      "0",
+      "17.4"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "5.75",
+      "0"
+     ],
+     "callout": false,
+     "color": 5,
+     "offset": [
+      -2,
+      10
+     ],
+     "text": "$t$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0",
+      "17.4"
+     ],
+     "callout": false,
+     "color": 5,
+     "offset": [
+      -14,
+      -4
+     ],
+     "text": "$y$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0",
+      "0"
+     ],
+     "callout": false,
+     "color": 5,
+     "offset": [
+      -10,
+      -12
+     ],
+     "text": "$0$",
+     "type": "text"
+    },
+    {
+     "color": 5,
+     "from": [
+      "1",
+      "-0.45"
+     ],
+     "style": "solid",
+     "to": [
+      "1",
+      "0.45"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 5,
+     "from": [
+      "2",
+      "-0.45"
+     ],
+     "style": "solid",
+     "to": [
+      "2",
+      "0.45"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 5,
+     "from": [
+      "5",
+      "-0.45"
+     ],
+     "style": "solid",
+     "to": [
+      "5",
+      "0.45"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 5,
+     "from": [
+      "-0.1",
+      "15"
+     ],
+     "style": "solid",
+     "to": [
+      "0.1",
+      "15"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 5,
+     "from": [
+      "-0.1",
+      "-9"
+     ],
+     "style": "solid",
+     "to": [
+      "0.1",
+      "-9"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 5,
+     "from": [
+      "0",
+      "-9"
+     ],
+     "style": "dotted",
+     "to": [
+      "2",
+      "-9"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "1",
+      "0"
+     ],
+     "callout": false,
+     "color": 5,
+     "offset": [
+      -10,
+      -13
+     ],
+     "text": "$1$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2",
+      "0"
+     ],
+     "callout": false,
+     "color": 5,
+     "offset": [
+      11,
+      -13
+     ],
+     "text": "$2$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "5",
+      "0"
+     ],
+     "callout": false,
+     "color": 5,
+     "offset": [
+      8,
+      -13
+     ],
+     "text": "$5$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0",
+      "15"
+     ],
+     "callout": false,
+     "color": 5,
+     "offset": [
+      -20,
+      0
+     ],
+     "text": "$15$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0",
+      "-9"
+     ],
+     "callout": false,
+     "color": 5,
+     "offset": [
+      -22,
+      0
+     ],
+     "text": "$-9$",
+     "type": "text"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "0",
+      "5.55"
+     ],
+     "expr": "3*x**2-18*x+15",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "0",
+      "1"
+     ],
+     "expr": "3*x**2-18*x+15",
+     "expr2": "0",
+     "type": "fill"
+    },
+    {
+     "color": 2,
+     "domain": [
+      "1",
+      "2"
+     ],
+     "expr": "0",
+     "expr2": "3*x**2-18*x+15",
+     "type": "fill"
+    },
+    {
+     "color": 2,
+     "from": [
+      "2",
+      "0"
+     ],
+     "style": "dashed",
+     "to": [
+      "2",
+      "-9"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "1",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "5",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2",
+      "-9"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "1",
+      "0"
+     ],
+     "callout": false,
+     "color": 0,
+     "offset": [
+      12,
+      18
+     ],
+     "text": "① $t=1$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "5",
+      "0"
+     ],
+     "callout": false,
+     "color": 0,
+     "offset": [
+      -28,
+      16
+     ],
+     "text": "② $t=5$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0.35",
+      "4.5"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      42,
+      36
+     ],
+     "text": "③ 양수 부분 ($7$)",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1.65",
+      "-4.0"
+     ],
+     "callout": true,
+     "color": 2,
+     "offset": [
+      48,
+      -14
+     ],
+     "text": "④ 음수 부분 ($5$)",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "속도 $v(t)=3(t-1)(t-5)$의 그래프와 부호",
+   "xlim": [
+    "-0.8",
+    "5.9"
+   ],
+   "xticks": [],
+   "ylim": [
+    "-14.5",
+    "18.0"
+   ],
+   "yticks": []
+  },
+  {
+   "axes": false,
+   "elements": [
+    {
+     "arrow": true,
+     "color": 5,
+     "from": [
+      "-0.35",
+      "0"
+     ],
+     "style": "solid",
+     "to": [
+      "2.85",
+      "0"
+     ],
+     "type": "segment"
+    },
+    {
+     "arrow": true,
+     "color": 5,
+     "from": [
+      "0",
+      "-10.1"
+     ],
+     "style": "solid",
+     "to": [
+      "0",
+      "2.35"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "2.85",
+      "0"
+     ],
+     "callout": false,
+     "color": 5,
+     "offset": [
+      -2,
+      10
+     ],
+     "text": "$t$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0",
+      "2.35"
+     ],
+     "callout": false,
+     "color": 5,
+     "offset": [
+      -13,
+      -4
+     ],
+     "text": "$y$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0",
+      "0"
+     ],
+     "callout": false,
+     "color": 5,
+     "offset": [
+      -10,
+      -12
+     ],
+     "text": "$0$",
+     "type": "text"
+    },
+    {
+     "color": 5,
+     "from": [
+      "1",
+      "-0.2"
+     ],
+     "style": "solid",
+     "to": [
+      "1",
+      "0.2"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 5,
+     "from": [
+      "2",
+      "-0.2"
+     ],
+     "style": "solid",
+     "to": [
+      "2",
+      "0.2"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 5,
+     "from": [
+      "-0.06",
+      "-9"
+     ],
+     "style": "solid",
+     "to": [
+      "0.06",
+      "-9"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 5,
+     "from": [
+      "0",
+      "-9"
+     ],
+     "style": "dotted",
+     "to": [
+      "2",
+      "-9"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "1",
+      "0"
+     ],
+     "callout": false,
+     "color": 5,
+     "offset": [
+      -10,
+      -13
+     ],
+     "text": "$1$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2",
+      "0"
+     ],
+     "callout": false,
+     "color": 5,
+     "offset": [
+      11,
+      -12
+     ],
+     "text": "$2$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0",
+      "-9"
+     ],
+     "callout": false,
+     "color": 5,
+     "offset": [
+      -20,
+      0
+     ],
+     "text": "$-9$",
+     "type": "text"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "0.82",
+      "2.12"
+     ],
+     "expr": "3*x**2-18*x+15",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 1,
+     "filled": true,
+     "points": [
+      [
+       "1",
+       "0"
+      ],
+      [
+       "2",
+       "0"
+      ],
+      [
+       "2",
+       "-9"
+      ]
+     ],
+     "style": "solid",
+     "type": "polygon"
+    },
+    {
+     "color": 2,
+     "domain": [
+      "1",
+      "2"
+     ],
+     "expr": "-9*(x-1)",
+     "expr2": "3*x**2-18*x+15",
+     "type": "fill"
+    },
+    {
+     "color": 3,
+     "from": [
+      "1",
+      "0"
+     ],
+     "style": "dashed",
+     "to": [
+      "2",
+      "-9"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 1,
+     "from": [
+      "2",
+      "0"
+     ],
+     "style": "solid",
+     "to": [
+      "2",
+      "-9"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "1",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2",
+      "0"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2",
+      "-9"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "1.18",
+      "-1.62"
+     ],
+     "callout": true,
+     "color": 3,
+     "offset": [
+      18,
+      56
+     ],
+     "text": "⑤ 직선 $y=-9(t-1)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1.5",
+      "-4.9"
+     ],
+     "callout": true,
+     "color": 2,
+     "offset": [
+      -66,
+      -16
+     ],
+     "text": "⑥ 넓이 $\\frac{1}{2}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1.78",
+      "-3.2"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      46,
+      -4
+     ],
+     "text": "⑦ 삼각형 ($\\frac{9}{2}$)",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2",
+      "-9"
+     ],
+     "callout": true,
+     "color": 3,
+     "offset": [
+      26,
+      16
+     ],
+     "text": "⑧ $(2, -9)$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "$[1, 2]$ 구간의 넓이 분할 (직선과 이차함수)",
+   "xlim": [
+    "-0.45",
+    "2.95"
+   ],
+   "xticks": [],
+   "ylim": [
+    "-10.5",
+    "2.6"
+   ],
+   "yticks": []
+  }
+ ]
+}

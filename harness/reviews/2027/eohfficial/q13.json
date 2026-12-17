@@ -1,0 +1,49 @@
+{
+ "final": "pass",
+ "rounds": [
+  {
+   "round": 1,
+   "by": "mechanical",
+   "verdict": "revise",
+   "recall": 0.881,
+   "issues": [
+    {
+     "severity": "blocker",
+     "category": "format",
+     "where": "기계 검사",
+     "problem": "그림 1 렌더링 오류: ParseFatalException: Unknown symbol: \\ge, found '\\'  (at char 7), (line:1, col:8)",
+     "fix": "지적된 항목을 고쳐라"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "by": "claude",
+   "verdict": "pass",
+   "recall": 0.881,
+   "issues": [
+    {
+     "severity": "minor",
+     "category": "figure",
+     "where": "fig1 ㄷ 패널, x축 눈금 1",
+     "problem": "라벨 상자 '⑨ f(x)+3≥0'이 x축 눈금 숫자 '1'을 완전히 덮어 보이지 않는다. 부호가 바뀌는 핵심 좌표 x=1이 축에서 읽히지 않는다. 점 (1,-3)과 점선의 위치는 정확하므로 수학적 오류는 아니다.",
+     "fix": "⑨ 라벨을 x축 위쪽(예: x≈1.2, y≈1.3)이나 왼쪽 빈 공간으로 옮겨 눈금 '1'이 보이게 한다. 점 옆에 '(1, -3)'을 함께 적으면 더 좋다."
+    },
+    {
+     "severity": "minor",
+     "category": "figure",
+     "where": "fig1 ㄷ 패널 y축 눈금 -3, ㄴ 패널 x축 눈금 2, 각 패널의 원점 0",
+     "problem": "빨간 점선 y=-3이 눈금 글자 '-3'을 관통하고, ㄴ 패널의 세로 점선이 눈금 '2'와 겹친다. 원점 '0'도 y축 선과 겹친다. 읽을 수는 있으나 깔끔하지 않다.",
+     "fix": "눈금 글자에 흰 배경을 넣거나 선과 겹치지 않게 조금 옮긴다. 예를 들어 0과 2는 왼쪽으로, -3은 점선 위쪽으로 옮긴다."
+    },
+    {
+     "severity": "minor",
+     "category": "fidelity",
+     "where": "[23:29] '이게(=한 변의 길이가) 1이잖아요'",
+     "problem": "자막은 '이게 1이잖아요'뿐이다. 바로 앞이 '너는 1이구나. 그래서 기억은 참'이므로 '이게'는 g(0)의 값(넓이)일 수도 있다. 한 변의 길이라고 단정할 근거가 부족하다.",
+     "fix": "'이게(=$g(0)$의 값이)'로 바꾸거나 지시 대상 주석을 뺀다."
+    }
+   ]
+  }
+ ]
+}

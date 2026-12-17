@@ -1,0 +1,614 @@
+{
+ "title": "ㄱ, ㄴ, ㄷ의 그래프와 절댓값 정적분 구간 해석",
+ "panels": [
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 3,
+     "domain": [
+      "-0.2",
+      "2.2"
+     ],
+     "expr": "-x+1",
+     "style": "dashed",
+     "type": "curve"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "0",
+      "1"
+     ],
+     "expr": "-x+1",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "1",
+      "2"
+     ],
+     "expr": "x-1",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "0",
+      "1"
+     ],
+     "expr": "-x+1",
+     "expr2": "0",
+     "type": "fill"
+    },
+    {
+     "color": 1,
+     "domain": [
+      "1",
+      "2"
+     ],
+     "expr": "x-1",
+     "expr2": "0",
+     "type": "fill"
+    },
+    {
+     "color": 2,
+     "filled": false,
+     "points": [
+      [
+       "0",
+       "0"
+      ],
+      [
+       "1",
+       "0"
+      ],
+      [
+       "1",
+       "1"
+      ],
+      [
+       "0",
+       "1"
+      ]
+     ],
+     "style": "dashed",
+     "type": "polygon"
+    },
+    {
+     "at": [
+      "0",
+      "1"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "1",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2",
+      "1"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2",
+      "-1"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "1.6",
+      "-0.6"
+     ],
+     "callout": true,
+     "color": 3,
+     "offset": [
+      0,
+      -22
+     ],
+     "text": "① $y=-x+1$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0.35",
+      "0.3"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      -6,
+      -30
+     ],
+     "text": "② 넓이 $\\frac{1}{2}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0.5",
+      "1"
+     ],
+     "callout": true,
+     "color": 2,
+     "offset": [
+      -12,
+      16
+     ],
+     "text": "③ $1\\times 1$ 정사각형",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1.85",
+      "0.85"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      -14,
+      20
+     ],
+     "text": "$y=|-x+1|$",
+     "type": "text"
+    }
+   ],
+   "equal": true,
+   "title": "ㄱ. $y=|-x+1|$와 정적분 넓이",
+   "xlim": [
+    "-0.4",
+    "2.6"
+   ],
+   "xticks": [
+    {
+     "at": "0",
+     "label": "0"
+    },
+    {
+     "at": "1",
+     "label": "1"
+    },
+    {
+     "at": "2",
+     "label": "2"
+    }
+   ],
+   "ylim": [
+    "-1.4",
+    "1.7"
+   ],
+   "yticks": [
+    {
+     "at": "-1",
+     "label": "-1"
+    },
+    {
+     "at": "1",
+     "label": "1"
+    }
+   ]
+  },
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 3,
+     "domain": [
+      "1",
+      "3"
+     ],
+     "expr": "x**2-4*x+3",
+     "style": "dashed",
+     "type": "curve"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "0",
+      "1"
+     ],
+     "expr": "x**2-4*x+3",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "1",
+      "3"
+     ],
+     "expr": "-x**2+4*x-3",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "3",
+      "3.4"
+     ],
+     "expr": "x**2-4*x+3",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "0",
+      "1"
+     ],
+     "expr": "x**2-4*x+3",
+     "expr2": "0",
+     "type": "fill"
+    },
+    {
+     "color": 1,
+     "domain": [
+      "1",
+      "2"
+     ],
+     "expr": "-x**2+4*x-3",
+     "expr2": "0",
+     "type": "fill"
+    },
+    {
+     "color": 4,
+     "from": [
+      "2",
+      "-1"
+     ],
+     "style": "dashed",
+     "to": [
+      "2",
+      "1"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "0",
+      "3"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "1",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2",
+      "-1"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2",
+      "1"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "3",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2.25",
+      "0.9375"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      -12,
+      24
+     ],
+     "text": "④ $|f(x)+3|$ (접어 올림)",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0.35",
+      "1.1"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      18,
+      28
+     ],
+     "text": "⑤ $f(x)+3 \\geq 0$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1.6",
+      "-0.84"
+     ],
+     "callout": true,
+     "color": 3,
+     "offset": [
+      -16,
+      -22
+     ],
+     "text": "⑥ $f(x)+3 \\leq 0$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "ㄴ. $y=|x^2-4x+3|$ ($t=-3$)",
+   "xlim": [
+    "-0.4",
+    "3.6"
+   ],
+   "xticks": [
+    {
+     "at": "0",
+     "label": "0"
+    },
+    {
+     "at": "1",
+     "label": "1"
+    },
+    {
+     "at": "2",
+     "label": "2"
+    },
+    {
+     "at": "3",
+     "label": "3"
+    }
+   ],
+   "ylim": [
+    "-1.8",
+    "3.6"
+   ],
+   "yticks": [
+    {
+     "at": "-1",
+     "label": "-1"
+    },
+    {
+     "at": "1",
+     "label": "1"
+    },
+    {
+     "at": "3",
+     "label": "3"
+    }
+   ]
+  },
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 0,
+     "domain": [
+      "-0.5",
+      "4.15"
+     ],
+     "expr": "x**2*(x-4)",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "at": "-3",
+     "color": 1,
+     "style": "dashed",
+     "type": "hline"
+    },
+    {
+     "color": 4,
+     "from": [
+      "1",
+      "0"
+     ],
+     "style": "dotted",
+     "to": [
+      "1",
+      "-3"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 4,
+     "from": [
+      "2",
+      "-3"
+     ],
+     "style": "dotted",
+     "to": [
+      "2",
+      "-8"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "0",
+      "1"
+     ],
+     "expr": "x**2*(x-4)",
+     "expr2": "-3",
+     "type": "fill"
+    },
+    {
+     "color": 2,
+     "domain": [
+      "1",
+      "2"
+     ],
+     "expr": "x**2*(x-4)",
+     "expr2": "-3",
+     "type": "fill"
+    },
+    {
+     "at": [
+      "0",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "1",
+      "-3"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2",
+      "-8"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "4",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "3.3",
+      "-7.623"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      8,
+      -20
+     ],
+     "text": "⑦ $y=x^2(x-4)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "3.1",
+      "-3"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      -32,
+      16
+     ],
+     "text": "⑧ $y=-3$ (새 $x$축)",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0.45",
+      "-1.6"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      16,
+      28
+     ],
+     "text": "⑨ $f(x)+3 \\geq 0$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1.55",
+      "-4.5"
+     ],
+     "callout": true,
+     "color": 2,
+     "offset": [
+      -48,
+      -22
+     ],
+     "text": "⑩ $f(x)+3 \\leq 0$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "ㄷ. $y=x^2(x-4)$와 $y=-3$ ($\\alpha=-3$)",
+   "xlim": [
+    "-0.6",
+    "4.5"
+   ],
+   "xticks": [
+    {
+     "at": "0",
+     "label": "0"
+    },
+    {
+     "at": "1",
+     "label": "1"
+    },
+    {
+     "at": "2",
+     "label": "2"
+    },
+    {
+     "at": "4",
+     "label": "4"
+    }
+   ],
+   "ylim": [
+    "-10.8",
+    "2.5"
+   ],
+   "yticks": [
+    {
+     "at": "-8",
+     "label": "-8"
+    },
+    {
+     "at": "-3",
+     "label": "-3"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,194 @@
+{
+ "title": "삼차함수 그래프와 y=k의 접선 위치",
+ "panels": [
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 0,
+     "domain": [
+      "-5.5",
+      "7.55"
+     ],
+     "expr": "x**3-3*x**2-24*x+3",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "at": "31",
+     "color": 1,
+     "style": "dashed",
+     "type": "hline"
+    },
+    {
+     "at": "-77",
+     "color": 2,
+     "style": "dashed",
+     "type": "hline"
+    },
+    {
+     "color": 3,
+     "from": [
+      "-2",
+      "0"
+     ],
+     "style": "dotted",
+     "to": [
+      "-2",
+      "31"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 3,
+     "from": [
+      "4",
+      "0"
+     ],
+     "style": "dotted",
+     "to": [
+      "4",
+      "-77"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "-2",
+      "31"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "7",
+      "31"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "4",
+      "-77"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "-5",
+      "-77"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "6",
+      "-33"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      12,
+      -14
+     ],
+     "text": "① $y=x^3-3x^2-24x+3$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-1.5",
+      "-77"
+     ],
+     "callout": true,
+     "color": 2,
+     "offset": [
+      -10,
+      -18
+     ],
+     "text": "② $y=k$ ($k=-77$, 음수)",
+     "type": "text"
+    },
+    {
+     "at": [
+      "3.2",
+      "31"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      0,
+      14
+     ],
+     "text": "③ $y=k$ ($k=31$, 양수)",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-2",
+      "31"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      -16,
+      16
+     ],
+     "text": "④ $x=-2$ (극대)",
+     "type": "text"
+    },
+    {
+     "at": [
+      "4",
+      "-77"
+     ],
+     "callout": true,
+     "color": 2,
+     "offset": [
+      14,
+      -18
+     ],
+     "text": "⑤ $x=4$ (극소)",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "곡선 y=x^3-3x^2-24x+3과 직선 y=k의 교점이 2개인 경우",
+   "xlim": [
+    "-6.5",
+    "10"
+   ],
+   "xticks": [
+    {
+     "at": "-2",
+     "label": "-2"
+    },
+    {
+     "at": "4",
+     "label": "4"
+    }
+   ],
+   "ylim": [
+    "-115",
+    "70"
+   ],
+   "yticks": [
+    {
+     "at": "-77",
+     "label": "-77"
+    },
+    {
+     "at": "31",
+     "label": "31"
+    }
+   ]
+  }
+ ]
+}

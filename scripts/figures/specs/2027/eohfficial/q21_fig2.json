@@ -1,0 +1,585 @@
+{
+ "title": "케이스별 $x$축 위치 분석과 $a$의 값 결정",
+ "panels": [
+  {
+   "axes": false,
+   "elements": [
+    {
+     "color": 0,
+     "domain": [
+      "-1.22",
+      "2.88"
+     ],
+     "expr": "x*(x-2)**2+9",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "at": "0",
+     "color": 0,
+     "style": "solid",
+     "type": "hline"
+    },
+    {
+     "at": "9",
+     "color": 1,
+     "style": "dashed",
+     "type": "hline"
+    },
+    {
+     "at": "0",
+     "color": 1,
+     "style": "dotted",
+     "type": "vline"
+    },
+    {
+     "at": "2/3",
+     "color": 0,
+     "style": "dotted",
+     "type": "vline"
+    },
+    {
+     "at": "2",
+     "color": 1,
+     "style": "dotted",
+     "type": "vline"
+    },
+    {
+     "at": [
+      "-1",
+      "0"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "0",
+      "9"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2/3",
+      "275/27"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2",
+      "9"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2.15",
+      "0"
+     ],
+     "color": 0,
+     "offset": [
+      0,
+      -14
+     ],
+     "text": "$x$축 ($m>0$)",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-1",
+      "0"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      22,
+      -16
+     ],
+     "text": "⑨ $b=-1$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2",
+      "9"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      10,
+      -22
+     ],
+     "text": "$\\beta=2$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0",
+      "9"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      -20,
+      16
+     ],
+     "text": "$a=x_1$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-1.45",
+      "9"
+     ],
+     "color": 1,
+     "offset": [
+      0,
+      -14
+     ],
+     "text": "$y=m$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "케이스 1 (파랑): $a=x_1, m>0$",
+   "xlim": [
+    "-1.65",
+    "3.25"
+   ],
+   "ylim": [
+    "-2.0",
+    "12.4"
+   ]
+  },
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 1,
+     "domain": [
+      "-1.32",
+      "3.22"
+     ],
+     "expr": "(x+1)*(x-2)**2",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "at": "4",
+     "color": 2,
+     "style": "dashed",
+     "type": "hline"
+    },
+    {
+     "at": [
+      "-1",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "0",
+      "4"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "3",
+      "4"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "0",
+      "4"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      -26,
+      14
+     ],
+     "text": "⑪ $(0, 4)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "3",
+      "4"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      -8,
+      -24
+     ],
+     "text": "$(3, 4)$ (모순)",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-1",
+      "0"
+     ],
+     "color": 0,
+     "offset": [
+      -18,
+      12
+     ],
+     "text": "$-1$ (뚫)",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2",
+      "0"
+     ],
+     "color": 0,
+     "offset": [
+      0,
+      -16
+     ],
+     "text": "$2$ (접)",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-1.55",
+      "4"
+     ],
+     "color": 2,
+     "offset": [
+      0,
+      8
+     ],
+     "text": "$y=4$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "케이스 1: $(a+1)(a-2)^2=4$ (모순)",
+   "xlim": [
+    "-1.85",
+    "3.85"
+   ],
+   "ylim": [
+    "-2.2",
+    "6.2"
+   ]
+  },
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 0,
+     "domain": [
+      "-2.02",
+      "2.20"
+     ],
+     "expr": "(x+1)**2*(x-1)-9",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "at": "-9",
+     "color": 3,
+     "style": "dashed",
+     "type": "hline"
+    },
+    {
+     "at": "-1",
+     "color": 3,
+     "style": "dotted",
+     "type": "vline"
+    },
+    {
+     "at": "1/3",
+     "color": 0,
+     "style": "dotted",
+     "type": "vline"
+    },
+    {
+     "at": "1",
+     "color": 3,
+     "style": "dotted",
+     "type": "vline"
+    },
+    {
+     "at": [
+      "-1",
+      "-9"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "1/3",
+      "-275/27"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "1",
+      "-9"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2",
+      "0"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "-1.45",
+      "0"
+     ],
+     "color": 0,
+     "offset": [
+      0,
+      12
+     ],
+     "text": "$x$축 ($M<0$)",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2",
+      "0"
+     ],
+     "callout": true,
+     "color": 3,
+     "offset": [
+      -34,
+      14
+     ],
+     "text": "⑩ $b=2$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-1",
+      "-9"
+     ],
+     "callout": true,
+     "color": 3,
+     "offset": [
+      -16,
+      22
+     ],
+     "text": "$\\alpha=-1$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1",
+      "-9"
+     ],
+     "callout": true,
+     "color": 3,
+     "offset": [
+      22,
+      -18
+     ],
+     "text": "$a=1$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2.25",
+      "-9"
+     ],
+     "color": 3,
+     "offset": [
+      0,
+      8
+     ],
+     "text": "$y=-9$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "케이스 2 (분홍, 정답): $a=x_2=1, M=-9$",
+   "xlim": [
+    "-2.45",
+    "2.85"
+   ],
+   "ylim": [
+    "-12.2",
+    "2.8"
+   ]
+  },
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 3,
+     "domain": [
+      "-2.22",
+      "2.32"
+     ],
+     "expr": "(2-x)*(x+1)**2",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "at": "4",
+     "color": 2,
+     "style": "dashed",
+     "type": "hline"
+    },
+    {
+     "at": [
+      "-2",
+      "4"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "-1",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "1",
+      "4"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "1",
+      "4"
+     ],
+     "callout": true,
+     "color": 3,
+     "offset": [
+      20,
+      14
+     ],
+     "text": "⑫ $(1, 4)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-2",
+      "4"
+     ],
+     "callout": true,
+     "color": 3,
+     "offset": [
+      -10,
+      -24
+     ],
+     "text": "$(-2, 4)$ (제외)",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-1",
+      "0"
+     ],
+     "color": 0,
+     "offset": [
+      0,
+      -16
+     ],
+     "text": "$-1$ (접)",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2",
+      "0"
+     ],
+     "color": 0,
+     "offset": [
+      18,
+      12
+     ],
+     "text": "$2$ (뚫)",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2.15",
+      "4"
+     ],
+     "color": 2,
+     "offset": [
+      0,
+      8
+     ],
+     "text": "$y=4$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "케이스 2: $(2-a)(a+1)^2=4 \\Rightarrow a=1$",
+   "xlim": [
+    "-2.85",
+    "2.85"
+   ],
+   "ylim": [
+    "-2.2",
+    "6.2"
+   ]
+  }
+ ]
+}

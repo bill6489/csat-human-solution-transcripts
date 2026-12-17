@@ -1,0 +1,20 @@
+{
+ "final": "pass",
+ "rounds": [
+  {
+   "round": 1,
+   "by": "claude",
+   "verdict": "pass",
+   "recall": 0.94,
+   "issues": [
+    {
+     "severity": "minor",
+     "category": "format",
+     "where": "머리말 '구간' 항목",
+     "problem": "구간 시작이 `02:07`로 적혀 있으나 원 자막과 본문 첫 타임스탬프는 `02:06`이라 1초 어긋난다.",
+     "fix": "구간을 `02:06` ~ `02:46`으로 고쳐 본문 첫 타임스탬프와 맞춘다."
+    }
+   ]
+  }
+ ]
+}

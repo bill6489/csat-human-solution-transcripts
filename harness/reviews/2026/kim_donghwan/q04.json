@@ -1,0 +1,20 @@
+{
+ "final": "pass",
+ "rounds": [
+  {
+   "round": 1,
+   "by": "claude",
+   "verdict": "pass",
+   "recall": 0.88,
+   "issues": [
+    {
+     "severity": "minor",
+     "category": "format",
+     "where": "머리말의 구간 표기 `01:45` ~ `02:07`",
+     "problem": "원 자막에서 02:06부터 '자, 이어서 5번 문제'가 시작되므로 구간 끝 02:07이 5번 문항 발화와 약 1초 겹친다. 4번 본문 내용에는 영향이 없다.",
+     "fix": "구간 끝을 `02:06`으로 고친다."
+    }
+   ]
+  }
+ ]
+}

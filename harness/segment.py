@@ -12,6 +12,12 @@ REV = {"type": "object", "required": ["verdict", "issues"], "properties": {"verd
 
 def main(y, l):
     v = V[y, l]; d = json.loads((ROOT / f"raw/{y}/{v}_{l}_raw.json").read_text())[0]; ts = d["timestamped"]
+    # 통합 영상은 선택과목 자막이 길어 명령줄 인자 한도(128KiB)를 넘으므로, 22번 챕터 시작 + 25분까지만 쓴다
+    m = re.search(r"공통\s*22번\s*([\d:]{4,})|([\d:]{4,})\s*공통\s*22번", d.get("description") or "")
+    if m:
+        lim = 0
+        for k in (m[1] or m[2]).split(":"): lim = lim * 60 + int(k)
+        ts = [x for x in ts if x["start"] <= lim + 1500]
     need = [n for n in range(1, 23) if (y, l, n) not in EXTRA]
     ex = json.loads((ROOT / f"metadata/exams/{y}_common.json").read_text())["questions"]
     probs = "\n".join(f"{q['no']}. {q['problem'][:160]} (정답 {q['answer']})" for q in ex)

@@ -9,5 +9,6 @@ for v in $LIST; do y=${v%/*}; l=${v#*/}
   n=$(ls transcripts/$v/q*.md 2>/dev/null | wc -l)
   git add transcripts/$v harness/reviews/$v scripts/figures/specs/$v 2>/dev/null; git add transcripts/$v
   git diff --cached --quiet || git commit -q -m "전사: $y $l $n/22문항 (안티그래비티 작성, 클로드 검증)" -m "Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"
+  git remote get-url origin >/dev/null 2>&1 && { git push -q origin HEAD:main || echo "$v: 푸시 실패"; }
   echo "== $v $n/22"
 done

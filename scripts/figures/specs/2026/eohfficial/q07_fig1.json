@@ -1,0 +1,176 @@
+{
+ "title": "2026학년도 수능 공통 7번 풀이 그래프",
+ "panels": [
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 0,
+     "domain": [
+      "0",
+      "2"
+     ],
+     "expr": "x**2 + 3",
+     "expr2": "-x**2/5 + 3",
+     "type": "fill"
+    },
+    {
+     "color": 1,
+     "domain": [
+      "-1.6",
+      "2.25"
+     ],
+     "expr": "x**2 + 3",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 2,
+     "domain": [
+      "-1.6",
+      "3.0"
+     ],
+     "expr": "-x**2/5 + 3",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "at": "2",
+     "color": 3,
+     "style": "dashed",
+     "type": "vline"
+    },
+    {
+     "at": [
+      "0",
+      "3"
+     ],
+     "color": 4,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2",
+      "7"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2",
+      "11/5"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "0",
+      "0"
+     ],
+     "color": 5,
+     "offset": [
+      -10,
+      -12
+     ],
+     "text": "$O$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0",
+      "3"
+     ],
+     "callout": true,
+     "color": 4,
+     "offset": [
+      -40,
+      -36
+     ],
+     "text": "$(0,3)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1.4",
+      "3.9"
+     ],
+     "color": 0,
+     "offset": [
+      0,
+      0
+     ],
+     "text": "①",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1.4",
+      "1.4**2 + 3"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      -55,
+      38
+     ],
+     "text": "② $y=x^2+3$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1.0",
+      "-1**2/5 + 3"
+     ],
+     "callout": true,
+     "color": 2,
+     "offset": [
+      0,
+      -45
+     ],
+     "text": "③ $y=-\\frac{1}{5}x^2+3$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2",
+      "5.0"
+     ],
+     "color": 3,
+     "offset": [
+      18,
+      0
+     ],
+     "text": "$x=2$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "두 곡선과 직선 $x=2$로 둘러싸인 영역",
+   "xlim": [
+    "-1.8",
+    "3.2"
+   ],
+   "xticks": [
+    {
+     "at": "2",
+     "label": "$2$"
+    }
+   ],
+   "ylim": [
+    "-0.8",
+    "8.6"
+   ],
+   "yticks": [
+    {
+     "at": "3",
+     "label": "$3$"
+    }
+   ]
+  }
+ ]
+}

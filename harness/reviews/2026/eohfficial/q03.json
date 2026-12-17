@@ -1,0 +1,27 @@
+{
+ "final": "pass",
+ "rounds": [
+  {
+   "round": 1,
+   "by": "claude",
+   "verdict": "pass",
+   "recall": 0.96,
+   "issues": [
+    {
+     "severity": "minor",
+     "category": "format",
+     "where": "교정 메모 01:50, 01:55 항목",
+     "problem": "근거 설명의 'a_k'와 '\\sum_{k=1}^{4}a_k'가 $ 구분자 없이 쓰여 수식으로 렌더링되지 않는다.",
+     "fix": "각각 $a_k$, $\\sum_{k=1}^{4}a_k$로 감싼다."
+    },
+    {
+     "severity": "minor",
+     "category": "stt",
+     "where": "교정 메모 (01:48 발화)",
+     "problem": "자막 '이거네 개 더하라는게'를 본문에서 '이거 네 개 더하라는 게'로 바르게 고쳤으나 교정 메모에는 기록이 없다.",
+     "fix": "메모에 '01:48: 이거네 개 → 이거 네 개 (근거: a_1부터 a_4까지 네 항의 합을 가리킴)'를 추가한다."
+    }
+   ]
+  }
+ ]
+}

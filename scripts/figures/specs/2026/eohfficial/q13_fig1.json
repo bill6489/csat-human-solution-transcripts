@@ -1,0 +1,280 @@
+{
+ "title": "두 접선 l, m과 y축으로 둘러싸인 도형",
+ "panels": [
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 4,
+     "filled": true,
+     "points": [
+      [
+       "0",
+       "10"
+      ],
+      [
+       "0",
+       "-4"
+      ],
+      [
+       "7",
+       "-18"
+      ]
+     ],
+     "type": "polygon"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "-1",
+      "8.5"
+     ],
+     "expr": "-4*x+10",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 1,
+     "domain": [
+      "-1.5",
+      "9.5"
+     ],
+     "expr": "-2*x-4",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 2,
+     "from": [
+      "0",
+      "-4"
+     ],
+     "style": "solid",
+     "to": [
+      "0",
+      "10"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 3,
+     "from": [
+      "0",
+      "-18"
+     ],
+     "style": "dashed",
+     "to": [
+      "7",
+      "-18"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 5,
+     "from": [
+      "7",
+      "0"
+     ],
+     "style": "dotted",
+     "to": [
+      "7",
+      "-18"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "0",
+      "10"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "0",
+      "-4"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "7",
+      "-18"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "7",
+      "0"
+     ],
+     "color": 5,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "1.5",
+      "4"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      18,
+      14
+     ],
+     "text": "① $m: y=-4x+10$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "3",
+      "-10"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      -14,
+      -24
+     ],
+     "text": "② $l: y=-2x-4$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "7",
+      "-18"
+     ],
+     "callout": true,
+     "color": 3,
+     "offset": [
+      14,
+      16
+     ],
+     "text": "③ $(7, -18)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "7",
+      "0"
+     ],
+     "callout": false,
+     "color": 5,
+     "offset": [
+      6,
+      8
+     ],
+     "text": "④ $7$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1.8",
+      "-3"
+     ],
+     "callout": false,
+     "color": 4,
+     "offset": [
+      0,
+      0
+     ],
+     "text": "⑤",
+     "type": "text"
+    },
+    {
+     "at": [
+      "3.5",
+      "-18"
+     ],
+     "callout": false,
+     "color": 3,
+     "offset": [
+      0,
+      -16
+     ],
+     "text": "⑥ 높이 $= 7$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0",
+      "4"
+     ],
+     "callout": true,
+     "color": 2,
+     "offset": [
+      -56,
+      6
+     ],
+     "text": "⑦ 밑변 $= 14$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0",
+      "10"
+     ],
+     "callout": false,
+     "color": 0,
+     "offset": [
+      8,
+      4
+     ],
+     "text": "$(0, 10)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0",
+      "-4"
+     ],
+     "callout": false,
+     "color": 1,
+     "offset": [
+      -46,
+      -10
+     ],
+     "text": "$(0, -4)$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "두 직선 l, m과 y축으로 둘러싸인 삼각형",
+   "xlim": [
+    "-5",
+    "11.5"
+   ],
+   "xticks": [
+    {
+     "at": "7",
+     "label": "$7$"
+    }
+   ],
+   "ylim": [
+    "-24",
+    "15"
+   ],
+   "yticks": [
+    {
+     "at": "10",
+     "label": "$10$"
+    },
+    {
+     "at": "-4",
+     "label": "$-4$"
+    },
+    {
+     "at": "-18",
+     "label": "$-18$"
+    }
+   ]
+  }
+ ]
+}

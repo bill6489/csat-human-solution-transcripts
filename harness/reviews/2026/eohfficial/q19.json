@@ -1,0 +1,42 @@
+{
+ "final": "pass",
+ "rounds": [
+  {
+   "round": 1,
+   "by": "mechanical",
+   "verdict": "revise",
+   "recall": 0.887,
+   "issues": [
+    {
+     "severity": "blocker",
+     "category": "format",
+     "where": "기계 검사",
+     "problem": "그림 1 렌더링 오류: ParseFatalException: Unknown symbol: \\le, found '\\'  (at char 3), (line:1, col:4)",
+     "fix": "지적된 항목을 고쳐라"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "by": "claude",
+   "verdict": "pass",
+   "recall": 0.887,
+   "issues": [
+    {
+     "severity": "minor",
+     "category": "figure",
+     "where": "fig1.png 오른쪽 그래프 y축 눈금 '15', '12', '-12', '-15' 및 왼쪽 그래프 x축 눈금 '2', y축 눈금 '12'",
+     "problem": "눈금 숫자가 y축이나 수평선 y=±12, y=±15와 겹치고, 왼쪽 그래프의 '2'는 세로 점선과 겹친다. 특히 오른쪽의 '-15'는 초록 실선이 글자를 가로지르고 ⑥ 화살표도 바로 옆을 지난다. ⑦, ⑧ 라벨과 y=±12 라벨로 값을 확인할 수 있어 판독은 가능하다.",
+     "fix": "눈금 숫자에 흰 배경(bbox)을 주고 y축 왼쪽으로 더 떨어뜨리거나 수평선 위아래로 조금 옮긴다. ⑥ 라벨은 화살표가 '-15' 눈금을 지나지 않는 위치로 옮긴다."
+    },
+    {
+     "severity": "minor",
+     "category": "format",
+     "where": "'복원된 풀이 그래프 / 도형'의 이미지 대체 텍스트",
+     "problem": "'2026 수능 공통 19번 — 2026 수능 공통 19번'으로 같은 문구가 중복되어 있다.",
+     "fix": "'2026 수능 공통 19번 — $f(x)=2x^3+3x^2-12x-8$ 그래프 및 $y=\\pm k$ 범위'로 중복을 없앤다."
+    }
+   ]
+  }
+ ]
+}

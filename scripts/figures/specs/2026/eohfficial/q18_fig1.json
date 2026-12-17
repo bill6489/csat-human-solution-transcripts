@@ -1,0 +1,313 @@
+{
+ "title": "2026학년도 수능 공통 18번 풀이 도형",
+ "panels": [
+  {
+   "axes": false,
+   "elements": [
+    {
+     "color": 0,
+     "filled": false,
+     "points": [
+      [
+       "0",
+       "0"
+      ],
+      [
+       "-3",
+       "4"
+      ],
+      [
+       "6",
+       "0"
+      ]
+     ],
+     "style": "solid",
+     "type": "polygon"
+    },
+    {
+     "at": [
+      "0",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "-3",
+      "4"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "6",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "center": [
+      "0",
+      "0"
+     ],
+     "color": 1,
+     "domain": [
+      "0",
+      "126.87"
+     ],
+     "r": "1.0",
+     "style": "solid",
+     "type": "arc"
+    },
+    {
+     "at": [
+      "0",
+      "0"
+     ],
+     "color": 0,
+     "offset": [
+      -14,
+      -18
+     ],
+     "text": "① A",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-3",
+      "4"
+     ],
+     "color": 0,
+     "offset": [
+      -18,
+      8
+     ],
+     "text": "② B",
+     "type": "text"
+    },
+    {
+     "at": [
+      "6",
+      "0"
+     ],
+     "color": 0,
+     "offset": [
+      10,
+      -10
+     ],
+     "text": "③ C",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-0.25",
+      "0.97"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      28,
+      56
+     ],
+     "text": "④ 둔각",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1.05",
+      "0.85"
+     ],
+     "color": 1,
+     "offset": [
+      0,
+      0
+     ],
+     "text": "⑤ $\\theta$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-1.5",
+      "2"
+     ],
+     "color": 0,
+     "offset": [
+      -16,
+      -8
+     ],
+     "text": "$5$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "3",
+      "0"
+     ],
+     "color": 0,
+     "offset": [
+      0,
+      -16
+     ],
+     "text": "$6$",
+     "type": "text"
+    }
+   ],
+   "equal": true,
+   "title": "둔각삼각형 ABC",
+   "xlim": [
+    "-5.0",
+    "7.5"
+   ],
+   "ylim": [
+    "-1.8",
+    "5.2"
+   ]
+  },
+  {
+   "axes": false,
+   "elements": [
+    {
+     "color": 2,
+     "filled": false,
+     "points": [
+      [
+       "0",
+       "0"
+      ],
+      [
+       "3",
+       "0"
+      ],
+      [
+       "3",
+       "4"
+      ]
+     ],
+     "style": "solid",
+     "type": "polygon"
+    },
+    {
+     "color": 2,
+     "from": [
+      "2.6",
+      "0"
+     ],
+     "style": "solid",
+     "to": [
+      "2.6",
+      "0.4"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 2,
+     "from": [
+      "2.6",
+      "0.4"
+     ],
+     "style": "solid",
+     "to": [
+      "3",
+      "0.4"
+     ],
+     "type": "segment"
+    },
+    {
+     "center": [
+      "0",
+      "0"
+     ],
+     "color": 1,
+     "domain": [
+      "0",
+      "53.13"
+     ],
+     "r": "0.75",
+     "style": "solid",
+     "type": "arc"
+    },
+    {
+     "at": [
+      "1.5",
+      "0"
+     ],
+     "color": 2,
+     "offset": [
+      0,
+      -16
+     ],
+     "text": "$3$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "3",
+      "2"
+     ],
+     "color": 2,
+     "offset": [
+      14,
+      0
+     ],
+     "text": "$4$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1.5",
+      "2"
+     ],
+     "color": 2,
+     "offset": [
+      -14,
+      10
+     ],
+     "text": "$5$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1.35",
+      "0.45"
+     ],
+     "color": 1,
+     "offset": [
+      0,
+      0
+     ],
+     "text": "$\\pi-\\theta$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1.5",
+      "4.6"
+     ],
+     "color": 2,
+     "offset": [
+      0,
+      0
+     ],
+     "text": "⑥ 3:4:5 직각삼각형",
+     "type": "text"
+    }
+   ],
+   "equal": true,
+   "title": "삼각비 보조 직각삼각형",
+   "xlim": [
+    "-1.2",
+    "4.6"
+   ],
+   "ylim": [
+    "-1.2",
+    "5.2"
+   ]
+  }
+ ]
+}

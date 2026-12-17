@@ -1,0 +1,372 @@
+{
+ "title": "지수함수 $y=a^x-2$의 그래프와 삼각형 $\\mathrm{AOC}$",
+ "panels": [
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 0,
+     "filled": true,
+     "points": [
+      [
+       "0",
+       "0"
+      ],
+      [
+       "4",
+       "0"
+      ],
+      [
+       "4",
+       "2"
+      ]
+     ],
+     "type": "polygon"
+    },
+    {
+     "color": 2,
+     "filled": true,
+     "points": [
+      [
+       "0",
+       "0"
+      ],
+      [
+       "4",
+       "0"
+      ],
+      [
+       "4",
+       "-2"
+      ]
+     ],
+     "type": "polygon"
+    },
+    {
+     "at": "-2",
+     "color": 4,
+     "style": "dashed",
+     "type": "hline"
+    },
+    {
+     "color": 4,
+     "from": [
+      "4",
+      "-2.7"
+     ],
+     "style": "dashed",
+     "to": [
+      "4",
+      "3.1"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "-2.4",
+      "4.85"
+     ],
+     "expr": "2**(x/2)-2",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 1,
+     "from": [
+      "0",
+      "0"
+     ],
+     "style": "solid",
+     "to": [
+      "4",
+      "2"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 1,
+     "from": [
+      "0",
+      "0"
+     ],
+     "style": "solid",
+     "to": [
+      "4",
+      "-2"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 3,
+     "from": [
+      "4",
+      "0"
+     ],
+     "style": "solid",
+     "to": [
+      "4",
+      "2"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 3,
+     "from": [
+      "4",
+      "-2"
+     ],
+     "style": "solid",
+     "to": [
+      "4",
+      "0"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 5,
+     "from": [
+      "0",
+      "0"
+     ],
+     "style": "solid",
+     "to": [
+      "4",
+      "0"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "0",
+      "0"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "0",
+      "-1"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "4",
+      "2"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "4",
+      "0"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "4",
+      "-2"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "4.75",
+      "3.19"
+     ],
+     "color": 0,
+     "offset": [
+      8,
+      0
+     ],
+     "text": "$y=a^x-2$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-2.3",
+      "-2"
+     ],
+     "color": 4,
+     "offset": [
+      0,
+      -14
+     ],
+     "text": "$y=-2$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0",
+      "0"
+     ],
+     "color": 1,
+     "offset": [
+      -14,
+      8
+     ],
+     "text": "$\\mathrm{O}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0",
+      "-1"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      -64,
+      16
+     ],
+     "text": "① $(0, -1)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "4",
+      "2.95"
+     ],
+     "callout": true,
+     "color": 4,
+     "offset": [
+      -52,
+      4
+     ],
+     "text": "② $x=t$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "4",
+      "2"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      -78,
+      12
+     ],
+     "text": "$\\mathrm{A}(t, a^t-2)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "4",
+      "1"
+     ],
+     "color": 3,
+     "offset": [
+      10,
+      0
+     ],
+     "text": "③ $\\overline{AB}=2$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "4",
+      "0"
+     ],
+     "color": 1,
+     "offset": [
+      10,
+      -4
+     ],
+     "text": "⑤ $\\mathrm{B}(t, 0)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "4",
+      "-1"
+     ],
+     "color": 3,
+     "offset": [
+      10,
+      0
+     ],
+     "text": "④ $\\overline{BC}=2$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "4",
+      "-2"
+     ],
+     "color": 1,
+     "offset": [
+      10,
+      -6
+     ],
+     "text": "$\\mathrm{C}(t, -2)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0.9",
+      "0"
+     ],
+     "callout": true,
+     "color": 5,
+     "offset": [
+      -18,
+      42
+     ],
+     "text": "⑥ $\\overline{OB}=t$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "3.3",
+      "0.42"
+     ],
+     "color": 0,
+     "offset": [
+      -18,
+      -4
+     ],
+     "text": "⑦ 넓이 $4$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "3.15",
+      "-0.65"
+     ],
+     "color": 2,
+     "offset": [
+      -18,
+      -4
+     ],
+     "text": "⑧ 넓이 $4$",
+     "type": "text"
+    }
+   ],
+   "equal": true,
+   "title": "$y=a^x-2$ 그래프와 $\\triangle\\mathrm{AOC}$의 분할",
+   "xlim": [
+    "-2.5",
+    "6.3"
+   ],
+   "xticks": [],
+   "ylim": [
+    "-3.0",
+    "3.6"
+   ],
+   "yticks": []
+  }
+ ]
+}

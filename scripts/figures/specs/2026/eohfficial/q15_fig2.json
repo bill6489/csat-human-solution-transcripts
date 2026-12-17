@@ -1,0 +1,396 @@
+{
+ "title": "최댓값 $k=4$ 결정(접선) 및 $h(3)$의 정적분 영역",
+ "panels": [
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 2,
+     "domain": [
+      "-2.9",
+      "0"
+     ],
+     "expr": "-x**2",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 2,
+     "domain": [
+      "0",
+      "1.5"
+     ],
+     "expr": "x**2 - x",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "-3.1",
+      "-1"
+     ],
+     "expr": "4*(x+1)",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 0,
+     "from": [
+      "-1",
+      "0"
+     ],
+     "style": "solid",
+     "to": [
+      "1",
+      "0"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": "-2",
+     "color": 1,
+     "style": "dotted",
+     "type": "vline"
+    },
+    {
+     "at": "-4",
+     "color": 1,
+     "style": "dotted",
+     "type": "hline"
+    },
+    {
+     "at": [
+      "-1",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "-2",
+      "-4"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "-1",
+      "0"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      10,
+      14
+     ],
+     "text": "④ $(-1, 0)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-2",
+      "-4"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      22,
+      -18
+     ],
+     "text": "⑤ 접점 $(-2, -4)$\n(최대 기울기 $a=4$)",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-2.6",
+      "-6.76"
+     ],
+     "color": 2,
+     "offset": [
+      12,
+      -2
+     ],
+     "text": "$y=-x^2$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-1.45",
+      "-1.8"
+     ],
+     "color": 0,
+     "offset": [
+      -58,
+      10
+     ],
+     "text": "$y=4x+4$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "$x < -1$에서 부호 변화가 없는 최대 기울기 ($k=4$)",
+   "xlim": [
+    "-3.3",
+    "1.5"
+   ],
+   "xticks": [
+    {
+     "at": "-2",
+     "label": "$-2$"
+    },
+    {
+     "at": "-1",
+     "label": "$-1$"
+    },
+    {
+     "at": "0",
+     "label": "$0$"
+    },
+    {
+     "at": "1",
+     "label": "$1$"
+    }
+   ],
+   "ylim": [
+    "-8.5",
+    "1.5"
+   ],
+   "yticks": [
+    {
+     "at": "-4",
+     "label": "$-4$"
+    },
+    {
+     "at": "0",
+     "label": "$0$"
+    }
+   ]
+  },
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 4,
+     "domain": [
+      "0",
+      "1"
+     ],
+     "expr": "0",
+     "expr2": "x**2 - x",
+     "type": "fill"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "1",
+      "3"
+     ],
+     "expr": "4*x - 4",
+     "expr2": "x**2 - x",
+     "type": "fill"
+    },
+    {
+     "color": 2,
+     "domain": [
+      "0",
+      "4.25"
+     ],
+     "expr": "x**2 - x",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 0,
+     "from": [
+      "0",
+      "0"
+     ],
+     "style": "solid",
+     "to": [
+      "1",
+      "0"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "1",
+      "4.3"
+     ],
+     "expr": "4*x - 4",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 3,
+     "from": [
+      "3",
+      "0"
+     ],
+     "style": "dashed",
+     "to": [
+      "3",
+      "8"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "1",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "3",
+      "6"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "3",
+      "8"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "4",
+      "12"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "4",
+      "12"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      -84,
+      2
+     ],
+     "text": "⑥ 교점 $(4, 12)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0.5",
+      "-0.15"
+     ],
+     "callout": true,
+     "color": 4,
+     "offset": [
+      8,
+      -24
+     ],
+     "text": "⑦ 넓이 $\\frac{1}{6}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2.1",
+      "3.4"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      -66,
+      24
+     ],
+     "text": "⑧ 넓이 $\\frac{10}{3}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2.7",
+      "6.8"
+     ],
+     "color": 0,
+     "offset": [
+      -58,
+      12
+     ],
+     "text": "$y=4x-4$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "3.35",
+      "7.87"
+     ],
+     "color": 2,
+     "offset": [
+      10,
+      -16
+     ],
+     "text": "$y=x^2-x$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "$a=4$일 때 $h(3)=\\int_0^3 (g(t)-f(t))\\,dt$ 영역",
+   "xlim": [
+    "-0.4",
+    "4.5"
+   ],
+   "xticks": [
+    {
+     "at": "0",
+     "label": "$0$"
+    },
+    {
+     "at": "1",
+     "label": "$1$"
+    },
+    {
+     "at": "3",
+     "label": "$3$"
+    },
+    {
+     "at": "4",
+     "label": "$4$"
+    }
+   ],
+   "ylim": [
+    "-1.5",
+    "13.5"
+   ],
+   "yticks": [
+    {
+     "at": "0",
+     "label": "$0$"
+    },
+    {
+     "at": "6",
+     "label": "$6$"
+    },
+    {
+     "at": "8",
+     "label": "$8$"
+    },
+    {
+     "at": "12",
+     "label": "$12$"
+    }
+   ]
+  }
+ ]
+}

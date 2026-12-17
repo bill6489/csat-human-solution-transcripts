@@ -1,0 +1,56 @@
+{
+ "final": "pass",
+ "rounds": [
+  {
+   "round": 1,
+   "by": "mechanical",
+   "verdict": "revise",
+   "recall": 0.936,
+   "issues": [
+    {
+     "severity": "blocker",
+     "category": "format",
+     "where": "기계 검사",
+     "problem": "그림 1 렌더링 오류: ParseFatalException: Unknown symbol: \\le, found '\\'  (at char 7), (line:1, col:8)",
+     "fix": "지적된 항목을 고쳐라"
+    },
+    {
+     "severity": "blocker",
+     "category": "format",
+     "where": "기계 검사",
+     "problem": "그림 2 렌더링 오류: ParseFatalException: Unknown symbol: \\ge, found '\\'  (at char 2), (line:1, col:3)",
+     "fix": "지적된 항목을 고쳐라"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "by": "claude",
+   "verdict": "pass",
+   "recall": 0.936,
+   "issues": [
+    {
+     "severity": "minor",
+     "category": "figure",
+     "where": "fig2.png 왼쪽 위 패널(t=0)",
+     "problem": "α 라벨 상자가 x=3.4 부근의 g(x) 곡선 일부를 가린다. 개형을 읽는 데는 지장이 없다.",
+     "fix": "α 라벨을 t=2 패널처럼 x축 위쪽의 빈 공간(예: x≈3.3, y>0)으로 옮긴다."
+    },
+    {
+     "severity": "minor",
+     "category": "figure",
+     "where": "fig1.png, fig2.png의 모든 패널",
+     "problem": "원점의 눈금 글자 '0'이 y축 선과 겹쳐 있다. 판독은 가능하다.",
+     "fix": "'0' 라벨을 y축 왼쪽 아래로 조금 옮긴다."
+    },
+    {
+     "severity": "minor",
+     "category": "stt",
+     "where": "[56:21] 문단 및 교정 메모",
+     "problem": "자막 '얘 길이 없어지고'를 '얘끼리 없어지고'로 고친 것은 문맥상 맞지만, 교정 메모에 기록이 없다.",
+     "fix": "교정 메모에 '56:35: 얘 길이 없어지고 → 얘끼리 없어지고 (근거: 음의 부호끼리 소거하는 문맥)'를 추가한다."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,523 @@
+{
+ "title": "$\\alpha > 2$일 때 $t$의 위치에 따른 $g(x)$ 개형 비교 ($a=\\frac{3}{14},\\,\\alpha=\\frac{11}{3}$)",
+ "panels": [
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 4,
+     "domain": [
+      "-0.6",
+      "0"
+     ],
+     "expr": "3/14*x*(x-2)*(x-11/3)",
+     "style": "dashed",
+     "type": "curve"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "-1.1",
+      "0"
+     ],
+     "expr": "-3/14*x*(x-2)*(x-11/3)",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "0",
+      "4.75"
+     ],
+     "expr": "3/14*x*(x-2)*(x-11/3)",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "at": [
+      "-1",
+      "3"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "0",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "1",
+      "4/7"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "11/3",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "-0.7",
+      "-3/14*(-0.7)*(-2.7)*(-0.7-11/3)"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      14,
+      14
+     ],
+     "text": "⑥ $x<0$ 반전",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1",
+      "4/7"
+     ],
+     "callout": true,
+     "color": 3,
+     "offset": [
+      10,
+      26
+     ],
+     "text": "⑦ $g(1)>0$ (모순)",
+     "type": "text"
+    },
+    {
+     "at": [
+      "11/3",
+      "0"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      -18,
+      -22
+     ],
+     "text": "$\\alpha$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "$t=0$ (모순: $g(1)>0$)",
+   "xlim": [
+    "-1.4",
+    "4.8"
+   ],
+   "xticks": [
+    {
+     "at": "-1",
+     "label": "-1"
+    },
+    {
+     "at": "0",
+     "label": "0"
+    },
+    {
+     "at": "1",
+     "label": "1"
+    },
+    {
+     "at": "2",
+     "label": "2"
+    },
+    {
+     "at": "3",
+     "label": "3"
+    },
+    {
+     "at": "4",
+     "label": "4"
+    }
+   ],
+   "ylim": [
+    "-1.6",
+    "3.6"
+   ],
+   "yticks": []
+  },
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 4,
+     "domain": [
+      "-0.6",
+      "2"
+     ],
+     "expr": "3/14*x*(x-2)*(x-11/3)",
+     "style": "dashed",
+     "type": "curve"
+    },
+    {
+     "color": 3,
+     "domain": [
+      "2",
+      "11/3"
+     ],
+     "expr": "3/14*x*(x-2)*(x-11/3)",
+     "expr2": "0",
+     "type": "fill"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "-1.1",
+      "2"
+     ],
+     "expr": "-3/14*x*(x-2)*(x-11/3)",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "2",
+      "4.75"
+     ],
+     "expr": "3/14*x*(x-2)*(x-11/3)",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "at": [
+      "-1",
+      "3"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "0",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "1",
+      "-4/7"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "3",
+      "-3/7"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "11/3",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "4",
+      "4/7"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "-1",
+      "3"
+     ],
+     "color": 1,
+     "offset": [
+      12,
+      -2
+     ],
+     "text": "$g(-1)=3$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1",
+      "-4/7"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      -26,
+      -26
+     ],
+     "text": "⑧ $x<2$ 반전 ($g(1)<0$)",
+     "type": "text"
+    },
+    {
+     "at": [
+      "3",
+      "-3/7"
+     ],
+     "callout": true,
+     "color": 3,
+     "offset": [
+      -6,
+      -28
+     ],
+     "text": "⑨ $m=2,3$ 음수",
+     "type": "text"
+    },
+    {
+     "at": [
+      "11/3",
+      "0"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      -40,
+      20
+     ],
+     "text": "$\\alpha=\\frac{11}{3}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "4",
+      "4/7"
+     ],
+     "callout": true,
+     "color": 2,
+     "offset": [
+      -28,
+      36
+     ],
+     "text": "⑩ $4 \\geq \\alpha$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "$t=2$ (성립: $m\\in\\{2,3\\}$)",
+   "xlim": [
+    "-1.4",
+    "4.8"
+   ],
+   "xticks": [
+    {
+     "at": "-1",
+     "label": "-1"
+    },
+    {
+     "at": "0",
+     "label": "0"
+    },
+    {
+     "at": "1",
+     "label": "1"
+    },
+    {
+     "at": "2",
+     "label": "2"
+    },
+    {
+     "at": "3",
+     "label": "3"
+    },
+    {
+     "at": "4",
+     "label": "4"
+    }
+   ],
+   "ylim": [
+    "-1.6",
+    "3.6"
+   ],
+   "yticks": []
+  },
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 4,
+     "domain": [
+      "-0.6",
+      "11/3"
+     ],
+     "expr": "3/14*x*(x-2)*(x-11/3)",
+     "style": "dashed",
+     "type": "curve"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "-1.1",
+      "11/3"
+     ],
+     "expr": "-3/14*x*(x-2)*(x-11/3)",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "11/3",
+      "4.75"
+     ],
+     "expr": "3/14*x*(x-2)*(x-11/3)",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "at": [
+      "-1",
+      "3"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "0",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "1",
+      "-4/7"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "11/3",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2.95",
+      "-3/14*2.95*0.95*(2.95-11/3)"
+     ],
+     "callout": true,
+     "color": 3,
+     "offset": [
+      -50,
+      30
+     ],
+     "text": "⑪ $g(x)\\geq 0$ ($x\\geq 2$)",
+     "type": "text"
+    },
+    {
+     "at": [
+      "11/3",
+      "0"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      -10,
+      -24
+     ],
+     "text": "$\\alpha$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "$t=\\alpha$ (모순: $x\\geq 2$에서 $g(x)\\geq 0$)",
+   "xlim": [
+    "-1.4",
+    "4.8"
+   ],
+   "xticks": [
+    {
+     "at": "-1",
+     "label": "-1"
+    },
+    {
+     "at": "0",
+     "label": "0"
+    },
+    {
+     "at": "1",
+     "label": "1"
+    },
+    {
+     "at": "2",
+     "label": "2"
+    },
+    {
+     "at": "3",
+     "label": "3"
+    },
+    {
+     "at": "4",
+     "label": "4"
+    }
+   ],
+   "ylim": [
+    "-1.6",
+    "3.6"
+   ],
+   "yticks": []
+  }
+ ]
+}

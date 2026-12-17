@@ -1,0 +1,368 @@
+{
+ "title": "$f(x)$와 $g(x)$의 위치 관계 및 $x \\geq 1$에서의 부호 변화",
+ "panels": [
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 2,
+     "domain": [
+      "-1.6",
+      "0"
+     ],
+     "expr": "-x**2",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 2,
+     "domain": [
+      "0",
+      "2.15"
+     ],
+     "expr": "x**2 - x",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "-2.5",
+      "-1"
+     ],
+     "expr": "0.5*(x+1)",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 0,
+     "from": [
+      "-1",
+      "0"
+     ],
+     "style": "solid",
+     "to": [
+      "1",
+      "0"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "1",
+      "2.5"
+     ],
+     "expr": "0.5*(x-1)",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "at": [
+      "-1",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "0",
+      "0"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "1",
+      "0"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "0.5",
+      "-0.25"
+     ],
+     "callout": true,
+     "color": 2,
+     "offset": [
+      22,
+      -38
+     ],
+     "text": "① $f(x)<0$ ($g-f>0$)",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1",
+      "0"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      24,
+      -22
+     ],
+     "text": "② $x=1$에서 부호 변화($+ \\rightarrow -$)",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1.85",
+      "1.57"
+     ],
+     "color": 2,
+     "offset": [
+      -48,
+      8
+     ],
+     "text": "$y=f(x)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2.15",
+      "0.575"
+     ],
+     "color": 0,
+     "offset": [
+      -12,
+      10
+     ],
+     "text": "$y=g(x)$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "$0 < a \\leq 1$일 때 ($a=0.5$ 예시)",
+   "xlim": [
+    "-2.5",
+    "2.5"
+   ],
+   "xticks": [
+    {
+     "at": "-1",
+     "label": "$-1$"
+    },
+    {
+     "at": "0",
+     "label": "$0$"
+    },
+    {
+     "at": "1",
+     "label": "$1$"
+    }
+   ],
+   "ylim": [
+    "-2.5",
+    "2.5"
+   ],
+   "yticks": [
+    {
+     "at": "-1",
+     "label": "$-1$"
+    },
+    {
+     "at": "1",
+     "label": "$1$"
+    },
+    {
+     "at": "2",
+     "label": "$2$"
+    }
+   ]
+  },
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 2,
+     "domain": [
+      "-1.6",
+      "0"
+     ],
+     "expr": "-x**2",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 2,
+     "domain": [
+      "0",
+      "2.45"
+     ],
+     "expr": "x**2 - x",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "-2.25",
+      "-1"
+     ],
+     "expr": "2*(x+1)",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 0,
+     "from": [
+      "-1",
+      "0"
+     ],
+     "style": "solid",
+     "to": [
+      "1",
+      "0"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "1",
+      "2.75"
+     ],
+     "expr": "2*(x-1)",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "at": "2",
+     "color": 1,
+     "style": "dashed",
+     "type": "vline"
+    },
+    {
+     "at": [
+      "-1",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "1",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2",
+      "2"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2",
+      "2"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      -108,
+      18
+     ],
+     "text": "③ 교점 $(a, a^2-a)$\n부호 변화($+ \\rightarrow -$)",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1.5",
+      "0.9"
+     ],
+     "color": 0,
+     "offset": [
+      -48,
+      8
+     ],
+     "text": "$g-f>0$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-1.3",
+      "-1.69"
+     ],
+     "color": 2,
+     "offset": [
+      10,
+      -4
+     ],
+     "text": "$y=f(x)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2.45",
+      "2.9"
+     ],
+     "color": 0,
+     "offset": [
+      4,
+      -16
+     ],
+     "text": "$y=g(x)$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "$a > 1$일 때 ($a=2$ 예시)",
+   "xlim": [
+    "-2.5",
+    "3.0"
+   ],
+   "xticks": [
+    {
+     "at": "-1",
+     "label": "$-1$"
+    },
+    {
+     "at": "0",
+     "label": "$0$"
+    },
+    {
+     "at": "1",
+     "label": "$1$"
+    },
+    {
+     "at": "2",
+     "label": "$a$"
+    }
+   ],
+   "ylim": [
+    "-2.5",
+    "3.5"
+   ],
+   "yticks": [
+    {
+     "at": "-1",
+     "label": "$-1$"
+    },
+    {
+     "at": "1",
+     "label": "$1$"
+    },
+    {
+     "at": "2",
+     "label": "$2$"
+    }
+   ]
+  }
+ ]
+}

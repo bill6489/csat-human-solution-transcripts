@@ -1,0 +1,179 @@
+{
+ "title": "삼차함수 $y=f(x)$의 극대·극소 위치",
+ "panels": [
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 0,
+     "domain": [
+      "-0.91",
+      "1.27"
+     ],
+     "expr": "2*x**3 - x**2 - (4/3)*x",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "at": [
+      "1.16",
+      "0.24"
+     ],
+     "color": 0,
+     "offset": [
+      8,
+      0
+     ],
+     "text": "$y=f(x)$",
+     "type": "text"
+    },
+    {
+     "color": 1,
+     "from": [
+      "-1/3",
+      "0"
+     ],
+     "style": "dashed",
+     "to": [
+      "-1/3",
+      "7/27"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 1,
+     "from": [
+      "0",
+      "7/27"
+     ],
+     "style": "dashed",
+     "to": [
+      "-1/3",
+      "7/27"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 2,
+     "from": [
+      "2/3",
+      "0"
+     ],
+     "style": "dashed",
+     "to": [
+      "2/3",
+      "-20/27"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 2,
+     "from": [
+      "0",
+      "-20/27"
+     ],
+     "style": "dashed",
+     "to": [
+      "2/3",
+      "-20/27"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "-1/3",
+      "7/27"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2/3",
+      "-20/27"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "-1/3",
+      "7/27"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      -64,
+      20
+     ],
+     "text": "① $x=-a$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2/3",
+      "-20/27"
+     ],
+     "callout": true,
+     "color": 2,
+     "offset": [
+      20,
+      -24
+     ],
+     "text": "② $x=2a$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-1/3",
+      "7/27"
+     ],
+     "callout": true,
+     "color": 3,
+     "offset": [
+      24,
+      30
+     ],
+     "text": "③ 극댓값 $f(-a)=\\frac{7}{27}$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "삼차함수 $y=f(x)$의 그래프 개형 ($a=\\frac{1}{3}$)",
+   "xlim": [
+    "-1.05",
+    "1.55"
+   ],
+   "xticks": [
+    {
+     "at": "-1/3",
+     "label": "$-a$"
+    },
+    {
+     "at": "0",
+     "label": "$0$"
+    },
+    {
+     "at": "2/3",
+     "label": "$2a$"
+    }
+   ],
+   "ylim": [
+    "-1.15",
+    "0.85"
+   ],
+   "yticks": [
+    {
+     "at": "7/27",
+     "label": "$\\frac{7}{27}$"
+    },
+    {
+     "at": "-20/27",
+     "label": "$f(2a)$"
+    }
+   ]
+  }
+ ]
+}

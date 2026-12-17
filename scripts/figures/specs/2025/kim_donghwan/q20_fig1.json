@@ -1,0 +1,255 @@
+{
+ "title": "$y=(\\frac{1}{5})^{x-3}$과 $y=x$의 교점과 대소 비교",
+ "panels": [
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 0,
+     "domain": [
+      "1.88",
+      "5.4"
+     ],
+     "expr": "(1/5)**(x-3)",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 1,
+     "domain": [
+      "-0.4",
+      "5.4"
+     ],
+     "expr": "x",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 2,
+     "from": [
+      "2.4446",
+      "0"
+     ],
+     "style": "dashed",
+     "to": [
+      "2.4446",
+      "2.4446"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 3,
+     "from": [
+      "3",
+      "0"
+     ],
+     "style": "dashed",
+     "to": [
+      "3",
+      "3"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 3,
+     "from": [
+      "0",
+      "1"
+     ],
+     "style": "dotted",
+     "to": [
+      "3",
+      "1"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 3,
+     "from": [
+      "0",
+      "3"
+     ],
+     "style": "dotted",
+     "to": [
+      "3",
+      "3"
+     ],
+     "type": "segment"
+    },
+    {
+     "arrow": true,
+     "color": 2,
+     "from": [
+      "2.4446",
+      "-0.65"
+     ],
+     "style": "solid",
+     "to": [
+      "5.2",
+      "-0.65"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "2.4446",
+      "-0.65"
+     ],
+     "color": 2,
+     "filled": false,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2.4446",
+      "2.4446"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2.4446",
+      "0"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "3",
+      "1"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "3",
+      "3"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2.0",
+      "5.0"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      62,
+      4
+     ],
+     "text": "① $y=(\\frac{1}{5})^{x-3}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "4.3",
+      "4.3"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      22,
+      -24
+     ],
+     "text": "② $y=x$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2.4446",
+      "0"
+     ],
+     "callout": true,
+     "color": 2,
+     "offset": [
+      -52,
+      -26
+     ],
+     "text": "③ $x=k$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "3.9",
+      "-0.65"
+     ],
+     "callout": false,
+     "color": 2,
+     "offset": [
+      0,
+      -16
+     ],
+     "text": "④ $x > k$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "3",
+      "1"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      36,
+      12
+     ],
+     "text": "⑤ $(3, 1)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "3",
+      "3"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      36,
+      -8
+     ],
+     "text": "⑥ $(3, 3)$",
+     "type": "text"
+    }
+   ],
+   "equal": true,
+   "title": "곡선 $y=(\\frac{1}{5})^{x-3}$과 직선 $y=x$의 교점 $k$ 및 $k < 3$ 확인",
+   "xlim": [
+    "-0.5",
+    "5.6"
+   ],
+   "xticks": [
+    {
+     "at": "2.4446",
+     "label": "$k$"
+    },
+    {
+     "at": "3",
+     "label": "$3$"
+    }
+   ],
+   "ylim": [
+    "-1.35",
+    "6.0"
+   ],
+   "yticks": [
+    {
+     "at": "1",
+     "label": "$1$"
+    },
+    {
+     "at": "3",
+     "label": "$3$"
+    }
+   ]
+  }
+ ]
+}

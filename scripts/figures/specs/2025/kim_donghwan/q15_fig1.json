@@ -1,0 +1,338 @@
+{
+ "title": "함수 y=g(x)의 개형과 극점의 평행이동 구조",
+ "panels": [
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 0,
+     "domain": [
+      "-7.2",
+      "0"
+     ],
+     "expr": "x**3 + 9*x**2 + 15*x + 7",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 1,
+     "domain": [
+      "0",
+      "7.1"
+     ],
+     "expr": "-2.5*x**2 + 15*x + 7",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 4,
+     "domain": [
+      "-0.6",
+      "1.4"
+     ],
+     "expr": "15*x + 7",
+     "style": "dotted",
+     "type": "curve"
+    },
+    {
+     "at": "0",
+     "color": 5,
+     "style": "dashed",
+     "type": "vline"
+    },
+    {
+     "arrow": false,
+     "color": 2,
+     "from": [
+      "-5",
+      "-10"
+     ],
+     "style": "dashed",
+     "to": [
+      "-5",
+      "39"
+     ],
+     "type": "segment"
+    },
+    {
+     "arrow": false,
+     "color": 2,
+     "from": [
+      "-1",
+      "-10"
+     ],
+     "style": "dashed",
+     "to": [
+      "-1",
+      "39"
+     ],
+     "type": "segment"
+    },
+    {
+     "arrow": false,
+     "color": 2,
+     "from": [
+      "3",
+      "-10"
+     ],
+     "style": "dashed",
+     "to": [
+      "3",
+      "39"
+     ],
+     "type": "segment"
+    },
+    {
+     "arrow": false,
+     "color": 3,
+     "from": [
+      "7",
+      "-10"
+     ],
+     "style": "dotted",
+     "to": [
+      "7",
+      "39"
+     ],
+     "type": "segment"
+    },
+    {
+     "arrow": true,
+     "color": 3,
+     "from": [
+      "-5",
+      "37"
+     ],
+     "style": "solid",
+     "to": [
+      "-1",
+      "37"
+     ],
+     "type": "segment"
+    },
+    {
+     "arrow": true,
+     "color": 3,
+     "from": [
+      "-1",
+      "37"
+     ],
+     "style": "solid",
+     "to": [
+      "3",
+      "37"
+     ],
+     "type": "segment"
+    },
+    {
+     "arrow": true,
+     "color": 3,
+     "from": [
+      "3",
+      "37"
+     ],
+     "style": "dashed",
+     "to": [
+      "7",
+      "37"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "0",
+      "7"
+     ],
+     "color": 5,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "-5",
+      "32"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "-1",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "3",
+      "29.5"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "0",
+      "7"
+     ],
+     "callout": true,
+     "color": 5,
+     "offset": [
+      14,
+      -14
+     ],
+     "text": "① $(0,7)$, $g'(0)=15$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-5",
+      "32"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      -48,
+      8
+     ],
+     "text": "② $\\alpha=-5$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-1",
+      "0"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      -52,
+      -20
+     ],
+     "text": "③ $\\beta=-1$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "3",
+      "29.5"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      14,
+      4
+     ],
+     "text": "④ $\\gamma=3$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "7",
+      "24"
+     ],
+     "callout": false,
+     "color": 3,
+     "offset": [
+      6,
+      0
+     ],
+     "text": "⑤ $\\gamma+4=7$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-3",
+      "37"
+     ],
+     "callout": false,
+     "color": 3,
+     "offset": [
+      -14,
+      7
+     ],
+     "text": "⑥ $+4$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1",
+      "37"
+     ],
+     "callout": false,
+     "color": 3,
+     "offset": [
+      -14,
+      7
+     ],
+     "text": "⑦ $+4$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "5",
+      "37"
+     ],
+     "callout": false,
+     "color": 3,
+     "offset": [
+      -8,
+      7
+     ],
+     "text": "$+4$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "$y=g(x)$의 개형과 $g'(x)g'(x-4)=0$의 실근 구조",
+   "xlim": [
+    "-8.2",
+    "10.2"
+   ],
+   "xticks": [
+    {
+     "at": "-5",
+     "label": "$-5$"
+    },
+    {
+     "at": "-1",
+     "label": "$-1$"
+    },
+    {
+     "at": "0",
+     "label": "$0$"
+    },
+    {
+     "at": "3",
+     "label": "$3$"
+    },
+    {
+     "at": "7",
+     "label": "$7$"
+    }
+   ],
+   "ylim": [
+    "-14",
+    "44"
+   ],
+   "yticks": [
+    {
+     "at": "0",
+     "label": "$0$"
+    },
+    {
+     "at": "7",
+     "label": "$7$"
+    },
+    {
+     "at": "32",
+     "label": "$32$"
+    }
+   ]
+  }
+ ]
+}

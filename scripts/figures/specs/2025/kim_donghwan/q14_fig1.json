@@ -1,0 +1,645 @@
+{
+ "title": "2025학년도 수능 공통 14번 도형 해설",
+ "panels": [
+  {
+   "axes": false,
+   "elements": [
+    {
+     "color": 0,
+     "filled": false,
+     "points": [
+      [
+       "0",
+       "0"
+      ],
+      [
+       "8*sqrt(3)",
+       "0"
+      ],
+      [
+       "5*sqrt(3)/2",
+       "15/2"
+      ]
+     ],
+     "style": "solid",
+     "type": "polygon"
+    },
+    {
+     "center": [
+      "5*sqrt(3)/2",
+      "15/2"
+     ],
+     "color": 1,
+     "r": "3*sqrt(3)",
+     "style": "solid",
+     "type": "circle"
+    },
+    {
+     "color": 1,
+     "from": [
+      "sqrt(3)",
+      "3"
+     ],
+     "style": "solid",
+     "to": [
+      "34*sqrt(3)/7",
+      "30/7"
+     ],
+     "type": "segment"
+    },
+    {
+     "center": [
+      "5*sqrt(3)/2",
+      "15/2"
+     ],
+     "color": 2,
+     "domain": [
+      "240",
+      "321.8"
+     ],
+     "r": "1.3",
+     "style": "solid",
+     "type": "arc"
+    },
+    {
+     "at": [
+      "5*sqrt(3)/2",
+      "15/2"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "0",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "8*sqrt(3)",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "sqrt(3)",
+      "3"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "34*sqrt(3)/7",
+      "30/7"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "5*sqrt(3)/2",
+      "15/2"
+     ],
+     "color": 0,
+     "offset": [
+      0,
+      12
+     ],
+     "text": "$A$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0",
+      "0"
+     ],
+     "color": 0,
+     "offset": [
+      -12,
+      -10
+     ],
+     "text": "$B$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "8*sqrt(3)",
+      "0"
+     ],
+     "color": 0,
+     "offset": [
+      12,
+      -10
+     ],
+     "text": "$C$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "sqrt(3)",
+      "3"
+     ],
+     "color": 1,
+     "offset": [
+      6,
+      -14
+     ],
+     "text": "$D$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "34*sqrt(3)/7",
+      "30/7"
+     ],
+     "color": 1,
+     "offset": [
+      -10,
+      -14
+     ],
+     "text": "$E$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "5*sqrt(3)/2 + 3*sqrt(3)*cos(0.7)",
+      "15/2 + 3*sqrt(3)*sin(0.7)"
+     ],
+     "color": 1,
+     "offset": [
+      8,
+      8
+     ],
+     "text": "$O$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "7*sqrt(3)/4",
+      "21/4"
+     ],
+     "color": 1,
+     "offset": [
+      -16,
+      4
+     ],
+     "text": "① $3$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "sqrt(3)/2",
+      "3/2"
+     ],
+     "color": 0,
+     "offset": [
+      -12,
+      4
+     ],
+     "text": "$2$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "103*sqrt(3)/28",
+      "165/28"
+     ],
+     "color": 1,
+     "offset": [
+      12,
+      10
+     ],
+     "text": "② $3$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "45*sqrt(3)/7",
+      "15/7"
+     ],
+     "color": 0,
+     "offset": [
+      12,
+      8
+     ],
+     "text": "③ $4$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "5*sqrt(3)/4",
+      "15/4"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      -56,
+      -8
+     ],
+     "text": "④ $5$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "4*sqrt(3)",
+      "0"
+     ],
+     "color": 0,
+     "offset": [
+      0,
+      -16
+     ],
+     "text": "⑤ $8$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "21*sqrt(3)/4",
+      "15/4"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      36,
+      24
+     ],
+     "text": "⑥ $7$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "5*sqrt(3)/2 + 0.3",
+      "15/2 - 1.9"
+     ],
+     "color": 2,
+     "offset": [
+      0,
+      -4
+     ],
+     "text": "⑦",
+     "type": "text"
+    }
+   ],
+   "equal": true,
+   "title": "1. 조건 정리 및 세 변의 길이 비",
+   "xlim": [
+    "-2.5",
+    "15.5"
+   ],
+   "ylim": [
+    "-2.5",
+    "14.5"
+   ]
+  },
+  {
+   "axes": false,
+   "elements": [
+    {
+     "color": 0,
+     "filled": false,
+     "points": [
+      [
+       "0",
+       "0"
+      ],
+      [
+       "8*sqrt(3)",
+       "0"
+      ],
+      [
+       "5*sqrt(3)/2",
+       "15/2"
+      ]
+     ],
+     "style": "solid",
+     "type": "polygon"
+    },
+    {
+     "center": [
+      "5*sqrt(3)/2",
+      "15/2"
+     ],
+     "color": 1,
+     "r": "3*sqrt(3)",
+     "style": "solid",
+     "type": "circle"
+    },
+    {
+     "color": 2,
+     "from": [
+      "0",
+      "0"
+     ],
+     "style": "dashed",
+     "to": [
+      "5*sqrt(3)/2",
+      "15/2 + 3*sqrt(3)"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 2,
+     "from": [
+      "8*sqrt(3)",
+      "0"
+     ],
+     "style": "dashed",
+     "to": [
+      "5*sqrt(3)/2",
+      "15/2 + 3*sqrt(3)"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 3,
+     "from": [
+      "5*sqrt(3)/2",
+      "0"
+     ],
+     "style": "dashed",
+     "to": [
+      "5*sqrt(3)/2",
+      "15/2 + 3*sqrt(3)"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 3,
+     "from": [
+      "5*sqrt(3)/2",
+      "0.6"
+     ],
+     "style": "solid",
+     "to": [
+      "5*sqrt(3)/2 + 0.6",
+      "0.6"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 3,
+     "from": [
+      "5*sqrt(3)/2 + 0.6",
+      "0.6"
+     ],
+     "style": "solid",
+     "to": [
+      "5*sqrt(3)/2 + 0.6",
+      "0"
+     ],
+     "type": "segment"
+    },
+    {
+     "center": [
+      "0",
+      "0"
+     ],
+     "color": 4,
+     "domain": [
+      "0",
+      "60"
+     ],
+     "r": "1.6",
+     "style": "solid",
+     "type": "arc"
+    },
+    {
+     "at": [
+      "5*sqrt(3)/2",
+      "15/2"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "0",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "8*sqrt(3)",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "5*sqrt(3)/2",
+      "0"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "5*sqrt(3)/2",
+      "15/2 + 3*sqrt(3)"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "5*sqrt(3)/2",
+      "15/2"
+     ],
+     "color": 0,
+     "offset": [
+      -14,
+      2
+     ],
+     "text": "$A$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0",
+      "0"
+     ],
+     "color": 0,
+     "offset": [
+      -12,
+      -10
+     ],
+     "text": "$B$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "8*sqrt(3)",
+      "0"
+     ],
+     "color": 0,
+     "offset": [
+      12,
+      -10
+     ],
+     "text": "$C$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "5*sqrt(3)/2",
+      "0"
+     ],
+     "color": 3,
+     "offset": [
+      0,
+      -14
+     ],
+     "text": "$H$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "5*sqrt(3)/2 - 3*sqrt(3)*cos(0.5)",
+      "15/2 + 3*sqrt(3)*sin(0.5)"
+     ],
+     "color": 1,
+     "offset": [
+      -10,
+      6
+     ],
+     "text": "$O$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "5*sqrt(3)/2",
+      "1.8"
+     ],
+     "callout": true,
+     "color": 3,
+     "offset": [
+      -28,
+      0
+     ],
+     "text": "⑧",
+     "type": "text"
+    },
+    {
+     "at": [
+      "5*sqrt(3)/2",
+      "15/2 + 3*sqrt(3)"
+     ],
+     "color": 2,
+     "offset": [
+      0,
+      12
+     ],
+     "text": "⑨ $P$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "5*sqrt(3)/2",
+      "15/4"
+     ],
+     "color": 3,
+     "offset": [
+      22,
+      0
+     ],
+     "text": "⑩ $\\frac{15}{2}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "5*sqrt(3)/2",
+      "9.6"
+     ],
+     "color": 1,
+     "offset": [
+      20,
+      0
+     ],
+     "text": "⑪ $3\\sqrt{3}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "5*sqrt(3)/4",
+      "15/4"
+     ],
+     "color": 0,
+     "offset": [
+      18,
+      -8
+     ],
+     "text": "$5\\sqrt{3}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "21*sqrt(3)/4",
+      "15/4"
+     ],
+     "color": 0,
+     "offset": [
+      -14,
+      -14
+     ],
+     "text": "$7\\sqrt{3}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "4.5*sqrt(3)",
+      "0"
+     ],
+     "color": 0,
+     "offset": [
+      0,
+      -16
+     ],
+     "text": "$8\\sqrt{3}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1.7",
+      "0.8"
+     ],
+     "color": 4,
+     "offset": [
+      4,
+      2
+     ],
+     "text": "$60^\\circ$",
+     "type": "text"
+    }
+   ],
+   "equal": true,
+   "title": "2. 실제 길이 및 삼각형 PBC의 높이 최댓값",
+   "xlim": [
+    "-2.5",
+    "15.5"
+   ],
+   "ylim": [
+    "-2.5",
+    "14.5"
+   ]
+  }
+ ]
+}

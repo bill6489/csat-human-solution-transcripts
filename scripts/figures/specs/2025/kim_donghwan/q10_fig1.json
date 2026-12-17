@@ -1,0 +1,398 @@
+{
+ "title": "2025학년도 수능 공통 10번: $f(x)=a\\cos bx+3$ 그래프와 최댓값 위치",
+ "panels": [
+  {
+   "axes": true,
+   "elements": [
+    {
+     "at": "13",
+     "color": 2,
+     "style": "dashed",
+     "type": "hline"
+    },
+    {
+     "at": "-7",
+     "color": 3,
+     "style": "dashed",
+     "type": "hline"
+    },
+    {
+     "at": "3",
+     "color": 5,
+     "style": "dotted",
+     "type": "hline"
+    },
+    {
+     "color": 3,
+     "from": [
+      "pi/6",
+      "0"
+     ],
+     "style": "dotted",
+     "to": [
+      "pi/6",
+      "-7"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 1,
+     "from": [
+      "pi/3",
+      "0"
+     ],
+     "style": "dotted",
+     "to": [
+      "pi/3",
+      "13"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 4,
+     "from": [
+      "2*pi/3",
+      "0"
+     ],
+     "style": "dotted",
+     "to": [
+      "2*pi/3",
+      "13"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "0",
+      "pi/3"
+     ],
+     "expr": "10*cos(6*x)+3",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "pi/3",
+      "4*pi/5"
+     ],
+     "expr": "10*cos(6*x)+3",
+     "style": "dashed",
+     "type": "curve"
+    },
+    {
+     "at": [
+      "0",
+      "13"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "pi/6",
+      "-7"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "pi/3",
+      "13"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2*pi/3",
+      "13"
+     ],
+     "color": 4,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "pi/12",
+      "3"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      24,
+      6
+     ],
+     "text": "① 한 주기",
+     "type": "text"
+    },
+    {
+     "at": [
+      "pi/2",
+      "13"
+     ],
+     "callout": true,
+     "color": 2,
+     "offset": [
+      0,
+      -24
+     ],
+     "text": "② $a+3$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "pi/6",
+      "-7"
+     ],
+     "callout": true,
+     "color": 3,
+     "offset": [
+      0,
+      -24
+     ],
+     "text": "③ $-a+3$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0",
+      "13"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      10,
+      24
+     ],
+     "text": "④ $x=0$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "3*pi/4",
+      "3"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      16,
+      16
+     ],
+     "text": "⑤ 반복",
+     "type": "text"
+    },
+    {
+     "at": [
+      "pi/3",
+      "13"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      -6,
+      20
+     ],
+     "text": "⑥ $\\frac{2\\pi}{b}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2*pi/3",
+      "13"
+     ],
+     "callout": true,
+     "color": 4,
+     "offset": [
+      0,
+      22
+     ],
+     "text": "⑦ $\\frac{4\\pi}{b}$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "$f(x)=a\\cos bx+3$ 한 주기 및 연장",
+   "xlim": [
+    "-0.3",
+    "2.85"
+   ],
+   "xticks": [
+    {
+     "at": "0",
+     "label": "$0$"
+    },
+    {
+     "at": "pi/6",
+     "label": "$\\frac{\\pi}{b}$"
+    },
+    {
+     "at": "pi/3",
+     "label": "$\\frac{2\\pi}{b}$"
+    },
+    {
+     "at": "2*pi/3",
+     "label": "$\\frac{4\\pi}{b}$"
+    }
+   ],
+   "ylim": [
+    "-12",
+    "19"
+   ],
+   "yticks": [
+    {
+     "at": "-7",
+     "label": "$-a+3$"
+    },
+    {
+     "at": "3",
+     "label": "$3$"
+    },
+    {
+     "at": "13",
+     "label": "$a+3$"
+    }
+   ]
+  },
+  {
+   "axes": true,
+   "elements": [
+    {
+     "at": "13",
+     "color": 2,
+     "style": "dashed",
+     "type": "hline"
+    },
+    {
+     "at": "pi/3",
+     "color": 1,
+     "style": "dotted",
+     "type": "vline"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "0",
+      "1.35"
+     ],
+     "expr": "10*cos(6*x)+3",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 4,
+     "domain": [
+      "0",
+      "1.35"
+     ],
+     "expr": "10*cos(12*x)+3",
+     "style": "dashed",
+     "type": "curve"
+    },
+    {
+     "at": [
+      "pi/6",
+      "13"
+     ],
+     "color": 4,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "pi/3",
+      "13"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "pi/6",
+      "-7"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      0,
+      -24
+     ],
+     "text": "$b=6$ (최소)",
+     "type": "text"
+    },
+    {
+     "at": [
+      "pi/6",
+      "13"
+     ],
+     "callout": true,
+     "color": 4,
+     "offset": [
+      -16,
+      22
+     ],
+     "text": "$b=12$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "pi/3",
+      "13"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      12,
+      22
+     ],
+     "text": "$(\\frac{\\pi}{3}, 13)$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "$x=\\frac{\\pi}{3}$에서 최댓값 ($b=6$ vs $b=12$)",
+   "xlim": [
+    "-0.12",
+    "1.45"
+   ],
+   "xticks": [
+    {
+     "at": "0",
+     "label": "$0$"
+    },
+    {
+     "at": "pi/6",
+     "label": "$\\frac{\\pi}{6}$"
+    },
+    {
+     "at": "pi/3",
+     "label": "$\\frac{\\pi}{3}$"
+    }
+   ],
+   "ylim": [
+    "-12",
+    "19"
+   ],
+   "yticks": [
+    {
+     "at": "-7",
+     "label": "$-7$"
+    },
+    {
+     "at": "3",
+     "label": "$3$"
+    },
+    {
+     "at": "13",
+     "label": "$13$"
+    }
+   ]
+  }
+ ]
+}

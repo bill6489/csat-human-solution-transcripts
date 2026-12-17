@@ -1,0 +1,731 @@
+{
+ "title": "2024학년도 수능 공통 14번: 이차함수 최솟값 위치에 따른 y=f(x)와 y=t의 교점 개수 분석",
+ "panels": [
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 0,
+     "domain": [
+      "-2.12",
+      "2"
+     ],
+     "expr": "2*x**3 - 6*x + 1",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 3,
+     "domain": [
+      "2",
+      "5.85"
+     ],
+     "expr": "(x - 2)*(x - 5) + 9",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 5,
+     "from": [
+      "-1",
+      "5"
+     ],
+     "style": "dashed",
+     "to": [
+      "2",
+      "5"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 5,
+     "from": [
+      "2",
+      "9"
+     ],
+     "style": "dashed",
+     "to": [
+      "5",
+      "9"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 5,
+     "from": [
+      "-1",
+      "0"
+     ],
+     "style": "dotted",
+     "to": [
+      "-1",
+      "5"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 5,
+     "from": [
+      "1",
+      "0"
+     ],
+     "style": "dotted",
+     "to": [
+      "1",
+      "-3"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 5,
+     "from": [
+      "2",
+      "0"
+     ],
+     "style": "dotted",
+     "to": [
+      "2",
+      "9"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": "1",
+     "color": 2,
+     "style": "dashed",
+     "type": "hline"
+    },
+    {
+     "at": [
+      "-1",
+      "5"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "1",
+      "-3"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2",
+      "5"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2",
+      "9"
+     ],
+     "color": 3,
+     "filled": false,
+     "type": "point"
+    },
+    {
+     "at": [
+      "5",
+      "9"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "-1",
+      "5"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      -18,
+      16
+     ],
+     "text": "① $x=-1$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1",
+      "-3"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      14,
+      -14
+     ],
+     "text": "② $x=1$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2",
+      "5"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      12,
+      -16
+     ],
+     "text": "③ $x=2$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0.5",
+      "5"
+     ],
+     "callout": false,
+     "color": 5,
+     "offset": [
+      0,
+      10
+     ],
+     "text": "$y=5$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2",
+      "9"
+     ],
+     "callout": true,
+     "color": 3,
+     "offset": [
+      -24,
+      12
+     ],
+     "text": "④ $(2, 9)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "3.5",
+      "6.75"
+     ],
+     "callout": true,
+     "color": 3,
+     "offset": [
+      14,
+      -16
+     ],
+     "text": "⑤ 이차함수",
+     "type": "text"
+    },
+    {
+     "at": [
+      "5",
+      "9"
+     ],
+     "callout": true,
+     "color": 3,
+     "offset": [
+      16,
+      -12
+     ],
+     "text": "⑥ $(b, 9)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "6.4",
+      "1"
+     ],
+     "callout": false,
+     "color": 2,
+     "offset": [
+      0,
+      8
+     ],
+     "text": "⑦ $y=k$ (3개)",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "기본 개형 (최솟값 > 5, 예: a=1, b=5)",
+   "xlim": [
+    "-2.6",
+    "8.4"
+   ],
+   "xticks": [
+    {
+     "at": "-1",
+     "label": "$-1$"
+    },
+    {
+     "at": "1",
+     "label": "$1$"
+    },
+    {
+     "at": "2",
+     "label": "$2$"
+    },
+    {
+     "at": "5",
+     "label": "$b$"
+    }
+   ],
+   "ylim": [
+    "-5.5",
+    "12.5"
+   ],
+   "yticks": [
+    {
+     "at": "-3",
+     "label": "$-3$"
+    },
+    {
+     "at": "5",
+     "label": "$5$"
+    },
+    {
+     "at": "9",
+     "label": "$9$"
+    }
+   ]
+  },
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 0,
+     "domain": [
+      "-2.12",
+      "2"
+     ],
+     "expr": "2*x**3 - 6*x + 1",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 3,
+     "domain": [
+      "2",
+      "6.7"
+     ],
+     "expr": "(x - 2)*(x - 6) + 9",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "at": "5",
+     "color": 5,
+     "style": "dashed",
+     "type": "hline"
+    },
+    {
+     "at": "1",
+     "color": 2,
+     "style": "dashed",
+     "type": "hline"
+    },
+    {
+     "color": 5,
+     "from": [
+      "2",
+      "9"
+     ],
+     "style": "dashed",
+     "to": [
+      "6",
+      "9"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "-1",
+      "5"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "1",
+      "-3"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2",
+      "5"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2",
+      "9"
+     ],
+     "color": 3,
+     "filled": false,
+     "type": "point"
+    },
+    {
+     "at": [
+      "4",
+      "5"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "6",
+      "9"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "4",
+      "5"
+     ],
+     "callout": true,
+     "color": 3,
+     "offset": [
+      0,
+      -18
+     ],
+     "text": "⑧ $y=5$에 접함",
+     "type": "text"
+    },
+    {
+     "at": [
+      "6.5",
+      "1"
+     ],
+     "callout": false,
+     "color": 2,
+     "offset": [
+      0,
+      8
+     ],
+     "text": "$y=k$ (3개)",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1",
+      "-3"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      16,
+      -14
+     ],
+     "text": "경계 $y=-3$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "경계 후보 1: y=5 접함 (불가, 예: a=1, b=6)",
+   "xlim": [
+    "-2.6",
+    "8.4"
+   ],
+   "xticks": [
+    {
+     "at": "-1",
+     "label": "$-1$"
+    },
+    {
+     "at": "1",
+     "label": "$1$"
+    },
+    {
+     "at": "2",
+     "label": "$2$"
+    },
+    {
+     "at": "6",
+     "label": "$b$"
+    }
+   ],
+   "ylim": [
+    "-5.5",
+    "12.5"
+   ],
+   "yticks": [
+    {
+     "at": "-3",
+     "label": "$-3$"
+    },
+    {
+     "at": "5",
+     "label": "$5$"
+    },
+    {
+     "at": "9",
+     "label": "$9$"
+    }
+   ]
+  },
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 0,
+     "domain": [
+      "-2.12",
+      "2"
+     ],
+     "expr": "2*x**3 - 6*x + 1",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 3,
+     "domain": [
+      "2",
+      "6.25"
+     ],
+     "expr": "3*(x - 2)*(x - 6) + 9",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "at": "-3",
+     "color": 2,
+     "style": "dashed",
+     "type": "hline"
+    },
+    {
+     "at": "1",
+     "color": 4,
+     "style": "dotted",
+     "type": "hline"
+    },
+    {
+     "at": "5",
+     "color": 1,
+     "style": "dashed",
+     "type": "hline"
+    },
+    {
+     "color": 5,
+     "from": [
+      "2",
+      "9"
+     ],
+     "style": "dashed",
+     "to": [
+      "6",
+      "9"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "-2",
+      "-3"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "1",
+      "-3"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "4",
+      "-3"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "-1",
+      "5"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2",
+      "5"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "4 - sqrt(8/3)",
+      "5"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "4 + sqrt(8/3)",
+      "5"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2",
+      "9"
+     ],
+     "color": 3,
+     "filled": false,
+     "type": "point"
+    },
+    {
+     "at": [
+      "6",
+      "9"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "4",
+      "-3"
+     ],
+     "callout": true,
+     "color": 3,
+     "offset": [
+      -8,
+      -18
+     ],
+     "text": "⑨ $y=-3$ 접점",
+     "type": "text"
+    },
+    {
+     "at": [
+      "6.8",
+      "1"
+     ],
+     "callout": false,
+     "color": 4,
+     "offset": [
+      0,
+      8
+     ],
+     "text": "⑩ $y=k$ (5개)",
+     "type": "text"
+    },
+    {
+     "at": [
+      "6.8",
+      "-3"
+     ],
+     "callout": false,
+     "color": 2,
+     "offset": [
+      0,
+      8
+     ],
+     "text": "⑪ $y=-3$ (합 9)",
+     "type": "text"
+    },
+    {
+     "at": [
+      "6.8",
+      "5"
+     ],
+     "callout": false,
+     "color": 1,
+     "offset": [
+      0,
+      8
+     ],
+     "text": "⑫ $y=5$ (합 11)",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "경계 후보 2: y=-3 접함 (유일해, 예: a=3, b=6)",
+   "xlim": [
+    "-2.6",
+    "8.4"
+   ],
+   "xticks": [
+    {
+     "at": "-2",
+     "label": "$-2$"
+    },
+    {
+     "at": "-1",
+     "label": "$-1$"
+    },
+    {
+     "at": "1",
+     "label": "$1$"
+    },
+    {
+     "at": "2",
+     "label": "$2$"
+    },
+    {
+     "at": "4",
+     "label": "$\\frac{2+b}{2}$"
+    },
+    {
+     "at": "6",
+     "label": "$b$"
+    }
+   ],
+   "ylim": [
+    "-5.5",
+    "12.5"
+   ],
+   "yticks": [
+    {
+     "at": "-3",
+     "label": "$-3$"
+    },
+    {
+     "at": "5",
+     "label": "$5$"
+    },
+    {
+     "at": "9",
+     "label": "$9$"
+    }
+   ]
+  }
+ ]
+}

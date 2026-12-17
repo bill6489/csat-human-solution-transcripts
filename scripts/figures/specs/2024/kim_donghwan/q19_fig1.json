@@ -1,0 +1,682 @@
+{
+ "title": "부등식 $-\\frac{1}{2} < \\cos\\frac{\\pi}{4}x < \\frac{1}{2}$의 해와 대칭성",
+ "panels": [
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 2,
+     "domain": [
+      "0",
+      "16"
+     ],
+     "expr": "0.5",
+     "expr2": "-0.5",
+     "type": "fill"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "0",
+      "16"
+     ],
+     "expr": "cos(pi*x/4)",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 1,
+     "domain": [
+      "4/3",
+      "8/3"
+     ],
+     "expr": "cos(pi*x/4)",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 1,
+     "domain": [
+      "16/3",
+      "20/3"
+     ],
+     "expr": "cos(pi*x/4)",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 1,
+     "domain": [
+      "28/3",
+      "32/3"
+     ],
+     "expr": "cos(pi*x/4)",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 1,
+     "domain": [
+      "40/3",
+      "44/3"
+     ],
+     "expr": "cos(pi*x/4)",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 2,
+     "from": [
+      "0",
+      "0.5"
+     ],
+     "style": "dashed",
+     "to": [
+      "16.3",
+      "0.5"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 2,
+     "from": [
+      "0",
+      "-0.5"
+     ],
+     "style": "dashed",
+     "to": [
+      "16.3",
+      "-0.5"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 3,
+     "from": [
+      "8",
+      "-1.25"
+     ],
+     "style": "dotted",
+     "to": [
+      "8",
+      "1.15"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "4/3",
+      "0.5"
+     ],
+     "color": 1,
+     "filled": false,
+     "type": "point"
+    },
+    {
+     "at": [
+      "8/3",
+      "-0.5"
+     ],
+     "color": 1,
+     "filled": false,
+     "type": "point"
+    },
+    {
+     "at": [
+      "16/3",
+      "-0.5"
+     ],
+     "color": 1,
+     "filled": false,
+     "type": "point"
+    },
+    {
+     "at": [
+      "20/3",
+      "0.5"
+     ],
+     "color": 1,
+     "filled": false,
+     "type": "point"
+    },
+    {
+     "at": [
+      "28/3",
+      "0.5"
+     ],
+     "color": 1,
+     "filled": false,
+     "type": "point"
+    },
+    {
+     "at": [
+      "32/3",
+      "-0.5"
+     ],
+     "color": 1,
+     "filled": false,
+     "type": "point"
+    },
+    {
+     "at": [
+      "40/3",
+      "-0.5"
+     ],
+     "color": 1,
+     "filled": false,
+     "type": "point"
+    },
+    {
+     "at": [
+      "44/3",
+      "0.5"
+     ],
+     "color": 1,
+     "filled": false,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2",
+      "0"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "6",
+      "0"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "10",
+      "0"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "14",
+      "0"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "16.5",
+      "0.5"
+     ],
+     "color": 2,
+     "offset": [
+      8,
+      4
+     ],
+     "text": "① $y=\\frac{1}{2}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "16.5",
+      "-0.5"
+     ],
+     "color": 2,
+     "offset": [
+      8,
+      4
+     ],
+     "text": "② $y=-\\frac{1}{2}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2",
+      "0"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      22,
+      56
+     ],
+     "text": "⑤ $x=2$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "6",
+      "0"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      14,
+      -58
+     ],
+     "text": "⑥ $x=6$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "10",
+      "0"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      22,
+      56
+     ],
+     "text": "⑦ $x=10$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "14",
+      "0"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      14,
+      -62
+     ],
+     "text": "⑧ $x=14$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "8",
+      "1.15"
+     ],
+     "color": 3,
+     "offset": [
+      0,
+      12
+     ],
+     "text": "⑨ $x=8$ (대칭축)",
+     "type": "text"
+    },
+    {
+     "at": [
+      "4",
+      "-1.08"
+     ],
+     "color": 0,
+     "offset": [
+      0,
+      -16
+     ],
+     "text": "$y=\\cos\\frac{\\pi}{4}x$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "전체 그래프 (구간 $[0, 16]$)",
+   "xlim": [
+    "-1.0",
+    "20.0"
+   ],
+   "xticks": [
+    {
+     "at": "0",
+     "label": "0"
+    },
+    {
+     "at": "2",
+     "label": "2"
+    },
+    {
+     "at": "4",
+     "label": "4"
+    },
+    {
+     "at": "6",
+     "label": "6"
+    },
+    {
+     "at": "8",
+     "label": "8"
+    },
+    {
+     "at": "10",
+     "label": "10"
+    },
+    {
+     "at": "12",
+     "label": "12"
+    },
+    {
+     "at": "14",
+     "label": "14"
+    },
+    {
+     "at": "16",
+     "label": "16"
+    }
+   ],
+   "ylim": [
+    "-1.55",
+    "1.65"
+   ],
+   "yticks": [
+    {
+     "at": "-1",
+     "label": "-1"
+    },
+    {
+     "at": "-0.5",
+     "label": "$-\\frac{1}{2}$"
+    },
+    {
+     "at": "0.5",
+     "label": "$\\frac{1}{2}$"
+    },
+    {
+     "at": "1",
+     "label": "1"
+    }
+   ]
+  },
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 2,
+     "domain": [
+      "0",
+      "4"
+     ],
+     "expr": "0.5",
+     "expr2": "-0.5",
+     "type": "fill"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "0",
+      "4"
+     ],
+     "expr": "cos(pi*x/4)",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 1,
+     "domain": [
+      "4/3",
+      "8/3"
+     ],
+     "expr": "cos(pi*x/4)",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 2,
+     "from": [
+      "0",
+      "0.5"
+     ],
+     "style": "dashed",
+     "to": [
+      "4.3",
+      "0.5"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 2,
+     "from": [
+      "0",
+      "-0.5"
+     ],
+     "style": "dashed",
+     "to": [
+      "4.3",
+      "-0.5"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 1,
+     "from": [
+      "4/3",
+      "0"
+     ],
+     "style": "dotted",
+     "to": [
+      "4/3",
+      "0.5"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 1,
+     "from": [
+      "8/3",
+      "0"
+     ],
+     "style": "dotted",
+     "to": [
+      "8/3",
+      "-0.5"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 3,
+     "from": [
+      "4",
+      "0"
+     ],
+     "style": "dotted",
+     "to": [
+      "4",
+      "-1"
+     ],
+     "type": "segment"
+    },
+    {
+     "arrow": true,
+     "color": 3,
+     "from": [
+      "0",
+      "1.12"
+     ],
+     "style": "solid",
+     "to": [
+      "4/3",
+      "1.12"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "2/3",
+      "1.12"
+     ],
+     "color": 3,
+     "offset": [
+      0,
+      10
+     ],
+     "text": "$\\frac{4}{3}$",
+     "type": "text"
+    },
+    {
+     "arrow": true,
+     "color": 3,
+     "from": [
+      "4",
+      "-1.12"
+     ],
+     "style": "solid",
+     "to": [
+      "8/3",
+      "-1.12"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "10/3",
+      "-1.12"
+     ],
+     "color": 3,
+     "offset": [
+      0,
+      -16
+     ],
+     "text": "$\\frac{4}{3}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "4/3",
+      "0.5"
+     ],
+     "color": 1,
+     "filled": false,
+     "type": "point"
+    },
+    {
+     "at": [
+      "8/3",
+      "-0.5"
+     ],
+     "color": 1,
+     "filled": false,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2",
+      "0"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "4/3",
+      "0"
+     ],
+     "color": 1,
+     "offset": [
+      0,
+      -20
+     ],
+     "text": "$\\frac{4}{3}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "8/3",
+      "0"
+     ],
+     "color": 1,
+     "offset": [
+      15,
+      -18
+     ],
+     "text": "$\\frac{8}{3}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "4/3",
+      "0.5"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      34,
+      34
+     ],
+     "text": "③ $(\\frac{4}{3}, \\frac{1}{2})$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "8/3",
+      "-0.5"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      -36,
+      -34
+     ],
+     "text": "④ $(\\frac{8}{3}, -\\frac{1}{2})$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2",
+      "0"
+     ],
+     "callout": true,
+     "color": 4,
+     "offset": [
+      68,
+      26
+     ],
+     "text": "자연수 $x=2$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "첫 구간 확대 (구간 $[0, 4]$)",
+   "xlim": [
+    "-0.6",
+    "4.6"
+   ],
+   "xticks": [
+    {
+     "at": "0",
+     "label": "0"
+    },
+    {
+     "at": "2",
+     "label": "2"
+    },
+    {
+     "at": "4",
+     "label": "4"
+    }
+   ],
+   "ylim": [
+    "-1.50",
+    "1.50"
+   ],
+   "yticks": [
+    {
+     "at": "-1",
+     "label": "-1"
+    },
+    {
+     "at": "-0.5",
+     "label": "$-\\frac{1}{2}$"
+    },
+    {
+     "at": "0.5",
+     "label": "$\\frac{1}{2}$"
+    },
+    {
+     "at": "1",
+     "label": "1"
+    }
+   ]
+  }
+ ]
+}

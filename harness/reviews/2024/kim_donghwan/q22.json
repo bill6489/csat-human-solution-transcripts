@@ -1,0 +1,70 @@
+{
+ "final": "pass",
+ "rounds": [
+  {
+   "round": 1,
+   "by": "mechanical",
+   "verdict": "revise",
+   "recall": 0.91,
+   "issues": [
+    {
+     "severity": "blocker",
+     "category": "format",
+     "where": "기계 검사",
+     "problem": "그림 1 렌더링 오류: ParseFatalException: Unknown symbol: \\le, found '\\'  (at char 8), (line:1, col:9)",
+     "fix": "지적된 항목을 고쳐라"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "by": "claude",
+   "verdict": "pass",
+   "recall": 0.91,
+   "issues": [
+    {
+     "severity": "minor",
+     "category": "figure",
+     "where": "fig1.png 왼쪽 위 패널, x=1/4 눈금 라벨",
+     "problem": "x=1/4에서 곡선으로 내려오는 빨간 점선이 축 아래의 '1/4' 라벨을 관통해 분자 '1'이 점선에 묻힌다. 왼쪽의 -1/4 라벨과 본문 ③ 설명으로 값은 알 수 있지만 글자가 겹친다.",
+     "fix": "1/4 라벨을 축 위쪽(점선이 없는 쪽)으로 옮기거나 점선 오른쪽으로 비켜 놓고 흰 배경 상자를 준다."
+    },
+    {
+     "severity": "minor",
+     "category": "figure",
+     "where": "fig1.png 나머지 세 패널의 축 라벨 r1, r3, -1(경우 1), α, -5/8, 1(경우 2)",
+     "problem": "근의 라벨이 교점 바로 아래에 있어 곡선이 글자 위를 지나간다. 읽을 수는 있으나 일부 획이 가려진다.",
+     "fix": "라벨을 곡선이 지나지 않는 쪽으로 좌우 오프셋하고 흰 배경을 넣는다. 예: r1, -1, -5/8은 축 위 왼쪽, r3, α, 1은 축 아래 오른쪽."
+    },
+    {
+     "severity": "minor",
+     "category": "figure",
+     "where": "fig1.png 네 패널의 x축",
+     "problem": "x축이 곡선 f(x)와 같은 파란색·비슷한 굵기로 덧그려져 있어 y=0도 그래프의 일부처럼 보일 수 있다.",
+     "fix": "x축을 y축과 같은 검정 가는 선으로 바꾸고 파란색은 f(x)에만 쓴다."
+    },
+    {
+     "severity": "minor",
+     "category": "stt",
+     "where": "[1:11:20] '같은 원리로' 및 교정 메모 1:11:31",
+     "problem": "자막 '같은 머리로'는 발음상 '같은 논리로'에 더 가깝다. 뜻은 같아 논리에는 영향이 없다.",
+     "fix": "본문과 교정 메모를 '같은 논리로'로 바꾼다."
+    },
+    {
+     "severity": "minor",
+     "category": "fidelity",
+     "where": "[1:04:55] 첫 문장",
+     "problem": "원 자막의 '수월합니다 오케이 좋습니다'가 표시 없이 빠졌다. 앞 문항의 마무리 발화로 보여 22번 풀이에는 영향이 없다.",
+     "fix": "첫머리에 '수월합니다. 오케이, 좋습니다.'를 되살리거나, 앞 문항 마무리라 생략했다고 메모에 적는다."
+    },
+    {
+     "severity": "minor",
+     "category": "format",
+     "where": "'복원된 풀이 그래프 / 도형'의 이미지 대체 텍스트",
+     "problem": "'2024 수능 공통 22번 — 2024 수능 공통 22번 삼차함수…'로 제목이 중복된다.",
+     "fix": "'2024 수능 공통 22번 — 삼차함수 $f(x)$ 그래프 추론 및 경우 분기'로 줄인다."
+    }
+   ]
+  }
+ ]
+}

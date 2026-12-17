@@ -1,0 +1,603 @@
+{
+ "title": "2024학년도 수능 공통 12번: g(x)의 최대 넓이와 분할 계산",
+ "panels": [
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 1,
+     "domain": [
+      "0",
+      "1.5"
+     ],
+     "expr": "x*(x-6)*(x-9)/9",
+     "expr2": "0",
+     "type": "fill"
+    },
+    {
+     "color": 1,
+     "domain": [
+      "1.5",
+      "57/8"
+     ],
+     "expr": "-x + 57/8",
+     "expr2": "0",
+     "type": "fill"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "-0.4",
+      "1.5"
+     ],
+     "expr": "x*(x-6)*(x-9)/9",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "1.5",
+      "9.7"
+     ],
+     "expr": "x*(x-6)*(x-9)/9",
+     "style": "dashed",
+     "type": "curve"
+    },
+    {
+     "color": 1,
+     "domain": [
+      "1.5",
+      "9.2"
+     ],
+     "expr": "-x + 57/8",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 2,
+     "from": [
+      "1.5",
+      "0"
+     ],
+     "style": "dashed",
+     "to": [
+      "1.5",
+      "45/8"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "1.5",
+      "45/8"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "0",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "6",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "9",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "1.5",
+      "45/8"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      -12,
+      22
+     ],
+     "text": "① $(t, f(t))$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "6.0",
+      "9/8"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      22,
+      24
+     ],
+     "text": "② 기울기 -1",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2.7",
+      "1.8"
+     ],
+     "callout": false,
+     "color": 1,
+     "offset": [
+      0,
+      0
+     ],
+     "text": "③ 둘러싸인 영역",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2.5",
+      "6.35"
+     ],
+     "callout": false,
+     "color": 0,
+     "offset": [
+      24,
+      14
+     ],
+     "text": "$y=f(x)$",
+     "type": "text"
+    }
+   ],
+   "equal": true,
+   "title": "임의의 t에서의 g(x)와 넓이",
+   "xlim": [
+    "-1",
+    "10.5"
+   ],
+   "xticks": [
+    {
+     "at": "0",
+     "label": "0"
+    },
+    {
+     "at": "1.5",
+     "label": "t"
+    },
+    {
+     "at": "6",
+     "label": "6"
+    },
+    {
+     "at": "9",
+     "label": "9"
+    }
+   ],
+   "ylim": [
+    "-2.8",
+    "8.2"
+   ],
+   "yticks": [
+    {
+     "at": "0",
+     "label": "0"
+    }
+   ]
+  },
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 4,
+     "domain": [
+      "0",
+      "3"
+     ],
+     "expr": "x*(x-6)*(x-9)/9",
+     "expr2": "0",
+     "type": "fill"
+    },
+    {
+     "color": 4,
+     "domain": [
+      "3",
+      "9"
+     ],
+     "expr": "-x + 9",
+     "expr2": "0",
+     "type": "fill"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "-0.4",
+      "9.7"
+     ],
+     "expr": "x*(x-6)*(x-9)/9",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 2,
+     "domain": [
+      "0.5",
+      "6.0"
+     ],
+     "expr": "-x + 5.5",
+     "style": "dashed",
+     "type": "curve"
+    },
+    {
+     "color": 2,
+     "domain": [
+      "1.0",
+      "7.7"
+     ],
+     "expr": "-x + 7.2",
+     "style": "dashed",
+     "type": "curve"
+    },
+    {
+     "color": 1,
+     "domain": [
+      "1.2",
+      "3"
+     ],
+     "expr": "-x + 9",
+     "style": "dashed",
+     "type": "curve"
+    },
+    {
+     "color": 1,
+     "domain": [
+      "3",
+      "9.7"
+     ],
+     "expr": "-x + 9",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 2,
+     "from": [
+      "3",
+      "0"
+     ],
+     "style": "dashed",
+     "to": [
+      "3",
+      "6"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "3",
+      "6"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "9",
+      "0"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "5.5",
+      "0"
+     ],
+     "callout": true,
+     "color": 2,
+     "offset": [
+      -26,
+      -24
+     ],
+     "text": "④ 아래쪽 직선들",
+     "type": "text"
+    },
+    {
+     "at": [
+      "3",
+      "6"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      22,
+      18
+     ],
+     "text": "⑤ 접점 $(3, 6)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1.6",
+      "1.6"
+     ],
+     "callout": false,
+     "color": 4,
+     "offset": [
+      0,
+      0
+     ],
+     "text": "⑥ 최대 넓이",
+     "type": "text"
+    }
+   ],
+   "equal": true,
+   "title": "기울기 -1 직선의 이동과 접할 때",
+   "xlim": [
+    "-1",
+    "10.5"
+   ],
+   "xticks": [
+    {
+     "at": "0",
+     "label": "0"
+    },
+    {
+     "at": "3",
+     "label": "3"
+    },
+    {
+     "at": "6",
+     "label": "6"
+    },
+    {
+     "at": "9",
+     "label": "9"
+    }
+   ],
+   "ylim": [
+    "-2.8",
+    "8.2"
+   ],
+   "yticks": [
+    {
+     "at": "6",
+     "label": "6"
+    }
+   ]
+  },
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 4,
+     "domain": [
+      "0",
+      "3"
+     ],
+     "expr": "x*(x-6)*(x-9)/9",
+     "expr2": "0",
+     "type": "fill"
+    },
+    {
+     "color": 1,
+     "filled": true,
+     "points": [
+      [
+       "3",
+       "0"
+      ],
+      [
+       "3",
+       "6"
+      ],
+      [
+       "9",
+       "0"
+      ]
+     ],
+     "type": "polygon"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "0",
+      "3"
+     ],
+     "expr": "x*(x-6)*(x-9)/9",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "3",
+      "9.7"
+     ],
+     "expr": "x*(x-6)*(x-9)/9",
+     "style": "dotted",
+     "type": "curve"
+    },
+    {
+     "color": 1,
+     "domain": [
+      "3",
+      "9"
+     ],
+     "expr": "-x + 9",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 2,
+     "from": [
+      "3",
+      "0"
+     ],
+     "style": "dashed",
+     "to": [
+      "3",
+      "6"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "3",
+      "6"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "9",
+      "0"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "3",
+      "0"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "3",
+      "6"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      14,
+      14
+     ],
+     "text": "$(3, 6)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "9",
+      "0"
+     ],
+     "callout": false,
+     "color": 1,
+     "offset": [
+      12,
+      -16
+     ],
+     "text": "$(9, 0)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "3",
+      "3"
+     ],
+     "callout": false,
+     "color": 2,
+     "offset": [
+      10,
+      0
+     ],
+     "text": "$6$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "6",
+      "0"
+     ],
+     "callout": false,
+     "color": 2,
+     "offset": [
+      -10,
+      -20
+     ],
+     "text": "밑변 $6$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "6.0",
+      "1.4"
+     ],
+     "callout": false,
+     "color": 1,
+     "offset": [
+      0,
+      0
+     ],
+     "text": "⑦ 넓이 $18$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1.5",
+      "2.4"
+     ],
+     "callout": false,
+     "color": 4,
+     "offset": [
+      0,
+      0
+     ],
+     "text": "⑧ $\\frac{57}{4}$",
+     "type": "text"
+    }
+   ],
+   "equal": true,
+   "title": "t=3일 때 최대 넓이 분할 계산",
+   "xlim": [
+    "-1",
+    "10.5"
+   ],
+   "xticks": [
+    {
+     "at": "0",
+     "label": "0"
+    },
+    {
+     "at": "3",
+     "label": "3"
+    },
+    {
+     "at": "6",
+     "label": "6"
+    },
+    {
+     "at": "9",
+     "label": "9"
+    }
+   ],
+   "ylim": [
+    "-2.8",
+    "8.2"
+   ],
+   "yticks": [
+    {
+     "at": "6",
+     "label": "6"
+    }
+   ]
+  }
+ ]
+}

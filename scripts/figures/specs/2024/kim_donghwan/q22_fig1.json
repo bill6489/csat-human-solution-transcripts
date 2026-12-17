@@ -1,0 +1,627 @@
+{
+ "title": "2024 수능 공통 22번 삼차함수 $f(x)$ 그래프 추론 및 경우 분기",
+ "panels": [
+  {
+   "axes": true,
+   "elements": [
+    {
+     "at": "0",
+     "color": 0,
+     "style": "solid",
+     "type": "hline"
+    },
+    {
+     "color": 2,
+     "domain": [
+      "-0.8",
+      "0"
+     ],
+     "expr": "x**3 - 0.64*x",
+     "expr2": "0",
+     "type": "fill"
+    },
+    {
+     "color": 3,
+     "domain": [
+      "0",
+      "0.8"
+     ],
+     "expr": "x**3 - 0.64*x",
+     "expr2": "0",
+     "type": "fill"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "-1.12",
+      "1.12"
+     ],
+     "expr": "x**3 - 0.64*x",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 1,
+     "domain": [
+      "-0.8/sqrt(3)",
+      "0.8/sqrt(3)"
+     ],
+     "expr": "x**3 - 0.64*x",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 1,
+     "from": [
+      "-0.25",
+      "0"
+     ],
+     "style": "dashed",
+     "to": [
+      "-0.25",
+      "0.144375"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 1,
+     "from": [
+      "0.25",
+      "0"
+     ],
+     "style": "dashed",
+     "to": [
+      "0.25",
+      "-0.144375"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "-0.25",
+      "0.144375"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "0.25",
+      "-0.144375"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "-0.96",
+      "-0.270336"
+     ],
+     "callout": true,
+     "color": 4,
+     "offset": [
+      -26,
+      -12
+     ],
+     "text": "① $f(x)<0$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0.96",
+      "0.270336"
+     ],
+     "callout": true,
+     "color": 4,
+     "offset": [
+      18,
+      -14
+     ],
+     "text": "② $f(x)>0$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-0.15",
+      "0.092625"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      22,
+      34
+     ],
+     "text": "③ $f'(x)<0$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-0.5",
+      "0.195"
+     ],
+     "callout": true,
+     "color": 2,
+     "offset": [
+      -24,
+      28
+     ],
+     "text": "④ $f(x)>0$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0.5",
+      "-0.195"
+     ],
+     "callout": true,
+     "color": 3,
+     "offset": [
+      20,
+      -28
+     ],
+     "text": "⑤ $f(x)<0$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "부호 영역과 감소 구간",
+   "xlim": [
+    "-1.45",
+    "1.45"
+   ],
+   "xticks": [
+    {
+     "at": "-0.25",
+     "label": "$-\\frac{1}{4}$"
+    },
+    {
+     "at": "0.25",
+     "label": "$\\frac{1}{4}$"
+    }
+   ],
+   "ylim": [
+    "-0.55",
+    "0.55"
+   ],
+   "yticks": []
+  },
+  {
+   "axes": true,
+   "elements": [
+    {
+     "at": "0",
+     "color": 0,
+     "style": "solid",
+     "type": "hline"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "-1.12",
+      "1.12"
+     ],
+     "expr": "x**3 - 0.64*x",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 2,
+     "from": [
+      "-1.4",
+      "0"
+     ],
+     "style": "solid",
+     "to": [
+      "-0.8",
+      "0"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 3,
+     "from": [
+      "0.8",
+      "0"
+     ],
+     "style": "solid",
+     "to": [
+      "1.4",
+      "0"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "-0.8",
+      "0"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "0",
+      "0"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "0.8",
+      "0"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "0",
+      "0"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      20,
+      28
+     ],
+     "text": "⑥ $x=0$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-1.1",
+      "0"
+     ],
+     "callout": true,
+     "color": 2,
+     "offset": [
+      6,
+      32
+     ],
+     "text": "⑦ $-1$ 가능 영역",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1.1",
+      "0"
+     ],
+     "callout": true,
+     "color": 3,
+     "offset": [
+      -16,
+      -34
+     ],
+     "text": "⑧ $1$ 가능 영역",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "$f(0)=0$ 확정 및 $-1, 1$의 가능 영역",
+   "xlim": [
+    "-1.45",
+    "1.45"
+   ],
+   "xticks": [
+    {
+     "at": "-0.8",
+     "label": "$r_1$"
+    },
+    {
+     "at": "0",
+     "label": "$0$"
+    },
+    {
+     "at": "0.8",
+     "label": "$r_3$"
+    }
+   ],
+   "ylim": [
+    "-0.55",
+    "0.55"
+   ],
+   "yticks": []
+  },
+  {
+   "axes": true,
+   "elements": [
+    {
+     "at": "0",
+     "color": 0,
+     "style": "solid",
+     "type": "hline"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "-1.23",
+      "0.98"
+     ],
+     "expr": "x*(x+1)*(x-0.7)",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 4,
+     "from": [
+      "0.7",
+      "0"
+     ],
+     "style": "dashed",
+     "to": [
+      "1.4",
+      "0"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "-1",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "0",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "0.7",
+      "0"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "1",
+      "0"
+     ],
+     "color": 4,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "-0.125",
+      "0"
+     ],
+     "color": 1,
+     "filled": false,
+     "type": "point"
+    },
+    {
+     "at": [
+      "0.7",
+      "0"
+     ],
+     "callout": true,
+     "color": 2,
+     "offset": [
+      -14,
+      -34
+     ],
+     "text": "⑨ $\\alpha$ ($0<\\alpha\\leq 1$)",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-0.125",
+      "0"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      14,
+      34
+     ],
+     "text": "⑩ $\\alpha=-\\frac{1}{8}<0$ (모순)",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "경우 1: $f(x)=x(x+1)(x-\\alpha)$",
+   "xlim": [
+    "-1.45",
+    "1.45"
+   ],
+   "xticks": [
+    {
+     "at": "-1",
+     "label": "$-1$"
+    },
+    {
+     "at": "0",
+     "label": "$0$"
+    },
+    {
+     "at": "0.7",
+     "label": "$\\alpha$"
+    },
+    {
+     "at": "1",
+     "label": "$1$"
+    }
+   ],
+   "ylim": [
+    "-0.55",
+    "0.55"
+   ],
+   "yticks": []
+  },
+  {
+   "axes": true,
+   "elements": [
+    {
+     "at": "0",
+     "color": 0,
+     "style": "solid",
+     "type": "hline"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "-0.91",
+      "1.18"
+     ],
+     "expr": "x*(x-1)*(x+5/8)",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 2,
+     "from": [
+      "-1",
+      "0"
+     ],
+     "style": "dashed",
+     "to": [
+      "0",
+      "0"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "-1",
+      "0"
+     ],
+     "color": 4,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "-0.625",
+      "0"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "0",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "1",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "-0.25",
+      "15/128"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "0.25",
+      "-21/128"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "-0.625",
+      "0"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      -10,
+      30
+     ],
+     "text": "⑪ $\\alpha=-\\frac{5}{8}\\in[-1,0)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-0.25",
+      "15/128"
+     ],
+     "callout": true,
+     "color": 3,
+     "offset": [
+      24,
+      20
+     ],
+     "text": "$f'(-\\frac{1}{4})=-\\frac{1}{4}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0.25",
+      "-21/128"
+     ],
+     "callout": true,
+     "color": 3,
+     "offset": [
+      -26,
+      -24
+     ],
+     "text": "$f'(\\frac{1}{4})<0$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "경우 2(확정): $f(x)=x(x-1)(x+\\frac{5}{8})$",
+   "xlim": [
+    "-1.35",
+    "1.45"
+   ],
+   "xticks": [
+    {
+     "at": "-1",
+     "label": "$-1$"
+    },
+    {
+     "at": "-0.625",
+     "label": "$-\\frac{5}{8}$"
+    },
+    {
+     "at": "0",
+     "label": "$0$"
+    },
+    {
+     "at": "1",
+     "label": "$1$"
+    }
+   ],
+   "ylim": [
+    "-0.48",
+    "0.38"
+   ],
+   "yticks": []
+  }
+ ]
+}

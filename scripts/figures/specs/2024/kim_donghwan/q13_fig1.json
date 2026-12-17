@@ -1,0 +1,362 @@
+{
+ "title": "2024학년도 수능 공통 13번 도형 및 풀이 지시 대상",
+ "panels": [
+  {
+   "axes": false,
+   "elements": [
+    {
+     "color": 2,
+     "filled": true,
+     "points": [
+      [
+       "3/sqrt(13)",
+       "6*sqrt(3)/sqrt(13)"
+      ],
+      [
+       "sqrt(13)",
+       "0"
+      ],
+      [
+       "(109-5*sqrt(16*sqrt(6)-11))/(8*sqrt(13))",
+       "(49+3*sqrt(16*sqrt(6)-11))*sqrt(3)/(8*sqrt(13))"
+      ]
+     ],
+     "type": "polygon"
+    },
+    {
+     "center": [
+      "(40+3*sqrt(6))/(5*sqrt(13))",
+      "(3*sqrt(3)+sqrt(2))/sqrt(13)"
+     ],
+     "color": 3,
+     "r": "6*sqrt(3)/5",
+     "style": "solid",
+     "type": "circle"
+    },
+    {
+     "color": 0,
+     "from": [
+      "0",
+      "0"
+     ],
+     "style": "solid",
+     "to": [
+      "3/sqrt(13)",
+      "6*sqrt(3)/sqrt(13)"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 0,
+     "from": [
+      "0",
+      "0"
+     ],
+     "style": "solid",
+     "to": [
+      "sqrt(13)",
+      "0"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 0,
+     "from": [
+      "3/sqrt(13)",
+      "6*sqrt(3)/sqrt(13)"
+     ],
+     "style": "solid",
+     "to": [
+      "(109-5*sqrt(16*sqrt(6)-11))/(8*sqrt(13))",
+      "(49+3*sqrt(16*sqrt(6)-11))*sqrt(3)/(8*sqrt(13))"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 0,
+     "from": [
+      "sqrt(13)",
+      "0"
+     ],
+     "style": "solid",
+     "to": [
+      "(109-5*sqrt(16*sqrt(6)-11))/(8*sqrt(13))",
+      "(49+3*sqrt(16*sqrt(6)-11))*sqrt(3)/(8*sqrt(13))"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 1,
+     "from": [
+      "3/sqrt(13)",
+      "6*sqrt(3)/sqrt(13)"
+     ],
+     "style": "solid",
+     "to": [
+      "sqrt(13)",
+      "0"
+     ],
+     "type": "segment"
+    },
+    {
+     "center": [
+      "3/sqrt(13)",
+      "6*sqrt(3)/sqrt(13)"
+     ],
+     "color": 1,
+     "domain": [
+      "-106.1",
+      "-46.1"
+     ],
+     "r": "0.55",
+     "style": "solid",
+     "type": "arc"
+    },
+    {
+     "center": [
+      "(109-5*sqrt(16*sqrt(6)-11))/(8*sqrt(13))",
+      "(49+3*sqrt(16*sqrt(6)-11))*sqrt(3)/(8*sqrt(13))"
+     ],
+     "color": 4,
+     "domain": [
+      "206.6",
+      "280.9"
+     ],
+     "r": "0.55",
+     "style": "solid",
+     "type": "arc"
+    },
+    {
+     "at": [
+      "3/sqrt(13)",
+      "6*sqrt(3)/sqrt(13)"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "0",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "sqrt(13)",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "(109-5*sqrt(16*sqrt(6)-11))/(8*sqrt(13))",
+      "(49+3*sqrt(16*sqrt(6)-11))*sqrt(3)/(8*sqrt(13))"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "3/sqrt(13)",
+      "6*sqrt(3)/sqrt(13)"
+     ],
+     "color": 0,
+     "offset": [
+      -14,
+      6
+     ],
+     "text": "A",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0",
+      "0"
+     ],
+     "color": 0,
+     "offset": [
+      -12,
+      -12
+     ],
+     "text": "B",
+     "type": "text"
+    },
+    {
+     "at": [
+      "sqrt(13)",
+      "0"
+     ],
+     "color": 0,
+     "offset": [
+      10,
+      -12
+     ],
+     "text": "C",
+     "type": "text"
+    },
+    {
+     "at": [
+      "(109-5*sqrt(16*sqrt(6)-11))/(8*sqrt(13))",
+      "(49+3*sqrt(16*sqrt(6)-11))*sqrt(3)/(8*sqrt(13))"
+     ],
+     "color": 0,
+     "offset": [
+      4,
+      12
+     ],
+     "text": "D",
+     "type": "text"
+    },
+    {
+     "at": [
+      "3/(2*sqrt(13))",
+      "3*sqrt(3)/sqrt(13)"
+     ],
+     "color": 0,
+     "offset": [
+      -14,
+      2
+     ],
+     "text": "$3$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0.95",
+      "0"
+     ],
+     "color": 0,
+     "offset": [
+      0,
+      -16
+     ],
+     "text": "$\\sqrt{13}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "3/sqrt(13)+0.22",
+      "6*sqrt(3)/sqrt(13)-0.82"
+     ],
+     "color": 1,
+     "offset": [
+      0,
+      0
+     ],
+     "text": "$\\frac{\\pi}{3}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1.20",
+      "0.75"
+     ],
+     "color": 0,
+     "offset": [
+      0,
+      0
+     ],
+     "text": "$S_1$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "8/sqrt(13)",
+      "3*sqrt(3)/sqrt(13)"
+     ],
+     "color": 1,
+     "offset": [
+      -18,
+      -18
+     ],
+     "text": "① $x=4$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2.42",
+      "2.18"
+     ],
+     "color": 2,
+     "offset": [
+      0,
+      0
+     ],
+     "text": "② $S_2$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2.48",
+      "3.14"
+     ],
+     "color": 4,
+     "offset": [
+      0,
+      0
+     ],
+     "text": "③ $\\theta$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "(133-5*sqrt(16*sqrt(6)-11))/(16*sqrt(13))",
+      "(97+3*sqrt(16*sqrt(6)-11))*sqrt(3)/(16*sqrt(13))"
+     ],
+     "callout": true,
+     "color": 5,
+     "offset": [
+      -14,
+      26
+     ],
+     "text": "④ $a$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "(213-5*sqrt(16*sqrt(6)-11))/(16*sqrt(13))",
+      "(49+3*sqrt(16*sqrt(6)-11))*sqrt(3)/(16*sqrt(13))"
+     ],
+     "color": 5,
+     "offset": [
+      16,
+      4
+     ],
+     "text": "⑤ $b$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "(40+3*sqrt(6))/(5*sqrt(13))+9/5",
+      "(3*sqrt(3)+sqrt(2))/sqrt(13)+3*sqrt(3)/5"
+     ],
+     "callout": true,
+     "color": 3,
+     "offset": [
+      22,
+      14
+     ],
+     "text": "외접원 ($R$)",
+     "type": "text"
+    }
+   ],
+   "equal": true,
+   "title": "사각형 ABCD와 △ACD의 외접원",
+   "xlim": [
+    "-0.7",
+    "5.8"
+   ],
+   "ylim": [
+    "-0.8",
+    "4.7"
+   ]
+  }
+ ]
+}

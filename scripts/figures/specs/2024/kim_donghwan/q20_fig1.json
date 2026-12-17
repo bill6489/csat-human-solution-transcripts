@@ -1,0 +1,534 @@
+{
+ "title": "2024학년도 수능 공통 20번 그래프 개형 및 기하 구조",
+ "panels": [
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 0,
+     "domain": [
+      "-1.52",
+      "2.60"
+     ],
+     "expr": "-x**3 + sqrt(5/2)*x**2 + 2*x",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 1,
+     "domain": [
+      "-0.85",
+      "2.15"
+     ],
+     "expr": "2*x",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 5,
+     "from": [
+      "sqrt(5/2)/3",
+      "0"
+     ],
+     "style": "dotted",
+     "to": [
+      "sqrt(5/2)/3",
+      "2*(sqrt(5/2))**3/27 + 2*sqrt(5/2)/3"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 5,
+     "from": [
+      "sqrt(5/2)",
+      "0"
+     ],
+     "style": "dotted",
+     "to": [
+      "sqrt(5/2)",
+      "2*sqrt(5/2)"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "0",
+      "0"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "sqrt(5/2)/3",
+      "2*(sqrt(5/2))**3/27 + 2*sqrt(5/2)/3"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "sqrt(5/2)",
+      "2*sqrt(5/2)"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "-1.42",
+      "-(-1.42)**3 + sqrt(5/2)*(-1.42)**2 + 2*(-1.42)"
+     ],
+     "color": 0,
+     "offset": [
+      26,
+      8
+     ],
+     "text": "$y=f(x)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1.90",
+      "3.80"
+     ],
+     "color": 1,
+     "offset": [
+      -52,
+      10
+     ],
+     "text": "접선 $y=2x$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-0.18",
+      "-(-0.18)**3 + sqrt(5/2)*(-0.18)**2 + 2*(-0.18)"
+     ],
+     "callout": true,
+     "color": 4,
+     "offset": [
+      -70,
+      -24
+     ],
+     "text": "① 변곡점 왼쪽",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1.05",
+      "-(1.05)**3 + sqrt(5/2)*(1.05)**2 + 2*(1.05)"
+     ],
+     "callout": true,
+     "color": 4,
+     "offset": [
+      -65,
+      30
+     ],
+     "text": "② 변곡점 오른쪽",
+     "type": "text"
+    },
+    {
+     "at": [
+      "sqrt(5/2)/3",
+      "2*(sqrt(5/2))**3/27 + 2*sqrt(5/2)/3"
+     ],
+     "callout": true,
+     "color": 2,
+     "offset": [
+      -58,
+      18
+     ],
+     "text": "③ 변곡점 ($x=\\frac{a}{3}$)",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0",
+      "0"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      36,
+      -34
+     ],
+     "text": "④ $\\mathrm{O}(0,0)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "sqrt(5/2)",
+      "2*sqrt(5/2)"
+     ],
+     "callout": true,
+     "color": 3,
+     "offset": [
+      26,
+      6
+     ],
+     "text": "⑤ $\\mathrm{A}(a,2a)$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "삼차함수 개형과 변곡점·접점 위치 ($a=\\sqrt{5/2}$)",
+   "xlim": [
+    "-1.8",
+    "3.0"
+   ],
+   "xticks": [
+    {
+     "at": "0",
+     "label": "$0$"
+    },
+    {
+     "at": "sqrt(5/2)/3",
+     "label": "$\\frac{a}{3}$"
+    },
+    {
+     "at": "sqrt(5/2)",
+     "label": "$a$"
+    }
+   ],
+   "ylim": [
+    "-1.8",
+    "4.4"
+   ],
+   "yticks": [
+    {
+     "at": "0",
+     "label": "$0$"
+    },
+    {
+     "at": "2*sqrt(5/2)",
+     "label": "$2a$"
+    }
+   ]
+  },
+  {
+   "axes": true,
+   "elements": [
+    {
+     "center": [
+      "5*sqrt(5/2)/2",
+      "0"
+     ],
+     "color": 4,
+     "r": "5*sqrt(5/2)/2",
+     "style": "dashed",
+     "type": "circle"
+    },
+    {
+     "color": 1,
+     "from": [
+      "0",
+      "0"
+     ],
+     "style": "solid",
+     "to": [
+      "sqrt(5/2)",
+      "2*sqrt(5/2)"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 2,
+     "from": [
+      "sqrt(5/2)",
+      "2*sqrt(5/2)"
+     ],
+     "style": "solid",
+     "to": [
+      "5*sqrt(5/2)",
+      "0"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 0,
+     "from": [
+      "0",
+      "0"
+     ],
+     "style": "solid",
+     "to": [
+      "5*sqrt(5/2)",
+      "0"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 3,
+     "from": [
+      "sqrt(5/2)",
+      "2*sqrt(5/2)"
+     ],
+     "style": "dashed",
+     "to": [
+      "sqrt(5/2)",
+      "0"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 5,
+     "from": [
+      "sqrt(5/2) - 0.45/sqrt(5)",
+      "2*sqrt(5/2) - 0.9/sqrt(5)"
+     ],
+     "style": "solid",
+     "to": [
+      "sqrt(5/2) + 0.45/sqrt(5)",
+      "2*sqrt(5/2) - 1.35/sqrt(5)"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 5,
+     "from": [
+      "sqrt(5/2) + 0.45/sqrt(5)",
+      "2*sqrt(5/2) - 1.35/sqrt(5)"
+     ],
+     "style": "solid",
+     "to": [
+      "sqrt(5/2) + 0.9/sqrt(5)",
+      "2*sqrt(5/2) - 0.45/sqrt(5)"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 3,
+     "from": [
+      "sqrt(5/2)",
+      "0.35"
+     ],
+     "style": "solid",
+     "to": [
+      "sqrt(5/2) + 0.35",
+      "0.35"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 3,
+     "from": [
+      "sqrt(5/2) + 0.35",
+      "0.35"
+     ],
+     "style": "solid",
+     "to": [
+      "sqrt(5/2) + 0.35",
+      "0"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "0",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "sqrt(5/2)",
+      "2*sqrt(5/2)"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "5*sqrt(5/2)",
+      "0"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "sqrt(5/2)",
+      "0"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "0",
+      "0"
+     ],
+     "color": 0,
+     "offset": [
+      -26,
+      -16
+     ],
+     "text": "$\\mathrm{O}(0,0)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "sqrt(5/2)",
+      "2*sqrt(5/2)"
+     ],
+     "color": 1,
+     "offset": [
+      -22,
+      18
+     ],
+     "text": "$\\mathrm{A}(a,2a)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "5*sqrt(5/2)",
+      "0"
+     ],
+     "callout": true,
+     "color": 2,
+     "offset": [
+      24,
+      14
+     ],
+     "text": "⑥ $\\mathrm{B}(5a,0)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "sqrt(5/2) + 0.45/sqrt(5)",
+      "2*sqrt(5/2) - 1.35/sqrt(5)"
+     ],
+     "callout": true,
+     "color": 5,
+     "offset": [
+      48,
+      26
+     ],
+     "text": "⑦ $90^\\circ$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "sqrt(5/2)/2",
+      "0"
+     ],
+     "color": 0,
+     "offset": [
+      0,
+      -18
+     ],
+     "text": "⑧ $a$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "sqrt(5/2)",
+      "sqrt(5/2)"
+     ],
+     "color": 3,
+     "offset": [
+      20,
+      0
+     ],
+     "text": "⑨ $2a$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "3*sqrt(5/2)",
+      "0"
+     ],
+     "color": 0,
+     "offset": [
+      0,
+      -18
+     ],
+     "text": "⑩ $4a$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "sqrt(5/2)/2",
+      "sqrt(5/2)"
+     ],
+     "color": 1,
+     "offset": [
+      -38,
+      12
+     ],
+     "text": "기울기 $2$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "3*sqrt(5/2)",
+      "sqrt(5/2)"
+     ],
+     "color": 2,
+     "offset": [
+      28,
+      22
+     ],
+     "text": "기울기 $-\\frac{1}{2}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "5*sqrt(5/2)/2",
+      "-5*sqrt(5/2)/2"
+     ],
+     "color": 4,
+     "offset": [
+      0,
+      14
+     ],
+     "text": "지름 $\\mathrm{OB}$인 원",
+     "type": "text"
+    }
+   ],
+   "equal": true,
+   "title": "지름 $\\mathrm{OB}$인 원과 직각삼각형 $\\mathrm{OAB}$",
+   "xlim": [
+    "-1.5",
+    "10.6"
+   ],
+   "xticks": [
+    {
+     "at": "0",
+     "label": "$0$"
+    },
+    {
+     "at": "sqrt(5/2)",
+     "label": "$a$"
+    },
+    {
+     "at": "5*sqrt(5/2)",
+     "label": "$5a$"
+    }
+   ],
+   "ylim": [
+    "-4.6",
+    "4.8"
+   ],
+   "yticks": [
+    {
+     "at": "0",
+     "label": "$0$"
+    },
+    {
+     "at": "2*sqrt(5/2)",
+     "label": "$2a$"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,144 @@
+{
+ "year": 2026,
+ "lecturer": "eohfficial",
+ "channel_name": "어피셜 수학",
+ "title": "2026학년도 수능 수학 전문항 해설 (공통, 확통, 미적분)",
+ "video_id": "LMqpyIMOMqE",
+ "url": "https://www.youtube.com/watch?v=LMqpyIMOMqE",
+ "video_duration_seconds": 6844,
+ "caption": "auto-generated",
+ "questions": {
+  "1": {
+   "video_id": "LMqpyIMOMqE",
+   "raw": "raw/2026/LMqpyIMOMqE_eohfficial_raw.json",
+   "start_sec": 69.2,
+   "end_sec": 85.1
+  },
+  "2": {
+   "video_id": "LMqpyIMOMqE",
+   "raw": "raw/2026/LMqpyIMOMqE_eohfficial_raw.json",
+   "start_sec": 85.1,
+   "end_sec": 101.8
+  },
+  "3": {
+   "video_id": "LMqpyIMOMqE",
+   "raw": "raw/2026/LMqpyIMOMqE_eohfficial_raw.json",
+   "start_sec": 101.8,
+   "end_sec": 127.5
+  },
+  "4": {
+   "video_id": "LMqpyIMOMqE",
+   "raw": "raw/2026/LMqpyIMOMqE_eohfficial_raw.json",
+   "start_sec": 127.5,
+   "end_sec": 153.8
+  },
+  "5": {
+   "video_id": "LMqpyIMOMqE",
+   "raw": "raw/2026/LMqpyIMOMqE_eohfficial_raw.json",
+   "start_sec": 153.8,
+   "end_sec": 182.4
+  },
+  "6": {
+   "video_id": "LMqpyIMOMqE",
+   "raw": "raw/2026/LMqpyIMOMqE_eohfficial_raw.json",
+   "start_sec": 182.4,
+   "end_sec": 261.2
+  },
+  "7": {
+   "video_id": "LMqpyIMOMqE",
+   "raw": "raw/2026/LMqpyIMOMqE_eohfficial_raw.json",
+   "start_sec": 261.2,
+   "end_sec": 296.5
+  },
+  "8": {
+   "video_id": "LMqpyIMOMqE",
+   "raw": "raw/2026/LMqpyIMOMqE_eohfficial_raw.json",
+   "start_sec": 296.5,
+   "end_sec": 375.9
+  },
+  "9": {
+   "video_id": "LMqpyIMOMqE",
+   "raw": "raw/2026/LMqpyIMOMqE_eohfficial_raw.json",
+   "start_sec": 375.9,
+   "end_sec": 554.6
+  },
+  "10": {
+   "video_id": "LMqpyIMOMqE",
+   "raw": "raw/2026/LMqpyIMOMqE_eohfficial_raw.json",
+   "start_sec": 554.6,
+   "end_sec": 774.9
+  },
+  "11": {
+   "video_id": "LMqpyIMOMqE",
+   "raw": "raw/2026/LMqpyIMOMqE_eohfficial_raw.json",
+   "start_sec": 774.9,
+   "end_sec": 1032.6
+  },
+  "12": {
+   "video_id": "LMqpyIMOMqE",
+   "raw": "raw/2026/LMqpyIMOMqE_eohfficial_raw.json",
+   "start_sec": 1032.6,
+   "end_sec": 1141.5
+  },
+  "13": {
+   "video_id": "LMqpyIMOMqE",
+   "raw": "raw/2026/LMqpyIMOMqE_eohfficial_raw.json",
+   "start_sec": 1141.5,
+   "end_sec": 1325.1
+  },
+  "14": {
+   "video_id": "LMqpyIMOMqE",
+   "raw": "raw/2026/LMqpyIMOMqE_eohfficial_raw.json",
+   "start_sec": 1325.1,
+   "end_sec": 1665.4
+  },
+  "15": {
+   "video_id": "LMqpyIMOMqE",
+   "raw": "raw/2026/LMqpyIMOMqE_eohfficial_raw.json",
+   "start_sec": 1665.4,
+   "end_sec": 2198.8
+  },
+  "16": {
+   "video_id": "LMqpyIMOMqE",
+   "raw": "raw/2026/LMqpyIMOMqE_eohfficial_raw.json",
+   "start_sec": 2198.8,
+   "end_sec": 2217.9
+  },
+  "17": {
+   "video_id": "LMqpyIMOMqE",
+   "raw": "raw/2026/LMqpyIMOMqE_eohfficial_raw.json",
+   "start_sec": 2217.9,
+   "end_sec": 2243
+  },
+  "18": {
+   "video_id": "LMqpyIMOMqE",
+   "raw": "raw/2026/LMqpyIMOMqE_eohfficial_raw.json",
+   "start_sec": 2243,
+   "end_sec": 2295.8
+  },
+  "19": {
+   "video_id": "LMqpyIMOMqE",
+   "raw": "raw/2026/LMqpyIMOMqE_eohfficial_raw.json",
+   "start_sec": 2295.8,
+   "end_sec": 2438.8
+  },
+  "20": {
+   "video_id": "LMqpyIMOMqE",
+   "raw": "raw/2026/LMqpyIMOMqE_eohfficial_raw.json",
+   "start_sec": 2438.8,
+   "end_sec": 2713
+  },
+  "21": {
+   "video_id": "LMqpyIMOMqE",
+   "raw": "raw/2026/LMqpyIMOMqE_eohfficial_raw.json",
+   "start_sec": 2713,
+   "end_sec": 3440.2
+  },
+  "22": {
+   "video_id": "LMqpyIMOMqE",
+   "raw": "raw/2026/LMqpyIMOMqE_eohfficial_raw.json",
+   "start_sec": 3440.2,
+   "end_sec": 3731.1
+  }
+ }
+}

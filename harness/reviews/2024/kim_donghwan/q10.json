@@ -1,0 +1,49 @@
+{
+ "final": "pass",
+ "rounds": [
+  {
+   "round": 1,
+   "by": "mechanical",
+   "verdict": "revise",
+   "recall": 0.826,
+   "issues": [
+    {
+     "severity": "blocker",
+     "category": "format",
+     "where": "기계 검사",
+     "problem": "그림 1 렌더링 오류: ParseFatalException: Unknown symbol: \\ge, found '\\'  (at char 2), (line:1, col:3)",
+     "fix": "지적된 항목을 고쳐라"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "by": "claude",
+   "verdict": "pass",
+   "recall": 0.826,
+   "issues": [
+    {
+     "severity": "minor",
+     "category": "figure",
+     "where": "fig1.png 왼쪽·오른쪽 그래프의 가로축 라벨",
+     "problem": "두 그래프 모두 변수는 t인데 가로축 이름이 x로 표시되어 있다. 본문과 그림 설명은 't축', 't절편'이라고 부른다.",
+     "fix": "두 그래프의 가로축 라벨을 x에서 t로 바꾼다."
+    },
+    {
+     "severity": "minor",
+     "category": "figure",
+     "where": "fig1.png 오른쪽 그래프 제목",
+     "problem": "제목은 (2≤t≤6)인데 직선은 t≈1.2부터 t≈6.6까지 그려져 있어 범위 표기와 맞지 않는다.",
+     "fix": "제목의 범위를 (t≥0)으로 바꾸거나 범위 표기를 지운다. 또는 직선을 [2,6]에서만 실선으로 그린다."
+    },
+    {
+     "severity": "minor",
+     "category": "figure",
+     "where": "fig1.png 오른쪽 그래프의 눈금 '2'와 세로축 눈금 '0'",
+     "problem": "t=2의 세로 점선이 눈금 숫자 '2'를 관통하고, 세로축의 '0'은 가로축 선과 겹친다. 읽을 수는 있으나 깔끔하지 않다.",
+     "fix": "눈금 '2'를 점선 왼쪽으로 옮기거나 흰 배경을 넣고, 세로축의 '0' 눈금은 지워 원점 표기를 하나만 남긴다."
+    }
+   ]
+  }
+ ]
+}

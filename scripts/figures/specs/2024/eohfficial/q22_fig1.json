@@ -1,0 +1,503 @@
+{
+ "title": "f(0)의 부호 분석과 f(0)=0 도출",
+ "panels": [
+  {
+   "axes": false,
+   "elements": [
+    {
+     "color": 0,
+     "domain": [
+      "-0.95",
+      "1.2"
+     ],
+     "expr": "x**3 - 3/8*x**2 - 5/8*x + 0.1",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 1,
+     "from": [
+      "-0.48",
+      "0.2171875 + 0.25*0.23"
+     ],
+     "style": "dashed",
+     "to": [
+      "-0.02",
+      "0.2171875 - 0.25*0.23"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 2,
+     "from": [
+      "0.07",
+      "-0.0640625 + 5/8*0.18"
+     ],
+     "style": "dashed",
+     "to": [
+      "0.43",
+      "-0.0640625 - 5/8*0.18"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "-1/4",
+      "0.2171875"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "0",
+      "0.1"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "1/4",
+      "-0.0640625"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "-1/4",
+      "0.2171875"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      -18,
+      22
+     ],
+     "text": "② $x=-\\frac{1}{4}$ ($f'=-\\frac{1}{4}$)",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0",
+      "0.1"
+     ],
+     "callout": true,
+     "color": 3,
+     "offset": [
+      22,
+      22
+     ],
+     "text": "③ $x=0$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1/4",
+      "-0.0640625"
+     ],
+     "callout": true,
+     "color": 2,
+     "offset": [
+      -30,
+      -28
+     ],
+     "text": "① $x=\\frac{1}{4}$ ($f'<0$)",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1.05",
+      "0.19"
+     ],
+     "color": 0,
+     "offset": [
+      8,
+      -4
+     ],
+     "text": "$y=f(x)$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "감소 구간과 x=0의 위치",
+   "xlim": [
+    "-1.0",
+    "1.3"
+   ],
+   "ylim": [
+    "-0.45",
+    "0.55"
+   ]
+  },
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 0,
+     "domain": [
+      "-3.2",
+      "3.4"
+     ],
+     "expr": "x**3 - 5/2*x**2 - 27/16*x + 117/8",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 2,
+     "from": [
+      "-3",
+      "0"
+     ],
+     "style": "dotted",
+     "to": [
+      "-3",
+      "-29.8125"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 1,
+     "from": [
+      "-1",
+      "0"
+     ],
+     "style": "dotted",
+     "to": [
+      "-1",
+      "12.8125"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 3,
+     "from": [
+      "0",
+      "0"
+     ],
+     "style": "dotted",
+     "to": [
+      "0",
+      "14.625"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "-3",
+      "-29.8125"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "-2",
+      "0"
+     ],
+     "color": 4,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "-1",
+      "12.8125"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "0",
+      "14.625"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "-2",
+      "0"
+     ],
+     "callout": true,
+     "color": 4,
+     "offset": [
+      14,
+      -22
+     ],
+     "text": "④ $f(-2)=0$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-1",
+      "12.8125"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      -48,
+      12
+     ],
+     "text": "$f(-1)>0$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0",
+      "14.625"
+     ],
+     "callout": true,
+     "color": 3,
+     "offset": [
+      16,
+      14
+     ],
+     "text": "$f(0)>0$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-3",
+      "-29.8125"
+     ],
+     "callout": true,
+     "color": 2,
+     "offset": [
+      16,
+      4
+     ],
+     "text": "$f(-3)<0$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1.5",
+      "-18"
+     ],
+     "color": 2,
+     "text": "$f(-3)f(-1)<0$ (모순)",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "f(0)>0 가정 시 모순",
+   "xlim": [
+    "-3.6",
+    "3.5"
+   ],
+   "xticks": [
+    {
+     "at": "-3",
+     "label": "-3"
+    },
+    {
+     "at": "-2",
+     "label": "-2"
+    },
+    {
+     "at": "-1",
+     "label": "-1"
+    },
+    {
+     "at": "0",
+     "label": "0"
+    }
+   ],
+   "ylim": [
+    "-35",
+    "24"
+   ],
+   "yticks": [
+    {
+     "at": "0",
+     "label": "0"
+    }
+   ]
+  },
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 0,
+     "domain": [
+      "-1.45",
+      "3.15"
+     ],
+     "expr": "x**3 - x**2 - 15/16*x - 17/8",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 2,
+     "from": [
+      "1",
+      "0"
+     ],
+     "style": "dotted",
+     "to": [
+      "1",
+      "-3.0625"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 1,
+     "from": [
+      "3",
+      "0"
+     ],
+     "style": "dotted",
+     "to": [
+      "3",
+      "13.0625"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "0",
+      "-2.125"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "1",
+      "-3.0625"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2",
+      "0"
+     ],
+     "color": 4,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "3",
+      "13.0625"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "0",
+      "-2.125"
+     ],
+     "callout": true,
+     "color": 3,
+     "offset": [
+      -46,
+      12
+     ],
+     "text": "$f(0)<0$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1",
+      "-3.0625"
+     ],
+     "callout": true,
+     "color": 2,
+     "offset": [
+      8,
+      -22
+     ],
+     "text": "$f(1)<0$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2",
+      "0"
+     ],
+     "callout": true,
+     "color": 4,
+     "offset": [
+      -44,
+      22
+     ],
+     "text": "⑤ $f(2)=0$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "3",
+      "13.0625"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      -52,
+      -4
+     ],
+     "text": "$f(3)>0$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-0.2",
+      "8.5"
+     ],
+     "color": 2,
+     "text": "$f(1)f(3)<0$ (모순)",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "f(0)<0 가정 시 모순",
+   "xlim": [
+    "-1.6",
+    "3.6"
+   ],
+   "xticks": [
+    {
+     "at": "0",
+     "label": "0"
+    },
+    {
+     "at": "1",
+     "label": "1"
+    },
+    {
+     "at": "2",
+     "label": "2"
+    },
+    {
+     "at": "3",
+     "label": "3"
+    }
+   ],
+   "ylim": [
+    "-7",
+    "16"
+   ],
+   "yticks": [
+    {
+     "at": "0",
+     "label": "0"
+    }
+   ]
+  }
+ ]
+}

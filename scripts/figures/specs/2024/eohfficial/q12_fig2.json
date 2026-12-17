@@ -1,0 +1,554 @@
+{
+ "title": "접선 조건($f'(t)=-1$) 비교와 최대 넓이 영역 ($t=3$)",
+ "panels": [
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 0,
+     "domain": [
+      "-0.2",
+      "9.6"
+     ],
+     "expr": "x*(x-6)*(x-9)/9",
+     "style": "dashed",
+     "type": "curve"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "0",
+      "1.5"
+     ],
+     "expr": "x*(x-6)*(x-9)/9",
+     "expr2": "0",
+     "type": "fill"
+    },
+    {
+     "color": 1,
+     "filled": true,
+     "points": [
+      [
+       "1.5",
+       "0"
+      ],
+      [
+       "1.5",
+       "45/8"
+      ],
+      [
+       "57/8",
+       "0"
+      ]
+     ],
+     "type": "polygon"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "0",
+      "1.5"
+     ],
+     "expr": "x*(x-6)*(x-9)/9",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 1,
+     "from": [
+      "1.5",
+      "45/8"
+     ],
+     "style": "solid",
+     "to": [
+      "57/8",
+      "0"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 2,
+     "from": [
+      "0.3",
+      "7/4*(0.3-1.5)+45/8"
+     ],
+     "style": "solid",
+     "to": [
+      "3.1",
+      "7/4*(3.1-1.5)+45/8"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 3,
+     "from": [
+      "3",
+      "6"
+     ],
+     "style": "dashed",
+     "to": [
+      "9",
+      "0"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "1.5",
+      "45/8"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "3",
+      "6"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2.7",
+      "7/4*(2.7-1.5)+45/8"
+     ],
+     "callout": true,
+     "color": 2,
+     "offset": [
+      10,
+      6
+     ],
+     "text": "⑥ 접선($m>-1$)",
+     "type": "text"
+    },
+    {
+     "at": [
+      "4.5",
+      "57/8-4.5"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      -48,
+      -22
+     ],
+     "text": "⑦ 기울기 $-1$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "6.8",
+      "2.2"
+     ],
+     "callout": true,
+     "color": 3,
+     "offset": [
+      10,
+      18
+     ],
+     "text": "$y=-x+9$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "$t<3$ ($t=1.5$, $f'(t)>-1$)",
+   "xlim": [
+    "-0.8",
+    "10.2"
+   ],
+   "xticks": [
+    {
+     "at": "0",
+     "label": "$0$"
+    },
+    {
+     "at": "3",
+     "label": "$3$"
+    },
+    {
+     "at": "6",
+     "label": "$6$"
+    },
+    {
+     "at": "9",
+     "label": "$9$"
+    }
+   ],
+   "ylim": [
+    "-2.5",
+    "9.5"
+   ]
+  },
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 0,
+     "domain": [
+      "-0.2",
+      "9.6"
+     ],
+     "expr": "x*(x-6)*(x-9)/9",
+     "style": "dashed",
+     "type": "curve"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "0",
+      "4.5"
+     ],
+     "expr": "x*(x-6)*(x-9)/9",
+     "expr2": "0",
+     "type": "fill"
+    },
+    {
+     "color": 1,
+     "filled": true,
+     "points": [
+      [
+       "4.5",
+       "0"
+      ],
+      [
+       "4.5",
+       "27/8"
+      ],
+      [
+       "63/8",
+       "0"
+      ]
+     ],
+     "type": "polygon"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "0",
+      "4.5"
+     ],
+     "expr": "x*(x-6)*(x-9)/9",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 1,
+     "from": [
+      "4.5",
+      "27/8"
+     ],
+     "style": "solid",
+     "to": [
+      "63/8",
+      "0"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 3,
+     "from": [
+      "3",
+      "6"
+     ],
+     "style": "dashed",
+     "to": [
+      "9",
+      "0"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "4.5",
+      "27/8"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "3",
+      "6"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "4.5",
+      "27/8"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      -52,
+      -24
+     ],
+     "text": "⑧ $t>3$ 지점",
+     "type": "text"
+    },
+    {
+     "at": [
+      "6.5",
+      "2.5"
+     ],
+     "callout": true,
+     "color": 3,
+     "offset": [
+      12,
+      20
+     ],
+     "text": "$y=-x+9$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "$t>3$ ($t=4.5$, 접선 아래)",
+   "xlim": [
+    "-0.8",
+    "10.2"
+   ],
+   "xticks": [
+    {
+     "at": "0",
+     "label": "$0$"
+    },
+    {
+     "at": "3",
+     "label": "$3$"
+    },
+    {
+     "at": "6",
+     "label": "$6$"
+    },
+    {
+     "at": "9",
+     "label": "$9$"
+    }
+   ],
+   "ylim": [
+    "-2.5",
+    "9.5"
+   ]
+  },
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 0,
+     "domain": [
+      "-0.2",
+      "9.6"
+     ],
+     "expr": "x*(x-6)*(x-9)/9",
+     "style": "dashed",
+     "type": "curve"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "0",
+      "3"
+     ],
+     "expr": "x*(x-6)*(x-9)/9",
+     "expr2": "0",
+     "type": "fill"
+    },
+    {
+     "color": 3,
+     "filled": true,
+     "points": [
+      [
+       "3",
+       "0"
+      ],
+      [
+       "3",
+       "6"
+      ],
+      [
+       "9",
+       "0"
+      ]
+     ],
+     "type": "polygon"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "0",
+      "3"
+     ],
+     "expr": "x*(x-6)*(x-9)/9",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 3,
+     "from": [
+      "1.5",
+      "7.5"
+     ],
+     "style": "dotted",
+     "to": [
+      "3",
+      "6"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 3,
+     "from": [
+      "3",
+      "6"
+     ],
+     "style": "solid",
+     "to": [
+      "9",
+      "0"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 5,
+     "from": [
+      "3",
+      "0"
+     ],
+     "style": "dashed",
+     "to": [
+      "3",
+      "6"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 5,
+     "from": [
+      "0",
+      "6"
+     ],
+     "style": "dashed",
+     "to": [
+      "3",
+      "6"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "3",
+      "6"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "9",
+      "0"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "3",
+      "6"
+     ],
+     "callout": true,
+     "color": 3,
+     "offset": [
+      18,
+      18
+     ],
+     "text": "⑨ $(3,6)$ 접점",
+     "type": "text"
+    },
+    {
+     "at": [
+      "5.3",
+      "1.6"
+     ],
+     "callout": false,
+     "color": 3,
+     "offset": [
+      0,
+      0
+     ],
+     "text": "⑩ 삼각형 넓이 $18$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1.5",
+      "2.3"
+     ],
+     "callout": false,
+     "color": 0,
+     "offset": [
+      0,
+      0
+     ],
+     "text": "$\\int_0^3 f(x)dx$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "9",
+      "0"
+     ],
+     "callout": true,
+     "color": 3,
+     "offset": [
+      -4,
+      18
+     ],
+     "text": "$(9,0)$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "최대 넓이 ($t=3$, 접선 $y=-x+9$)",
+   "xlim": [
+    "-0.8",
+    "10.2"
+   ],
+   "xticks": [
+    {
+     "at": "0",
+     "label": "$0$"
+    },
+    {
+     "at": "3",
+     "label": "$3$"
+    },
+    {
+     "at": "6",
+     "label": "$6$"
+    },
+    {
+     "at": "9",
+     "label": "$9$"
+    }
+   ],
+   "ylim": [
+    "-2.5",
+    "9.5"
+   ],
+   "yticks": [
+    {
+     "at": "6",
+     "label": "$6$"
+    }
+   ]
+  }
+ ]
+}

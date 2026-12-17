@@ -1,0 +1,181 @@
+{
+ "title": "도함수 $y=f'(x)$의 그래프와 부호 변화",
+ "panels": [
+  {
+   "axes": true,
+   "elements": [
+    {
+     "at": "0",
+     "color": 4,
+     "style": "dashed",
+     "type": "hline"
+    },
+    {
+     "color": 2,
+     "domain": [
+      "-3.8",
+      "-2"
+     ],
+     "expr": "x**2-4*x-12",
+     "expr2": "0",
+     "type": "fill"
+    },
+    {
+     "color": 1,
+     "domain": [
+      "-2",
+      "6"
+     ],
+     "expr": "x**2-4*x-12",
+     "expr2": "0",
+     "type": "fill"
+    },
+    {
+     "color": 2,
+     "domain": [
+      "6",
+      "7.8"
+     ],
+     "expr": "x**2-4*x-12",
+     "expr2": "0",
+     "type": "fill"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "-3.8",
+      "7.8"
+     ],
+     "expr": "x**2-4*x-12",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "at": [
+      "-2",
+      "0"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "6",
+      "0"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "3",
+      "-15"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      24,
+      -14
+     ],
+     "text": "① $y=f'(x)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-2",
+      "0"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      -20,
+      -22
+     ],
+     "text": "$\\alpha=-2$ (극대)",
+     "type": "text"
+    },
+    {
+     "at": [
+      "6",
+      "0"
+     ],
+     "callout": true,
+     "color": 3,
+     "offset": [
+      12,
+      -22
+     ],
+     "text": "② $\\beta=6$ (극소)",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-3.1",
+      "4"
+     ],
+     "color": 2,
+     "offset": [
+      0,
+      0
+     ],
+     "text": "$+$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2",
+      "-7"
+     ],
+     "color": 1,
+     "offset": [
+      0,
+      0
+     ],
+     "text": "$-$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "7.1",
+      "4"
+     ],
+     "color": 2,
+     "offset": [
+      0,
+      0
+     ],
+     "text": "$+$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "$f'(x) = x^2 - 4x - 12 = (x+2)(x-6)$",
+   "xlim": [
+    "-5",
+    "9.5"
+   ],
+   "xticks": [
+    {
+     "at": "-2",
+     "label": "$-2$"
+    },
+    {
+     "at": "6",
+     "label": "$6$"
+    }
+   ],
+   "ylim": [
+    "-23",
+    "18"
+   ],
+   "yticks": [
+    {
+     "at": "0",
+     "label": "$0$"
+    }
+   ]
+  }
+ ]
+}

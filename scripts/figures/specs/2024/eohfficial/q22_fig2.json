@@ -1,0 +1,534 @@
+{
+ "title": "f(0)=0일 때의 모순과 세 가지 케이스 분류",
+ "panels": [
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 0,
+     "domain": [
+      "-1.12",
+      "1.12"
+     ],
+     "expr": "x*(x+0.65)*(x-0.75)",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 2,
+     "from": [
+      "-1",
+      "0"
+     ],
+     "style": "dotted",
+     "to": [
+      "-1",
+      "-0.6125"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 1,
+     "from": [
+      "1",
+      "0"
+     ],
+     "style": "dotted",
+     "to": [
+      "1",
+      "0.4125"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "-1",
+      "-0.6125"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "0",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "1",
+      "0.4125"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "-1",
+      "-0.6125"
+     ],
+     "callout": true,
+     "color": 2,
+     "offset": [
+      14,
+      0
+     ],
+     "text": "$f(-1)<0$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1",
+      "0.4125"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      -54,
+      12
+     ],
+     "text": "$f(1)>0$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-0.55",
+      "0.52"
+     ],
+     "color": 2,
+     "text": "⑥ $f(-1)f(1)<0$ (모순)",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "모순: -1<α<0<β<1",
+   "xlim": [
+    "-1.4",
+    "1.4"
+   ],
+   "xticks": [
+    {
+     "at": "-1",
+     "label": "-1"
+    },
+    {
+     "at": "0",
+     "label": "0"
+    },
+    {
+     "at": "1",
+     "label": "1"
+    }
+   ],
+   "ylim": [
+    "-0.95",
+    "0.85"
+   ],
+   "yticks": [
+    {
+     "at": "0",
+     "label": "0"
+    }
+   ]
+  },
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 0,
+     "domain": [
+      "-1.25",
+      "1.25"
+     ],
+     "expr": "x*(x+1)*(x-1)",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "at": [
+      "-1",
+      "0"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "0",
+      "0"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "1",
+      "0"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "0",
+      "0.58"
+     ],
+     "color": 0,
+     "text": "⑦ 대칭 개형",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-0.15",
+      "-0.62"
+     ],
+     "color": 2,
+     "text": "$f'(-\\frac{1}{4})=-\\frac{13}{16}\\neq -\\frac{1}{4}$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "케이스 1: x(x+1)(x-1)",
+   "xlim": [
+    "-1.45",
+    "1.45"
+   ],
+   "xticks": [
+    {
+     "at": "-1",
+     "label": "-1"
+    },
+    {
+     "at": "0",
+     "label": "0"
+    },
+    {
+     "at": "1",
+     "label": "1"
+    }
+   ],
+   "ylim": [
+    "-0.85",
+    "0.85"
+   ],
+   "yticks": [
+    {
+     "at": "0",
+     "label": "0"
+    }
+   ]
+  },
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 0,
+     "domain": [
+      "-1.06",
+      "1.26"
+     ],
+     "expr": "x*(x-1)*(x+5/8)",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 4,
+     "from": [
+      "-1",
+      "0"
+     ],
+     "style": "dotted",
+     "to": [
+      "-1",
+      "-0.75"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "-5/8",
+      "0"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "0",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "1",
+      "0"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "1/8",
+      "-21/256"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "-1",
+      "-0.75"
+     ],
+     "color": 4,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "-5/8",
+      "0"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      -26,
+      26
+     ],
+     "text": "⑩ $\\alpha=-\\frac{5}{8}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1/8",
+      "-21/256"
+     ],
+     "callout": true,
+     "color": 3,
+     "offset": [
+      18,
+      28
+     ],
+     "text": "⑧ 변곡점",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-1",
+      "-0.75"
+     ],
+     "callout": true,
+     "color": 4,
+     "offset": [
+      14,
+      -4
+     ],
+     "text": "$f(-1)<0$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1",
+      "0"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      10,
+      -24
+     ],
+     "text": "$f(1)=0$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "케이스 2: x(x-1)(x-α) [정답]",
+   "xlim": [
+    "-1.4",
+    "1.45"
+   ],
+   "xticks": [
+    {
+     "at": "-1",
+     "label": "-1"
+    },
+    {
+     "at": "0",
+     "label": "0"
+    },
+    {
+     "at": "1",
+     "label": "1"
+    }
+   ],
+   "ylim": [
+    "-0.95",
+    "0.75"
+   ],
+   "yticks": [
+    {
+     "at": "0",
+     "label": "0"
+    }
+   ]
+  },
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 0,
+     "domain": [
+      "-1.26",
+      "1.06"
+     ],
+     "expr": "x*(x+1)*(x-5/8)",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 4,
+     "from": [
+      "1",
+      "0"
+     ],
+     "style": "dotted",
+     "to": [
+      "1",
+      "0.75"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "-1",
+      "0"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "0",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "5/8",
+      "0"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "1",
+      "0.75"
+     ],
+     "color": 4,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "5/8",
+      "0"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      22,
+      -24
+     ],
+     "text": "⑪ $\\beta$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-1",
+      "0"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      -14,
+      30
+     ],
+     "text": "⑨ $f(-1)=0$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1",
+      "0.75"
+     ],
+     "callout": true,
+     "color": 4,
+     "offset": [
+      -48,
+      -2
+     ],
+     "text": "$f(1)>0$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-0.2",
+      "-0.55"
+     ],
+     "color": 2,
+     "text": "$\\beta=-\\frac{1}{8}<0$ (모순)",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "케이스 3: x(x+1)(x-β)",
+   "xlim": [
+    "-1.45",
+    "1.4"
+   ],
+   "xticks": [
+    {
+     "at": "-1",
+     "label": "-1"
+    },
+    {
+     "at": "0",
+     "label": "0"
+    },
+    {
+     "at": "1",
+     "label": "1"
+    }
+   ],
+   "ylim": [
+    "-0.75",
+    "0.95"
+   ],
+   "yticks": [
+    {
+     "at": "0",
+     "label": "0"
+    }
+   ]
+  }
+ ]
+}

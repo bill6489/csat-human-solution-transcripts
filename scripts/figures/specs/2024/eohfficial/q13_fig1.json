@@ -1,0 +1,377 @@
+{
+ "title": "사각형 ABCD의 변·각·넓이 및 외접원 설정",
+ "panels": [
+  {
+   "axes": false,
+   "elements": [
+    {
+     "center": [
+      "(40+3*sqrt(6))/(5*sqrt(13))",
+      "(3*sqrt(3)+sqrt(2))/sqrt(13)"
+     ],
+     "color": 2,
+     "r": "6*sqrt(3)/5",
+     "style": "solid",
+     "type": "circle"
+    },
+    {
+     "color": 0,
+     "from": [
+      "0",
+      "0"
+     ],
+     "style": "solid",
+     "to": [
+      "sqrt(13)",
+      "0"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 0,
+     "from": [
+      "0",
+      "0"
+     ],
+     "style": "solid",
+     "to": [
+      "3/sqrt(13)",
+      "6*sqrt(3)/sqrt(13)"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 0,
+     "from": [
+      "3/sqrt(13)",
+      "6*sqrt(3)/sqrt(13)"
+     ],
+     "style": "solid",
+     "to": [
+      "(109/8-5/2*sqrt(sqrt(6)-11/16))/sqrt(13)",
+      "sqrt(3)*(49/8+3/2*sqrt(sqrt(6)-11/16))/sqrt(13)"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 0,
+     "from": [
+      "sqrt(13)",
+      "0"
+     ],
+     "style": "solid",
+     "to": [
+      "(109/8-5/2*sqrt(sqrt(6)-11/16))/sqrt(13)",
+      "sqrt(3)*(49/8+3/2*sqrt(sqrt(6)-11/16))/sqrt(13)"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 1,
+     "from": [
+      "3/sqrt(13)",
+      "6*sqrt(3)/sqrt(13)"
+     ],
+     "style": "solid",
+     "to": [
+      "sqrt(13)",
+      "0"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 2,
+     "from": [
+      "(40+3*sqrt(6))/(5*sqrt(13))",
+      "(3*sqrt(3)+sqrt(2))/sqrt(13)"
+     ],
+     "style": "dashed",
+     "to": [
+      "(40+3*sqrt(6))/(5*sqrt(13))+9/5",
+      "(3*sqrt(3)+sqrt(2))/sqrt(13)+3*sqrt(3)/5"
+     ],
+     "type": "segment"
+    },
+    {
+     "center": [
+      "3/sqrt(13)",
+      "6*sqrt(3)/sqrt(13)"
+     ],
+     "color": 3,
+     "domain": [
+      "253.9",
+      "313.9"
+     ],
+     "r": "0.5",
+     "style": "solid",
+     "type": "arc"
+    },
+    {
+     "center": [
+      "(109/8-5/2*sqrt(sqrt(6)-11/16))/sqrt(13)",
+      "sqrt(3)*(49/8+3/2*sqrt(sqrt(6)-11/16))/sqrt(13)"
+     ],
+     "color": 4,
+     "domain": [
+      "206.64",
+      "280.85"
+     ],
+     "r": "0.5",
+     "style": "solid",
+     "type": "arc"
+    },
+    {
+     "at": [
+      "0",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "sqrt(13)",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "3/sqrt(13)",
+      "6*sqrt(3)/sqrt(13)"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "(109/8-5/2*sqrt(sqrt(6)-11/16))/sqrt(13)",
+      "sqrt(3)*(49/8+3/2*sqrt(sqrt(6)-11/16))/sqrt(13)"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "(40+3*sqrt(6))/(5*sqrt(13))",
+      "(3*sqrt(3)+sqrt(2))/sqrt(13)"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "0",
+      "0"
+     ],
+     "color": 0,
+     "offset": [
+      -12,
+      -12
+     ],
+     "text": "$B$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "sqrt(13)",
+      "0"
+     ],
+     "color": 0,
+     "offset": [
+      10,
+      -12
+     ],
+     "text": "$C$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "3/sqrt(13)",
+      "6*sqrt(3)/sqrt(13)"
+     ],
+     "color": 0,
+     "offset": [
+      -14,
+      8
+     ],
+     "text": "$A$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "(109/8-5/2*sqrt(sqrt(6)-11/16))/sqrt(13)",
+      "sqrt(3)*(49/8+3/2*sqrt(sqrt(6)-11/16))/sqrt(13)"
+     ],
+     "color": 0,
+     "offset": [
+      0,
+      12
+     ],
+     "text": "$D$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "(40+3*sqrt(6))/(5*sqrt(13))",
+      "(3*sqrt(3)+sqrt(2))/sqrt(13)"
+     ],
+     "color": 2,
+     "offset": [
+      4,
+      -13
+     ],
+     "text": "$O$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "3/(2*sqrt(13))",
+      "3*sqrt(3)/sqrt(13)"
+     ],
+     "color": 0,
+     "offset": [
+      -14,
+      4
+     ],
+     "text": "$3$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "sqrt(13)/2",
+      "0"
+     ],
+     "color": 0,
+     "offset": [
+      0,
+      -16
+     ],
+     "text": "$\\sqrt{13}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1.845",
+      "3.391"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      -26,
+      26
+     ],
+     "text": "① $a$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "3.34",
+      "1.36"
+     ],
+     "color": 0,
+     "offset": [
+      14,
+      -4
+     ],
+     "text": "$b$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "3.85",
+      "2.55"
+     ],
+     "color": 2,
+     "offset": [
+      4,
+      -10
+     ],
+     "text": "$R$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1.03",
+      "2.05"
+     ],
+     "color": 3,
+     "offset": [
+      0,
+      0
+     ],
+     "text": "② $60^\\circ$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1.18",
+      "0.75"
+     ],
+     "color": 0,
+     "offset": [
+      0,
+      0
+     ],
+     "text": "③ $S_1$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2.15",
+      "2.40"
+     ],
+     "color": 0,
+     "offset": [
+      0,
+      0
+     ],
+     "text": "④ $S_2$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2.50",
+      "3.14"
+     ],
+     "color": 4,
+     "offset": [
+      0,
+      0
+     ],
+     "text": "⑤ $\\theta$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2.22",
+      "1.44"
+     ],
+     "color": 1,
+     "offset": [
+      -20,
+      -14
+     ],
+     "text": "⑥ $x=4$",
+     "type": "text"
+    }
+   ],
+   "equal": true,
+   "title": "사각형 ABCD와 삼각형 ACD의 외접원",
+   "xlim": [
+    "-1.0",
+    "5.3"
+   ],
+   "ylim": [
+    "-0.9",
+    "4.6"
+   ]
+  }
+ ]
+}

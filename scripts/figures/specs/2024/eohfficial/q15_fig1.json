@@ -1,0 +1,969 @@
+{
+ "title": "$a_6=1, 2$ 역추적 수형도 및 열 이동 재활용",
+ "panels": [
+  {
+   "axes": false,
+   "elements": [
+    {
+     "at": [
+      "-1.1",
+      "8.2"
+     ],
+     "color": 0,
+     "text": "$a_6=1$:",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0",
+      "8.2"
+     ],
+     "color": 0,
+     "text": "$a_6$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1.5",
+      "8.2"
+     ],
+     "color": 0,
+     "text": "$a_5$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "3",
+      "8.2"
+     ],
+     "color": 0,
+     "text": "$a_4$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "4.5",
+      "8.2"
+     ],
+     "color": 0,
+     "text": "$a_3$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "6",
+      "8.2"
+     ],
+     "color": 0,
+     "text": "$a_2$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "7.5",
+      "8.2"
+     ],
+     "color": 0,
+     "text": "$a_1$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-1.1",
+      "7.5"
+     ],
+     "color": 1,
+     "text": "$a_6=2$:",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1.5",
+      "7.5"
+     ],
+     "color": 1,
+     "text": "$a_6$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "3",
+      "7.5"
+     ],
+     "color": 1,
+     "text": "$a_5$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "4.5",
+      "7.5"
+     ],
+     "color": 1,
+     "text": "$a_4$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "6",
+      "7.5"
+     ],
+     "color": 1,
+     "text": "$a_3$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "7.5",
+      "7.5"
+     ],
+     "color": 1,
+     "text": "$a_2$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "9.2",
+      "7.5"
+     ],
+     "color": 1,
+     "text": "$a_1$",
+     "type": "text"
+    },
+    {
+     "color": 5,
+     "from": [
+      "-1.5",
+      "7.1"
+     ],
+     "style": "dashed",
+     "to": [
+      "10.2",
+      "7.1"
+     ],
+     "type": "segment"
+    },
+    {
+     "arrow": true,
+     "color": 0,
+     "from": [
+      "0",
+      "3.375"
+     ],
+     "to": [
+      "1.5",
+      "3.375"
+     ],
+     "type": "segment"
+    },
+    {
+     "arrow": true,
+     "color": 0,
+     "from": [
+      "1.5",
+      "3.375"
+     ],
+     "to": [
+      "3",
+      "5"
+     ],
+     "type": "segment"
+    },
+    {
+     "arrow": true,
+     "color": 0,
+     "from": [
+      "1.5",
+      "3.375"
+     ],
+     "to": [
+      "3",
+      "1.75"
+     ],
+     "type": "segment"
+    },
+    {
+     "arrow": true,
+     "color": 0,
+     "from": [
+      "3",
+      "5"
+     ],
+     "to": [
+      "4.5",
+      "5"
+     ],
+     "type": "segment"
+    },
+    {
+     "arrow": true,
+     "color": 0,
+     "from": [
+      "3",
+      "1.75"
+     ],
+     "to": [
+      "4.5",
+      "1.75"
+     ],
+     "type": "segment"
+    },
+    {
+     "arrow": true,
+     "color": 0,
+     "from": [
+      "4.5",
+      "5"
+     ],
+     "to": [
+      "6",
+      "6"
+     ],
+     "type": "segment"
+    },
+    {
+     "arrow": true,
+     "color": 0,
+     "from": [
+      "4.5",
+      "5"
+     ],
+     "to": [
+      "6",
+      "4"
+     ],
+     "type": "segment"
+    },
+    {
+     "arrow": true,
+     "color": 0,
+     "from": [
+      "4.5",
+      "1.75"
+     ],
+     "to": [
+      "6",
+      "2.5"
+     ],
+     "type": "segment"
+    },
+    {
+     "arrow": true,
+     "color": 0,
+     "from": [
+      "4.5",
+      "1.75"
+     ],
+     "to": [
+      "6",
+      "1"
+     ],
+     "type": "segment"
+    },
+    {
+     "arrow": true,
+     "color": 0,
+     "from": [
+      "6",
+      "6"
+     ],
+     "to": [
+      "7.5",
+      "6"
+     ],
+     "type": "segment"
+    },
+    {
+     "arrow": true,
+     "color": 0,
+     "from": [
+      "6",
+      "4"
+     ],
+     "to": [
+      "7.5",
+      "4"
+     ],
+     "type": "segment"
+    },
+    {
+     "arrow": true,
+     "color": 0,
+     "from": [
+      "6",
+      "2.5"
+     ],
+     "to": [
+      "7.5",
+      "2.5"
+     ],
+     "type": "segment"
+    },
+    {
+     "arrow": true,
+     "color": 0,
+     "from": [
+      "6",
+      "1"
+     ],
+     "to": [
+      "7.5",
+      "1"
+     ],
+     "type": "segment"
+    },
+    {
+     "arrow": true,
+     "color": 1,
+     "from": [
+      "7.5",
+      "6"
+     ],
+     "to": [
+      "9.2",
+      "6.5"
+     ],
+     "type": "segment"
+    },
+    {
+     "arrow": true,
+     "color": 1,
+     "from": [
+      "7.5",
+      "6"
+     ],
+     "to": [
+      "9.2",
+      "5.5"
+     ],
+     "type": "segment"
+    },
+    {
+     "arrow": true,
+     "color": 1,
+     "from": [
+      "7.5",
+      "4"
+     ],
+     "to": [
+      "9.2",
+      "4.5"
+     ],
+     "type": "segment"
+    },
+    {
+     "arrow": true,
+     "color": 1,
+     "from": [
+      "7.5",
+      "4"
+     ],
+     "to": [
+      "9.2",
+      "3.5"
+     ],
+     "type": "segment"
+    },
+    {
+     "arrow": true,
+     "color": 1,
+     "from": [
+      "7.5",
+      "2.5"
+     ],
+     "to": [
+      "9.2",
+      "2.5"
+     ],
+     "type": "segment"
+    },
+    {
+     "arrow": true,
+     "color": 1,
+     "from": [
+      "7.5",
+      "1"
+     ],
+     "to": [
+      "9.2",
+      "1.5"
+     ],
+     "type": "segment"
+    },
+    {
+     "arrow": true,
+     "color": 1,
+     "from": [
+      "7.5",
+      "1"
+     ],
+     "to": [
+      "9.2",
+      "0.5"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "0",
+      "3.375"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "1.5",
+      "3.375"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "3",
+      "5"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "3",
+      "1.75"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "4.5",
+      "5"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "4.5",
+      "1.75"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "6",
+      "6"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "6",
+      "4"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "6",
+      "2.5"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "6",
+      "1"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "7.5",
+      "6"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "7.5",
+      "4"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "7.5",
+      "2.5"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "7.5",
+      "1"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "9.2",
+      "6.5"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "9.2",
+      "5.5"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "9.2",
+      "4.5"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "9.2",
+      "3.5"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "9.2",
+      "2.5"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "9.2",
+      "1.5"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "9.2",
+      "0.5"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "0",
+      "3.375"
+     ],
+     "color": 0,
+     "offset": [
+      0,
+      8
+     ],
+     "text": "$1$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1.5",
+      "3.375"
+     ],
+     "color": 1,
+     "offset": [
+      0,
+      8
+     ],
+     "text": "$2$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "3",
+      "5"
+     ],
+     "color": 0,
+     "offset": [
+      0,
+      8
+     ],
+     "text": "$1$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "3",
+      "1.75"
+     ],
+     "color": 0,
+     "offset": [
+      0,
+      8
+     ],
+     "text": "$4$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "4.5",
+      "5"
+     ],
+     "color": 0,
+     "offset": [
+      0,
+      8
+     ],
+     "text": "$2$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "4.5",
+      "1.75"
+     ],
+     "color": 0,
+     "offset": [
+      0,
+      8
+     ],
+     "text": "$8$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "6",
+      "6"
+     ],
+     "color": 0,
+     "offset": [
+      0,
+      8
+     ],
+     "text": "$1$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "6",
+      "4"
+     ],
+     "color": 0,
+     "offset": [
+      0,
+      8
+     ],
+     "text": "$4$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "6",
+      "2.5"
+     ],
+     "color": 0,
+     "offset": [
+      0,
+      8
+     ],
+     "text": "$3$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "6",
+      "1"
+     ],
+     "color": 0,
+     "offset": [
+      0,
+      8
+     ],
+     "text": "$16$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "7.5",
+      "6"
+     ],
+     "color": 0,
+     "offset": [
+      0,
+      8
+     ],
+     "text": "$2$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "7.5",
+      "4"
+     ],
+     "color": 0,
+     "offset": [
+      0,
+      8
+     ],
+     "text": "$8$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "7.5",
+      "2.5"
+     ],
+     "color": 0,
+     "offset": [
+      0,
+      8
+     ],
+     "text": "$6$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "7.5",
+      "1"
+     ],
+     "color": 0,
+     "offset": [
+      0,
+      8
+     ],
+     "text": "$32$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "9.2",
+      "6.5"
+     ],
+     "color": 1,
+     "offset": [
+      10,
+      -3
+     ],
+     "text": "$1$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "9.2",
+      "5.5"
+     ],
+     "color": 1,
+     "offset": [
+      10,
+      -3
+     ],
+     "text": "$4$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "9.2",
+      "4.5"
+     ],
+     "color": 1,
+     "offset": [
+      10,
+      -3
+     ],
+     "text": "$3$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "9.2",
+      "3.5"
+     ],
+     "color": 1,
+     "offset": [
+      10,
+      -3
+     ],
+     "text": "$16$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "9.2",
+      "2.5"
+     ],
+     "color": 1,
+     "offset": [
+      10,
+      -3
+     ],
+     "text": "$12$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "9.2",
+      "1.5"
+     ],
+     "color": 1,
+     "offset": [
+      10,
+      -3
+     ],
+     "text": "$5$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "9.2",
+      "0.5"
+     ],
+     "color": 1,
+     "offset": [
+      10,
+      -3
+     ],
+     "text": "$64$",
+     "type": "text"
+    },
+    {
+     "color": 0,
+     "filled": false,
+     "points": [
+      [
+       "7.05",
+       "0.4"
+      ],
+      [
+       "7.95",
+       "0.4"
+      ],
+      [
+       "7.95",
+       "6.8"
+      ],
+      [
+       "7.05",
+       "6.8"
+      ]
+     ],
+     "style": "dashed",
+     "type": "polygon"
+    },
+    {
+     "color": 1,
+     "filled": false,
+     "points": [
+      [
+       "8.9",
+       "0.15"
+      ],
+      [
+       "10.15",
+       "0.15"
+      ],
+      [
+       "10.15",
+       "6.85"
+      ],
+      [
+       "8.9",
+       "6.85"
+      ]
+     ],
+     "style": "dashed",
+     "type": "polygon"
+    },
+    {
+     "at": [
+      "1.5",
+      "3.375"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      -15,
+      -38
+     ],
+     "text": "① 새 $a_6=2$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "9.5",
+      "0.15"
+     ],
+     "color": 1,
+     "offset": [
+      4,
+      -18
+     ],
+     "text": "② 합 105",
+     "type": "text"
+    },
+    {
+     "at": [
+      "7.5",
+      "0.4"
+     ],
+     "color": 0,
+     "offset": [
+      -8,
+      -18
+     ],
+     "text": "③ 합 48",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "역추적 수형도 ($a_6=1$ 및 $a_6=2$ 통합)",
+   "xlim": [
+    "-1.8",
+    "10.6"
+   ],
+   "ylim": [
+    "-0.8",
+    "8.8"
+   ]
+  }
+ ]
+}

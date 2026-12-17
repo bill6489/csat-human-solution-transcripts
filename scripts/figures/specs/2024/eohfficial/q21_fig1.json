@@ -1,0 +1,506 @@
+{
+ "title": "함수 $f(x)$의 개형과 $a$ 값에 따른 $g(t)$의 최솟값 조건",
+ "panels": [
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 0,
+     "domain": [
+      "-1",
+      "6"
+     ],
+     "expr": "-x**2 + 6*x",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 1,
+     "domain": [
+      "6",
+      "9.5"
+     ],
+     "expr": "10*log2(x-5)/2",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "at": "3",
+     "color": 4,
+     "style": "dashed",
+     "type": "vline"
+    },
+    {
+     "at": "5",
+     "color": 4,
+     "style": "dotted",
+     "type": "hline"
+    },
+    {
+     "color": 2,
+     "from": [
+      "1",
+      "0"
+     ],
+     "style": "dotted",
+     "to": [
+      "1",
+      "5"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 3,
+     "from": [
+      "2",
+      "0"
+     ],
+     "style": "dotted",
+     "to": [
+      "2",
+      "8"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 2,
+     "from": [
+      "5",
+      "0"
+     ],
+     "style": "dotted",
+     "to": [
+      "5",
+      "5"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "-1",
+      "-7"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "6",
+      "0"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "1",
+      "5"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "5",
+      "5"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2",
+      "8"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "3",
+      "9"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "-1",
+      "-7"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      14,
+      -4
+     ],
+     "text": "① $(-1,-7)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "6",
+      "0"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      12,
+      -20
+     ],
+     "text": "② $(6,0)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1",
+      "5"
+     ],
+     "callout": true,
+     "color": 2,
+     "offset": [
+      -52,
+      8
+     ],
+     "text": "③ $(1,5)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "5",
+      "5"
+     ],
+     "callout": true,
+     "color": 2,
+     "offset": [
+      14,
+      12
+     ],
+     "text": "④ $(5,5)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2",
+      "8"
+     ],
+     "callout": true,
+     "color": 3,
+     "offset": [
+      -52,
+      10
+     ],
+     "text": "⑤ $(2,8)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "3",
+      "9"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      16,
+      10
+     ],
+     "text": "⑥ $(3,9)$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "$f(x)$의 개형과 $t=0, 1, 4$에서의 최댓값",
+   "xlim": [
+    "-2",
+    "10"
+   ],
+   "xticks": [
+    {
+     "at": "-1",
+     "label": "$-1$"
+    },
+    {
+     "at": "1",
+     "label": "$1$"
+    },
+    {
+     "at": "2",
+     "label": "$2$"
+    },
+    {
+     "at": "3",
+     "label": "$3$"
+    },
+    {
+     "at": "5",
+     "label": "$5$"
+    },
+    {
+     "at": "6",
+     "label": "$6$"
+    }
+   ],
+   "ylim": [
+    "-8.5",
+    "11"
+   ],
+   "yticks": [
+    {
+     "at": "-7",
+     "label": "$-7$"
+    },
+    {
+     "at": "5",
+     "label": "$5$"
+    },
+    {
+     "at": "8",
+     "label": "$8$"
+    },
+    {
+     "at": "9",
+     "label": "$9$"
+    }
+   ]
+  },
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 0,
+     "domain": [
+      "3.5",
+      "6"
+     ],
+     "expr": "-x**2 + 6*x",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 2,
+     "domain": [
+      "6",
+      "7.7"
+     ],
+     "expr": "16*log2(x-5)/2",
+     "style": "dashed",
+     "type": "curve"
+    },
+    {
+     "color": 1,
+     "domain": [
+      "6",
+      "9.5"
+     ],
+     "expr": "10*log2(x-5)/2",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 3,
+     "domain": [
+      "6",
+      "9.5"
+     ],
+     "expr": "4*log2(x-5)/2",
+     "style": "dashed",
+     "type": "curve"
+    },
+    {
+     "at": "5",
+     "color": 4,
+     "style": "dotted",
+     "type": "hline"
+    },
+    {
+     "color": 4,
+     "from": [
+      "5",
+      "0"
+     ],
+     "style": "dotted",
+     "to": [
+      "5",
+      "5"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 4,
+     "from": [
+      "7",
+      "0"
+     ],
+     "style": "dotted",
+     "to": [
+      "7",
+      "8"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 3,
+     "from": [
+      "9",
+      "0"
+     ],
+     "style": "dotted",
+     "to": [
+      "9",
+      "4"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "5",
+      "5"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "6",
+      "0"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "7",
+      "8"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "7",
+      "5"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "9",
+      "4"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "5",
+      "5"
+     ],
+     "callout": false,
+     "color": 0,
+     "offset": [
+      -42,
+      -16
+     ],
+     "text": "$(5,5)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "7",
+      "8"
+     ],
+     "callout": true,
+     "color": 2,
+     "offset": [
+      -84,
+      14
+     ],
+     "text": "⑦ $f(7)>5$ ($a>10$)",
+     "type": "text"
+    },
+    {
+     "at": [
+      "9",
+      "4"
+     ],
+     "callout": true,
+     "color": 3,
+     "offset": [
+      -52,
+      -32
+     ],
+     "text": "⑧ $f(9)<5$ ($a<5$)",
+     "type": "text"
+    },
+    {
+     "at": [
+      "7",
+      "5"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      34,
+      8
+     ],
+     "text": "⑨ $(7,5)$ ($a=10$)",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "$a$ 값에 따른 로그함수 높낮이와 경계 $f(7)=5$",
+   "xlim": [
+    "3.5",
+    "10"
+   ],
+   "xticks": [
+    {
+     "at": "5",
+     "label": "$5$"
+    },
+    {
+     "at": "6",
+     "label": "$6$"
+    },
+    {
+     "at": "7",
+     "label": "$7$"
+    },
+    {
+     "at": "9",
+     "label": "$9$"
+    }
+   ],
+   "ylim": [
+    "-1",
+    "11.5"
+   ],
+   "yticks": [
+    {
+     "at": "4",
+     "label": "$4$"
+    },
+    {
+     "at": "5",
+     "label": "$5$"
+    },
+    {
+     "at": "8",
+     "label": "$8$"
+    }
+   ]
+  }
+ ]
+}

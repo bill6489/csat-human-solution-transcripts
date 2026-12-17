@@ -1,0 +1,818 @@
+{
+ "title": "b의 값과 꼭짓점 높이에 따른 y=f(x)의 개형 및 교점 개수 분석",
+ "panels": [
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 0,
+     "domain": [
+      "-2.15",
+      "2"
+     ],
+     "expr": "2*x**3-6*x+1",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 1,
+     "domain": [
+      "2",
+      "4.15"
+     ],
+     "expr": "(x-2)**2+9",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "at": [
+      "-1",
+      "5"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "1",
+      "-3"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "0",
+      "1"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2",
+      "5"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2",
+      "9"
+     ],
+     "color": 1,
+     "filled": false,
+     "type": "point"
+    },
+    {
+     "at": "5",
+     "color": 2,
+     "style": "dashed",
+     "type": "hline"
+    },
+    {
+     "at": "2",
+     "color": 3,
+     "style": "dashed",
+     "type": "hline"
+    },
+    {
+     "at": [
+      "0",
+      "5"
+     ],
+     "callout": false,
+     "offset": [
+      -11,
+      7
+     ],
+     "text": "$5$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-1",
+      "5"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      -16,
+      14
+     ],
+     "text": "① $(-1,5)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1",
+      "-3"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      14,
+      -14
+     ],
+     "text": "② $(1,-3)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2",
+      "5"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      10,
+      14
+     ],
+     "text": "③ $(2,5)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2",
+      "9"
+     ],
+     "callout": false,
+     "color": 1,
+     "offset": [
+      -24,
+      8
+     ],
+     "text": "$(2,9)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "3.6",
+      "5"
+     ],
+     "callout": false,
+     "color": 2,
+     "offset": [
+      0,
+      8
+     ],
+     "text": "④ $y=5$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "3.6",
+      "2"
+     ],
+     "callout": false,
+     "color": 3,
+     "offset": [
+      0,
+      -13
+     ],
+     "text": "⑤ $y=k$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "b=2일 때 (예: a=1)",
+   "xlim": [
+    "-2.8",
+    "4.8"
+   ],
+   "xticks": [
+    {
+     "at": "-1",
+     "label": "-1"
+    },
+    {
+     "at": "1",
+     "label": "1"
+    },
+    {
+     "at": "2",
+     "label": "2"
+    }
+   ],
+   "ylim": [
+    "-5.5",
+    "13.5"
+   ],
+   "yticks": [
+    {
+     "at": "-3",
+     "label": "-3"
+    },
+    {
+     "at": "1",
+     "label": "1"
+    },
+    {
+     "at": "9",
+     "label": "9"
+    }
+   ]
+  },
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 0,
+     "domain": [
+      "-2.15",
+      "2"
+     ],
+     "expr": "2*x**3-6*x+1",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 1,
+     "domain": [
+      "0.35",
+      "2"
+     ],
+     "expr": "(x-2)*(x-1)+9",
+     "style": "dotted",
+     "type": "curve"
+    },
+    {
+     "color": 1,
+     "domain": [
+      "2",
+      "3.75"
+     ],
+     "expr": "(x-2)*(x-1)+9",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "at": [
+      "-1",
+      "5"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "1",
+      "-3"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2",
+      "5"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2",
+      "9"
+     ],
+     "color": 1,
+     "filled": false,
+     "type": "point"
+    },
+    {
+     "at": [
+      "1",
+      "9"
+     ],
+     "color": 1,
+     "filled": false,
+     "type": "point"
+    },
+    {
+     "at": "9",
+     "color": 4,
+     "style": "dotted",
+     "type": "hline"
+    },
+    {
+     "at": "2",
+     "color": 3,
+     "style": "dashed",
+     "type": "hline"
+    },
+    {
+     "at": [
+      "0",
+      "9"
+     ],
+     "callout": false,
+     "offset": [
+      -11,
+      7
+     ],
+     "text": "$9$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1",
+      "9"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      -10,
+      16
+     ],
+     "text": "$(1,9)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2",
+      "9"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      16,
+      -14
+     ],
+     "text": "$(2,9)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "3.6",
+      "2"
+     ],
+     "callout": false,
+     "color": 3,
+     "offset": [
+      0,
+      -13
+     ],
+     "text": "$y=k$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "b=1일 때 (예: a=1)",
+   "xlim": [
+    "-2.8",
+    "4.8"
+   ],
+   "xticks": [
+    {
+     "at": "-1",
+     "label": "-1"
+    },
+    {
+     "at": "1",
+     "label": "1"
+    },
+    {
+     "at": "2",
+     "label": "2"
+    }
+   ],
+   "ylim": [
+    "-5.5",
+    "13.5"
+   ],
+   "yticks": [
+    {
+     "at": "-3",
+     "label": "-3"
+    },
+    {
+     "at": "5",
+     "label": "5"
+    }
+   ]
+  },
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 0,
+     "domain": [
+      "-2.15",
+      "2"
+     ],
+     "expr": "2*x**3-6*x+1",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 1,
+     "domain": [
+      "2",
+      "6.95"
+     ],
+     "expr": "(x-2)*(x-6)+9",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "at": [
+      "-1",
+      "5"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "1",
+      "-3"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2",
+      "5"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2",
+      "9"
+     ],
+     "color": 1,
+     "filled": false,
+     "type": "point"
+    },
+    {
+     "at": [
+      "4",
+      "5"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "6",
+      "9"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": "5",
+     "color": 2,
+     "style": "dashed",
+     "type": "hline"
+    },
+    {
+     "at": "-3",
+     "color": 3,
+     "style": "dashed",
+     "type": "hline"
+    },
+    {
+     "at": [
+      "0",
+      "5"
+     ],
+     "callout": false,
+     "offset": [
+      -11,
+      7
+     ],
+     "text": "$5$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0",
+      "-3"
+     ],
+     "callout": false,
+     "offset": [
+      -14,
+      7
+     ],
+     "text": "$-3$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2",
+      "9"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      -22,
+      12
+     ],
+     "text": "⑥ $(2,9)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "6",
+      "9"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      12,
+      -14
+     ],
+     "text": "$(b,9)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "6.0",
+      "5"
+     ],
+     "callout": false,
+     "color": 2,
+     "offset": [
+      0,
+      8
+     ],
+     "text": "⑦ $y=5$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "5.9",
+      "-3"
+     ],
+     "callout": false,
+     "color": 3,
+     "offset": [
+      0,
+      -14
+     ],
+     "text": "⑧ $y=-3$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "b≥3, 꼭짓점이 y=5 (예: a=1, b=6)",
+   "xlim": [
+    "-2.8",
+    "7.5"
+   ],
+   "xticks": [
+    {
+     "at": "-1",
+     "label": "-1"
+    },
+    {
+     "at": "1",
+     "label": "1"
+    },
+    {
+     "at": "2",
+     "label": "2"
+    },
+    {
+     "at": "6",
+     "label": "b"
+    }
+   ],
+   "ylim": [
+    "-5.5",
+    "13.5"
+   ],
+   "yticks": [
+    {
+     "at": "9",
+     "label": "9"
+    }
+   ]
+  },
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 0,
+     "domain": [
+      "-2.15",
+      "2"
+     ],
+     "expr": "2*x**3-6*x+1",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 1,
+     "domain": [
+      "2",
+      "6.35"
+     ],
+     "expr": "3*(x-2)*(x-6)+9",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "at": [
+      "-2",
+      "-3"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "-1",
+      "5"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "1",
+      "-3"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2",
+      "5"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2",
+      "9"
+     ],
+     "color": 1,
+     "filled": false,
+     "type": "point"
+    },
+    {
+     "at": [
+      "4",
+      "-3"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "6",
+      "9"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": "5",
+     "color": 2,
+     "style": "dotted",
+     "type": "hline"
+    },
+    {
+     "at": "-3",
+     "color": 3,
+     "style": "dashed",
+     "type": "hline"
+    },
+    {
+     "at": "4",
+     "color": 4,
+     "style": "dotted",
+     "type": "vline"
+    },
+    {
+     "at": [
+      "0",
+      "5"
+     ],
+     "callout": false,
+     "offset": [
+      -11,
+      7
+     ],
+     "text": "$5$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0",
+      "-3"
+     ],
+     "callout": false,
+     "offset": [
+      -14,
+      7
+     ],
+     "text": "$-3$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "6.1",
+      "-3"
+     ],
+     "callout": false,
+     "color": 3,
+     "offset": [
+      0,
+      8
+     ],
+     "text": "⑨ $y=-3$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "4",
+      "11"
+     ],
+     "callout": false,
+     "color": 4,
+     "offset": [
+      6,
+      0
+     ],
+     "text": "⑩ $x=\\frac{b+2}{2}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "4",
+      "-3"
+     ],
+     "callout": false,
+     "color": 1,
+     "offset": [
+      0,
+      -16
+     ],
+     "text": "$(\\frac{b+2}{2},-3)$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "b≥3, 꼭짓점이 y=-3 (예: a=3, b=6)",
+   "xlim": [
+    "-2.8",
+    "7.5"
+   ],
+   "xticks": [
+    {
+     "at": "-1",
+     "label": "-1"
+    },
+    {
+     "at": "1",
+     "label": "1"
+    },
+    {
+     "at": "2",
+     "label": "2"
+    },
+    {
+     "at": "6",
+     "label": "b"
+    }
+   ],
+   "ylim": [
+    "-5.5",
+    "13.5"
+   ],
+   "yticks": [
+    {
+     "at": "9",
+     "label": "9"
+    }
+   ]
+  }
+ ]
+}

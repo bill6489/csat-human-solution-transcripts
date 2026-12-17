@@ -1,0 +1,480 @@
+{
+ "title": "2024학년도 수능 공통 10번 풀이 그래프",
+ "panels": [
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 0,
+     "domain": [
+      "0",
+      "8"
+     ],
+     "expr": "(1/3)*x*(x-6)**2",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 1,
+     "from": [
+      "2",
+      "0"
+     ],
+     "style": "dashed",
+     "to": [
+      "2",
+      "32/3"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 1,
+     "from": [
+      "0",
+      "32/3"
+     ],
+     "style": "dashed",
+     "to": [
+      "2",
+      "32/3"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 2,
+     "from": [
+      "0",
+      "-1.8"
+     ],
+     "style": "solid",
+     "to": [
+      "2",
+      "-1.8"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 3,
+     "from": [
+      "2",
+      "-1.8"
+     ],
+     "style": "solid",
+     "to": [
+      "6",
+      "-1.8"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 2,
+     "from": [
+      "0",
+      "-1.5"
+     ],
+     "style": "solid",
+     "to": [
+      "0",
+      "-2.1"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 2,
+     "from": [
+      "2",
+      "-1.5"
+     ],
+     "style": "solid",
+     "to": [
+      "2",
+      "-2.1"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 3,
+     "from": [
+      "6",
+      "-1.5"
+     ],
+     "style": "solid",
+     "to": [
+      "6",
+      "-2.1"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "0",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2",
+      "32/3"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "6",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "0.9",
+      "(1/3)*0.9*(0.9-6)**2"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      -26,
+      12
+     ],
+     "text": "①",
+     "type": "text"
+    },
+    {
+     "at": [
+      "4",
+      "16/3"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      22,
+      14
+     ],
+     "text": "②",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2",
+      "32/3"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      0,
+      18
+     ],
+     "text": "③",
+     "type": "text"
+    },
+    {
+     "at": [
+      "7.8",
+      "(1/3)*7.8*(7.8-6)**2"
+     ],
+     "color": 0,
+     "offset": [
+      -42,
+      8
+     ],
+     "text": "$y=f(t)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1",
+      "-1.8"
+     ],
+     "color": 2,
+     "offset": [
+      0,
+      -14
+     ],
+     "text": "$1$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "4",
+      "-1.8"
+     ],
+     "color": 3,
+     "offset": [
+      0,
+      -14
+     ],
+     "text": "$2$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "거리 함수 $f(t)=\\frac{1}{3}t(t-6)^2$ ($t \\geq 0$)과 비율 관계",
+   "xlim": [
+    "-0.8",
+    "8.3"
+   ],
+   "xticks": [
+    {
+     "at": "0",
+     "label": "$0$"
+    },
+    {
+     "at": "2",
+     "label": "$2$"
+    },
+    {
+     "at": "6",
+     "label": "$6$"
+    }
+   ],
+   "ylim": [
+    "-3.2",
+    "13.2"
+   ],
+   "yticks": [
+    {
+     "at": "32/3",
+     "label": "$\\frac{32}{3}$"
+    }
+   ]
+  },
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 2,
+     "domain": [
+      "2",
+      "7/2"
+     ],
+     "expr": "2*x-7",
+     "expr2": "0",
+     "type": "fill"
+    },
+    {
+     "color": 1,
+     "domain": [
+      "7/2",
+      "6"
+     ],
+     "expr": "0",
+     "expr2": "2*x-7",
+     "type": "fill"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "0",
+      "6.8"
+     ],
+     "expr": "2*x-7",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 2,
+     "from": [
+      "2",
+      "0"
+     ],
+     "style": "dashed",
+     "to": [
+      "2",
+      "-3"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 2,
+     "from": [
+      "0",
+      "-3"
+     ],
+     "style": "dashed",
+     "to": [
+      "2",
+      "-3"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 1,
+     "from": [
+      "6",
+      "0"
+     ],
+     "style": "dashed",
+     "to": [
+      "6",
+      "5"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 1,
+     "from": [
+      "0",
+      "5"
+     ],
+     "style": "dashed",
+     "to": [
+      "6",
+      "5"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "7/2",
+      "0"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2",
+      "-3"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "6",
+      "5"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "0.8",
+      "-5.4"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      34,
+      -8
+     ],
+     "text": "④ $v_2(t)=2t-7$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "7/2",
+      "0"
+     ],
+     "callout": true,
+     "color": 3,
+     "offset": [
+      -14,
+      24
+     ],
+     "text": "⑤",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2.5",
+      "-0.9"
+     ],
+     "callout": true,
+     "color": 2,
+     "offset": [
+      -44,
+      -10
+     ],
+     "text": "⑥ $\\frac{9}{4}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "5.2",
+      "1.5"
+     ],
+     "color": 1,
+     "offset": [
+      0,
+      0
+     ],
+     "text": "⑦ $\\frac{25}{4}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2",
+      "-3"
+     ],
+     "callout": true,
+     "color": 2,
+     "offset": [
+      20,
+      -16
+     ],
+     "text": "⑧ $(2,-3)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "6",
+      "5"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      -48,
+      12
+     ],
+     "text": "⑨ $(6,5)$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "점 $\\mathrm{Q}$의 속도 $v_2(t)=2t-7$과 $[2,6]$에서의 이동 거리",
+   "xlim": [
+    "-0.6",
+    "7.5"
+   ],
+   "xticks": [
+    {
+     "at": "2",
+     "label": "$2$"
+    },
+    {
+     "at": "7/2",
+     "label": "$\\frac{7}{2}$"
+    },
+    {
+     "at": "6",
+     "label": "$6$"
+    }
+   ],
+   "ylim": [
+    "-7.8",
+    "7.2"
+   ],
+   "yticks": [
+    {
+     "at": "-3",
+     "label": "$-3$"
+    },
+    {
+     "at": "5",
+     "label": "$5$"
+    }
+   ]
+  }
+ ]
+}

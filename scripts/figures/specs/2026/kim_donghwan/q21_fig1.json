@@ -1,0 +1,804 @@
+{
+ "title": "2026학년도 수능 공통 21번: g(x)의 연속 조건과 부호·우미분계수 해석",
+ "panels": [
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 3,
+     "domain": [
+      "-2.05",
+      "0.5"
+     ],
+     "expr": "0.4*(x+1.5)*(x-0.5)*(x-2.5)",
+     "style": "dashed",
+     "type": "curve"
+    },
+    {
+     "color": 4,
+     "domain": [
+      "0.5",
+      "3.05"
+     ],
+     "expr": "-0.4*(x+1.5)*(x-0.5)*(x-2.5)",
+     "style": "dotted",
+     "type": "curve"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "-2.05",
+      "0.5"
+     ],
+     "expr": "-0.4*(x+1.5)*(x-0.5)*(x-2.5)",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "0.5",
+      "3.05"
+     ],
+     "expr": "0.4*(x+1.5)*(x-0.5)*(x-2.5)",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "arrow": false,
+     "color": 1,
+     "from": [
+      "1.5",
+      "-1.2"
+     ],
+     "style": "dashed",
+     "to": [
+      "1.5",
+      "1.2"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "1.5",
+      "1.2"
+     ],
+     "color": 1,
+     "filled": false,
+     "type": "point"
+    },
+    {
+     "at": [
+      "1.5",
+      "-1.2"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "-1.5",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "0.5",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2.5",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "arrow": true,
+     "color": 0,
+     "from": [
+      "0.65",
+      "-2.02"
+     ],
+     "style": "dotted",
+     "to": [
+      "-1.43",
+      "-0.08"
+     ],
+     "type": "segment"
+    },
+    {
+     "arrow": true,
+     "color": 0,
+     "from": [
+      "0.95",
+      "-2.02"
+     ],
+     "style": "dotted",
+     "to": [
+      "0.53",
+      "-0.10"
+     ],
+     "type": "segment"
+    },
+    {
+     "arrow": true,
+     "color": 0,
+     "from": [
+      "1.35",
+      "-2.02"
+     ],
+     "style": "dotted",
+     "to": [
+      "2.44",
+      "-0.08"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "1.5",
+      "1.2"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      16,
+      26
+     ],
+     "text": "① 불연속",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0.5",
+      "0"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      -54,
+      78
+     ],
+     "text": "② $t$ ($f(t)=0$)",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0.95",
+      "-2.25"
+     ],
+     "callout": false,
+     "color": 0,
+     "offset": [
+      0,
+      0
+     ],
+     "text": "③ 세 교점 중 $0, 2$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2.98",
+      "2.15"
+     ],
+     "callout": false,
+     "color": 0,
+     "offset": [
+      6,
+      0
+     ],
+     "text": "$g(x)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-1.95",
+      "-2.05"
+     ],
+     "callout": false,
+     "color": 3,
+     "offset": [
+      6,
+      0
+     ],
+     "text": "$f(x)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2.95",
+      "-2.05"
+     ],
+     "callout": false,
+     "color": 4,
+     "offset": [
+      6,
+      0
+     ],
+     "text": "$-f(x)$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "연속 조건과 뒤집는 위치 t",
+   "xlim": [
+    "-2.5",
+    "3.7"
+   ],
+   "xticks": [],
+   "ylim": [
+    "-2.6",
+    "2.6"
+   ],
+   "yticks": []
+  },
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 0,
+     "domain": [
+      "0",
+      "2"
+     ],
+     "expr": "0",
+     "expr2": "0.35*x*(x-2)*(x+1.5)",
+     "type": "fill"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "2",
+      "2.75"
+     ],
+     "expr": "0",
+     "expr2": "0.35*x*(x-2)*(x+1.5)",
+     "type": "fill"
+    },
+    {
+     "color": 3,
+     "domain": [
+      "-2.05",
+      "0"
+     ],
+     "expr": "0.35*x*(x-2)*(x+1.5)",
+     "style": "dashed",
+     "type": "curve"
+    },
+    {
+     "color": 4,
+     "domain": [
+      "-2.05",
+      "2.55"
+     ],
+     "expr": "-0.35*x*(x-2)*(x+1.5)",
+     "style": "dotted",
+     "type": "curve"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "0",
+      "2.75"
+     ],
+     "expr": "0.35*x*(x-2)*(x+1.5)",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 2,
+     "domain": [
+      "-1.05",
+      "3.05"
+     ],
+     "expr": "x*(x-2)",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "arrow": true,
+     "color": 1,
+     "from": [
+      "2",
+      "0"
+     ],
+     "style": "solid",
+     "to": [
+      "2.45",
+      "1.1025"
+     ],
+     "type": "segment"
+    },
+    {
+     "arrow": true,
+     "color": 0,
+     "from": [
+      "0.85",
+      "2.22"
+     ],
+     "style": "dotted",
+     "to": [
+      "0.75",
+      "-0.45"
+     ],
+     "type": "segment"
+    },
+    {
+     "arrow": true,
+     "color": 0,
+     "from": [
+      "1.25",
+      "2.22"
+     ],
+     "style": "dotted",
+     "to": [
+      "2.38",
+      "0.70"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "-1.5",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "0",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "1",
+      "-0.875"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "1",
+      "-0.875"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      4,
+      -38
+     ],
+     "text": "④ $g(1)<0$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0.85",
+      "2.50"
+     ],
+     "callout": false,
+     "color": 0,
+     "offset": [
+      0,
+      0
+     ],
+     "text": "⑤ 부호 같음(+)",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2.35",
+      "0.8575"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      30,
+      -16
+     ],
+     "text": "⑥ $g'_+(2)>0$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-1.05",
+      "2.95"
+     ],
+     "callout": false,
+     "color": 2,
+     "offset": [
+      -66,
+      -6
+     ],
+     "text": "$y=x(x-2)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2.70",
+      "2.75"
+     ],
+     "callout": false,
+     "color": 0,
+     "offset": [
+      -34,
+      4
+     ],
+     "text": "$g(x)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-1.95",
+      "-1.25"
+     ],
+     "callout": false,
+     "color": 3,
+     "offset": [
+      6,
+      -10
+     ],
+     "text": "$f(x)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2.42",
+      "-1.45"
+     ],
+     "callout": false,
+     "color": 4,
+     "offset": [
+      6,
+      -4
+     ],
+     "text": "$-f(x)$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "시도 1: α < 0 < 2 (음수인 m 없음)",
+   "xlim": [
+    "-2.3",
+    "3.7"
+   ],
+   "xticks": [
+    {
+     "at": "-1.5",
+     "label": "$\\alpha$"
+    },
+    {
+     "at": "0",
+     "label": "$0$"
+    },
+    {
+     "at": "1",
+     "label": "$1$"
+    },
+    {
+     "at": "2",
+     "label": "$2$"
+    }
+   ],
+   "ylim": [
+    "-2.0",
+    "3.3"
+   ],
+   "yticks": []
+  },
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 1,
+     "domain": [
+      "2",
+      "11/3"
+     ],
+     "expr": "0",
+     "expr2": "(3/14)*x*(x-2)*(x-11/3)",
+     "type": "fill"
+    },
+    {
+     "color": 3,
+     "domain": [
+      "-0.65",
+      "2"
+     ],
+     "expr": "(3/14)*x*(x-2)*(x-11/3)",
+     "style": "dashed",
+     "type": "curve"
+    },
+    {
+     "color": 4,
+     "domain": [
+      "2",
+      "4.20"
+     ],
+     "expr": "-(3/14)*x*(x-2)*(x-11/3)",
+     "style": "dotted",
+     "type": "curve"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "-1.12",
+      "2"
+     ],
+     "expr": "-(3/14)*x*(x-2)*(x-11/3)",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "2",
+      "4.55"
+     ],
+     "expr": "(3/14)*x*(x-2)*(x-11/3)",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 2,
+     "domain": [
+      "-1.1",
+      "3.12"
+     ],
+     "expr": "x*(x-2)",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "arrow": true,
+     "color": 1,
+     "from": [
+      "2",
+      "0"
+     ],
+     "style": "solid",
+     "to": [
+      "2.7",
+      "-0.5"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "-1",
+      "3"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "0",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "1",
+      "-4/7"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "3",
+      "-3/7"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "11/3",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "1",
+      "-4/7"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      -12,
+      -46
+     ],
+     "text": "⑦ $g(1)<0$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "3",
+      "-3/7"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      -12,
+      -48
+     ],
+     "text": "⑧ 음수 구간 ($m=3$)",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2.28",
+      "-0.20"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      -56,
+      68
+     ],
+     "text": "⑨ $g'_+(2)<0$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-1",
+      "3"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      68,
+      0
+     ],
+     "text": "⑩ $g(-1)=3$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "3.1",
+      "3.41"
+     ],
+     "callout": false,
+     "color": 2,
+     "offset": [
+      8,
+      -4
+     ],
+     "text": "$y=x(x-2)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "4.45",
+      "1.85"
+     ],
+     "callout": false,
+     "color": 0,
+     "offset": [
+      -34,
+      8
+     ],
+     "text": "$g(x)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-0.62",
+      "-1.45"
+     ],
+     "callout": false,
+     "color": 3,
+     "offset": [
+      -34,
+      -4
+     ],
+     "text": "$f(x)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "4.12",
+      "-0.82"
+     ],
+     "callout": false,
+     "color": 4,
+     "offset": [
+      8,
+      -4
+     ],
+     "text": "$-f(x)$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "시도 2 (정답): 0 < 2 < α = 11/3, t = 2",
+   "xlim": [
+    "-1.6",
+    "4.9"
+   ],
+   "xticks": [
+    {
+     "at": "-1",
+     "label": "$-1$"
+    },
+    {
+     "at": "0",
+     "label": "$0$"
+    },
+    {
+     "at": "1",
+     "label": "$1$"
+    },
+    {
+     "at": "2",
+     "label": "$2$"
+    },
+    {
+     "at": "3",
+     "label": "$3$"
+    },
+    {
+     "at": "11/3",
+     "label": "$\\alpha$"
+    }
+   ],
+   "ylim": [
+    "-1.9",
+    "3.7"
+   ],
+   "yticks": [
+    {
+     "at": "3",
+     "label": "$3$"
+    }
+   ]
+  }
+ ]
+}

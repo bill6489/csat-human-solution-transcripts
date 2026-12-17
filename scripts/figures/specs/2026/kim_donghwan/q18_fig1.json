@@ -1,0 +1,174 @@
+{
+ "title": "삼각형 ABC와 끼인각",
+ "panels": [
+  {
+   "axes": false,
+   "elements": [
+    {
+     "color": 0,
+     "filled": false,
+     "points": [
+      [
+       "0",
+       "0"
+      ],
+      [
+       "-3",
+       "4"
+      ],
+      [
+       "6",
+       "0"
+      ]
+     ],
+     "style": "solid",
+     "type": "polygon"
+    },
+    {
+     "at": [
+      "0",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "-3",
+      "4"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "6",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "center": [
+      "0",
+      "0"
+     ],
+     "color": 1,
+     "domain": [
+      "0",
+      "126.87"
+     ],
+     "r": "1.1",
+     "style": "solid",
+     "type": "arc"
+    },
+    {
+     "at": [
+      "0",
+      "0"
+     ],
+     "color": 0,
+     "offset": [
+      -4,
+      -14
+     ],
+     "text": "$A$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-3",
+      "4"
+     ],
+     "color": 0,
+     "offset": [
+      -12,
+      8
+     ],
+     "text": "$B$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "6",
+      "0"
+     ],
+     "color": 0,
+     "offset": [
+      10,
+      -12
+     ],
+     "text": "$C$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-1.5",
+      "2"
+     ],
+     "color": 0,
+     "offset": [
+      -14,
+      -6
+     ],
+     "text": "$5$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "3",
+      "0"
+     ],
+     "color": 0,
+     "offset": [
+      0,
+      -14
+     ],
+     "text": "$6$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0.55",
+      "1.15"
+     ],
+     "color": 1,
+     "offset": [
+      6,
+      4
+     ],
+     "text": "① $\\theta$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "3.5",
+      "3.8"
+     ],
+     "color": 1,
+     "offset": [
+      0,
+      0
+     ],
+     "text": "$\\cos\\theta = -\\frac{3}{5}$, $\\sin\\theta = \\frac{4}{5}$",
+     "type": "text"
+    }
+   ],
+   "equal": true,
+   "title": "삼각형 ABC",
+   "xlim": [
+    "-4.5",
+    "7.5"
+   ],
+   "xticks": [],
+   "ylim": [
+    "-1.5",
+    "5.5"
+   ],
+   "yticks": []
+  }
+ ]
+}

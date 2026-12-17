@@ -1,0 +1,522 @@
+{
+ "title": "2026학년도 수능 공통 19번: 삼차함수의 최대·최소와 부등식 $-k \\leq f(x) \\leq k$",
+ "panels": [
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 5,
+     "domain": [
+      "-3.1",
+      "-2"
+     ],
+     "expr": "2*x**3 + 3*x**2 - 12*x - 8",
+     "style": "dashed",
+     "type": "curve"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "-2",
+      "2"
+     ],
+     "expr": "2*x**3 + 3*x**2 - 12*x - 8",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 5,
+     "domain": [
+      "2",
+      "2.62"
+     ],
+     "expr": "2*x**3 + 3*x**2 - 12*x - 8",
+     "style": "dashed",
+     "type": "curve"
+    },
+    {
+     "color": 2,
+     "from": [
+      "-2",
+      "12"
+     ],
+     "style": "dashed",
+     "to": [
+      "2.5",
+      "12"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 5,
+     "from": [
+      "-2",
+      "12"
+     ],
+     "style": "dotted",
+     "to": [
+      "-2",
+      "17.5"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 5,
+     "from": [
+      "1",
+      "-15"
+     ],
+     "style": "dotted",
+     "to": [
+      "1",
+      "17.5"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 5,
+     "from": [
+      "2.5",
+      "12"
+     ],
+     "style": "dotted",
+     "to": [
+      "2.5",
+      "17.5"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 1,
+     "from": [
+      "-2",
+      "16.5"
+     ],
+     "style": "solid",
+     "to": [
+      "1",
+      "16.5"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 3,
+     "from": [
+      "1",
+      "16.5"
+     ],
+     "style": "solid",
+     "to": [
+      "2.5",
+      "16.5"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "-2",
+      "12"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "1",
+      "-15"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2",
+      "-4"
+     ],
+     "color": 4,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2.5",
+      "12"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "-0.5",
+      "16.5"
+     ],
+     "callout": false,
+     "color": 1,
+     "offset": [
+      0,
+      10
+     ],
+     "text": "② 거리 $3$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1.75",
+      "16.5"
+     ],
+     "callout": false,
+     "color": 3,
+     "offset": [
+      0,
+      10
+     ],
+     "text": "③ 거리 $\\frac{3}{2}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2.5",
+      "12"
+     ],
+     "callout": true,
+     "color": 2,
+     "offset": [
+      16,
+      -12
+     ],
+     "text": "① $(2.5, 12)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2",
+      "-4"
+     ],
+     "callout": true,
+     "color": 4,
+     "offset": [
+      18,
+      -8
+     ],
+     "text": "④ $(2, -4)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-2",
+      "12"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      -38,
+      6
+     ],
+     "text": "⑤ $(-2, 12)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1",
+      "-15"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      14,
+      -14
+     ],
+     "text": "⑥ $(1, -15)$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "삼차함수 $y=f(x)$의 비율 관계와 $[-2, 2]$의 최대·최소",
+   "xlim": [
+    "-3.8",
+    "4.0"
+   ],
+   "xticks": [
+    {
+     "at": "-2",
+     "label": "$-2$"
+    },
+    {
+     "at": "1",
+     "label": "$1$"
+    },
+    {
+     "at": "2",
+     "label": "$2$"
+    },
+    {
+     "at": "2.5",
+     "label": "$2.5$"
+    }
+   ],
+   "ylim": [
+    "-22",
+    "23"
+   ],
+   "yticks": [
+    {
+     "at": "-15",
+     "label": "$-15$"
+    },
+    {
+     "at": "12",
+     "label": "$12$"
+    }
+   ]
+  },
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 2,
+     "domain": [
+      "-3.2",
+      "4.4"
+     ],
+     "expr": "-15",
+     "expr2": "15",
+     "type": "fill"
+    },
+    {
+     "at": "15",
+     "color": 1,
+     "style": "dashed",
+     "type": "hline"
+    },
+    {
+     "at": "-15",
+     "color": 1,
+     "style": "dashed",
+     "type": "hline"
+    },
+    {
+     "at": "12",
+     "color": 4,
+     "style": "dotted",
+     "type": "hline"
+    },
+    {
+     "at": "0",
+     "color": 5,
+     "style": "solid",
+     "type": "hline"
+    },
+    {
+     "color": 5,
+     "domain": [
+      "-2.6",
+      "-2"
+     ],
+     "expr": "2*x**3 + 3*x**2 - 12*x - 8",
+     "style": "dotted",
+     "type": "curve"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "-2",
+      "2"
+     ],
+     "expr": "2*x**3 + 3*x**2 - 12*x - 8",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 5,
+     "domain": [
+      "2",
+      "2.4"
+     ],
+     "expr": "2*x**3 + 3*x**2 - 12*x - 8",
+     "style": "dotted",
+     "type": "curve"
+    },
+    {
+     "at": [
+      "-2",
+      "12"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "1",
+      "-15"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2",
+      "-4"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "arrow": true,
+     "color": 1,
+     "from": [
+      "2.7",
+      "0"
+     ],
+     "style": "solid",
+     "to": [
+      "2.7",
+      "15"
+     ],
+     "type": "segment"
+    },
+    {
+     "arrow": true,
+     "color": 1,
+     "from": [
+      "2.7",
+      "0"
+     ],
+     "style": "solid",
+     "to": [
+      "2.7",
+      "-15"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "-2.1",
+      "0"
+     ],
+     "callout": true,
+     "color": 5,
+     "offset": [
+      -6,
+      -22
+     ],
+     "text": "⑦ $x$축 ($y=0$)",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2.7",
+      "5"
+     ],
+     "callout": false,
+     "color": 1,
+     "offset": [
+      8,
+      0
+     ],
+     "text": "⑧ $-k \\leq y \\leq k$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0.3",
+      "15"
+     ],
+     "callout": false,
+     "color": 1,
+     "offset": [
+      0,
+      8
+     ],
+     "text": "$y = k$ ($k \\geq 15$)",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-1.5",
+      "-15"
+     ],
+     "callout": false,
+     "color": 1,
+     "offset": [
+      0,
+      -16
+     ],
+     "text": "$y = -k$ ($-k \\leq -15$)",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-2",
+      "12"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      28,
+      -8
+     ],
+     "text": "최댓값 $12$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1",
+      "-15"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      16,
+      -16
+     ],
+     "text": "최솟값 $-15$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "$-k \\leq f(x) \\leq k$가 성립하는 양수 $k$의 최솟값 ($k=15$)",
+   "xlim": [
+    "-3.2",
+    "4.4"
+   ],
+   "xticks": [
+    {
+     "at": "-2",
+     "label": "$-2$"
+    },
+    {
+     "at": "1",
+     "label": "$1$"
+    },
+    {
+     "at": "2",
+     "label": "$2$"
+    }
+   ],
+   "ylim": [
+    "-22",
+    "22"
+   ],
+   "yticks": [
+    {
+     "at": "-15",
+     "label": "$-15$"
+    },
+    {
+     "at": "12",
+     "label": "$12$"
+    },
+    {
+     "at": "15",
+     "label": "$15$"
+    }
+   ]
+  }
+ ]
+}

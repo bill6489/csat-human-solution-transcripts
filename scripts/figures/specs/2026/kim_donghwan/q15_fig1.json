@@ -1,0 +1,855 @@
+{
+ "title": "$f(x)$와 $g(x)$의 교차 개수 분석 및 $h(3)$ 적분 구간",
+ "panels": [
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 0,
+     "domain": [
+      "-2.05",
+      "0"
+     ],
+     "expr": "-x**2",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "0",
+      "2.18"
+     ],
+     "expr": "x**2 - x",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 1,
+     "domain": [
+      "-2.5",
+      "-1"
+     ],
+     "expr": "0.5*x + 0.5",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 1,
+     "from": [
+      "-1",
+      "0"
+     ],
+     "style": "solid",
+     "to": [
+      "1",
+      "0"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 1,
+     "domain": [
+      "1",
+      "2.5"
+     ],
+     "expr": "0.5*x - 0.5",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 2,
+     "domain": [
+      "1",
+      "2.5"
+     ],
+     "expr": "x - 1",
+     "style": "dashed",
+     "type": "curve"
+    },
+    {
+     "at": [
+      "-1",
+      "0"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "0",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "1",
+      "0"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "-1.5",
+      "-2.25"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      14,
+      -14
+     ],
+     "text": "① $y=-x^2$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1.9",
+      "1.71"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      -56,
+      12
+     ],
+     "text": "② $y=x^2-x$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-1.85",
+      "-1.5"
+     ],
+     "callout": false,
+     "color": 1,
+     "offset": [
+      0,
+      0
+     ],
+     "text": "③ 안 만남",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0",
+      "0"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      -34,
+      24
+     ],
+     "text": "④ $(0,0)$ 비교차",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1",
+      "0"
+     ],
+     "callout": true,
+     "color": 3,
+     "offset": [
+      16,
+      -28
+     ],
+     "text": "⑤ $(1,0)$ 교차",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2.2",
+      "1.2"
+     ],
+     "callout": false,
+     "color": 2,
+     "offset": [
+      -10,
+      8
+     ],
+     "text": "$a=1$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2.3",
+      "0.65"
+     ],
+     "callout": false,
+     "color": 1,
+     "offset": [
+      -20,
+      -18
+     ],
+     "text": "$a=0.5$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "$0 < a \\leq 1$ ($a=0.5$ 예시)",
+   "xlim": [
+    "-2.5",
+    "2.5"
+   ],
+   "xticks": [
+    {
+     "at": "-2",
+     "label": "-2"
+    },
+    {
+     "at": "-1",
+     "label": "-1"
+    },
+    {
+     "at": "1",
+     "label": "1"
+    },
+    {
+     "at": "2",
+     "label": "2"
+    }
+   ],
+   "ylim": [
+    "-4.2",
+    "2.6"
+   ],
+   "yticks": [
+    {
+     "at": "-4",
+     "label": "-4"
+    },
+    {
+     "at": "-2",
+     "label": "-2"
+    },
+    {
+     "at": "2",
+     "label": "2"
+    }
+   ]
+  },
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 0,
+     "domain": [
+      "-2.12",
+      "0"
+     ],
+     "expr": "-x**2",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "0",
+      "2.68"
+     ],
+     "expr": "x**2 - x",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 2,
+     "domain": [
+      "-2.5",
+      "-1"
+     ],
+     "expr": "2*x + 2",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 2,
+     "from": [
+      "-1",
+      "0"
+     ],
+     "style": "solid",
+     "to": [
+      "1",
+      "0"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 2,
+     "domain": [
+      "1",
+      "3.0"
+     ],
+     "expr": "2*x - 2",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "at": [
+      "-1",
+      "0"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "0",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "1",
+      "0"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2",
+      "2"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "1",
+      "0"
+     ],
+     "callout": true,
+     "color": 2,
+     "offset": [
+      16,
+      -28
+     ],
+     "text": "⑥ $(1,0)$ 비교차",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2",
+      "2"
+     ],
+     "callout": true,
+     "color": 3,
+     "offset": [
+      -62,
+      20
+     ],
+     "text": "⑦ $(2,2)$ 교차",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-2.1",
+      "-2.2"
+     ],
+     "callout": true,
+     "color": 2,
+     "offset": [
+      -12,
+      26
+     ],
+     "text": "$g(x)$ ($a=2$)",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-1.5",
+      "-2.25"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      18,
+      -16
+     ],
+     "text": "$f(x)$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "$1 < a < 4$ ($a=2$ 예시)",
+   "xlim": [
+    "-2.5",
+    "3.0"
+   ],
+   "xticks": [
+    {
+     "at": "-2",
+     "label": "-2"
+    },
+    {
+     "at": "-1",
+     "label": "-1"
+    },
+    {
+     "at": "1",
+     "label": "1"
+    },
+    {
+     "at": "2",
+     "label": "2"
+    }
+   ],
+   "ylim": [
+    "-4.5",
+    "4.5"
+   ],
+   "yticks": [
+    {
+     "at": "-4",
+     "label": "-4"
+    },
+    {
+     "at": "-2",
+     "label": "-2"
+    },
+    {
+     "at": "2",
+     "label": "2"
+    },
+    {
+     "at": "4",
+     "label": "4"
+    }
+   ]
+  },
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 0,
+     "domain": [
+      "-3.24",
+      "0"
+     ],
+     "expr": "-x**2",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "0",
+      "4.40"
+     ],
+     "expr": "x**2 - x",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 2,
+     "domain": [
+      "-3.6",
+      "-1"
+     ],
+     "expr": "4*x + 4",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 2,
+     "from": [
+      "-1",
+      "0"
+     ],
+     "style": "solid",
+     "to": [
+      "1",
+      "0"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 2,
+     "domain": [
+      "1",
+      "4.75"
+     ],
+     "expr": "4*x - 4",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 3,
+     "domain": [
+      "-3.33",
+      "-1"
+     ],
+     "expr": "4.5*x + 4.5",
+     "style": "dashed",
+     "type": "curve"
+    },
+    {
+     "at": [
+      "-1",
+      "0"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "-2",
+      "-4"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "4",
+      "12"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "-1.5",
+      "-2.25"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "-3",
+      "-9"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "-2",
+      "-4"
+     ],
+     "callout": true,
+     "color": 2,
+     "offset": [
+      22,
+      -6
+     ],
+     "text": "⑧ $(-2,-4)$ 접점",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-3",
+      "-9"
+     ],
+     "callout": true,
+     "color": 3,
+     "offset": [
+      26,
+      2
+     ],
+     "text": "⑨ $a>4$: 교차 2개 추가",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-2.7",
+      "-6.8"
+     ],
+     "callout": true,
+     "color": 2,
+     "offset": [
+      -4,
+      62
+     ],
+     "text": "⑩ $y=4x+4$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "4",
+      "12"
+     ],
+     "callout": true,
+     "color": 2,
+     "offset": [
+      -68,
+      6
+     ],
+     "text": "$(4,12)$ 교차",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "$a=4$ (접선 경계) vs $a=4.5$",
+   "xlim": [
+    "-3.6",
+    "4.8"
+   ],
+   "xticks": [
+    {
+     "at": "-3",
+     "label": "-3"
+    },
+    {
+     "at": "-2",
+     "label": "-2"
+    },
+    {
+     "at": "-1",
+     "label": "-1"
+    },
+    {
+     "at": "1",
+     "label": "1"
+    },
+    {
+     "at": "4",
+     "label": "4"
+    }
+   ],
+   "ylim": [
+    "-10.5",
+    "15.0"
+   ],
+   "yticks": [
+    {
+     "at": "-9",
+     "label": "-9"
+    },
+    {
+     "at": "-4",
+     "label": "-4"
+    },
+    {
+     "at": "12",
+     "label": "12"
+    }
+   ]
+  },
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 4,
+     "domain": [
+      "0",
+      "1"
+     ],
+     "expr": "0",
+     "expr2": "x**2 - x",
+     "type": "fill"
+    },
+    {
+     "color": 1,
+     "domain": [
+      "1",
+      "3"
+     ],
+     "expr": "4*x - 4",
+     "expr2": "x**2 - x",
+     "type": "fill"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "0",
+      "3.4"
+     ],
+     "expr": "x**2 - x",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 2,
+     "from": [
+      "0",
+      "0"
+     ],
+     "style": "solid",
+     "to": [
+      "1",
+      "0"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 2,
+     "domain": [
+      "1",
+      "3.3"
+     ],
+     "expr": "4*x - 4",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "at": "1",
+     "color": 5,
+     "style": "dashed",
+     "type": "vline"
+    },
+    {
+     "at": "3",
+     "color": 5,
+     "style": "dashed",
+     "type": "vline"
+    },
+    {
+     "at": [
+      "0",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "1",
+      "0"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "3",
+      "6"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "3",
+      "8"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "0.5",
+      "-0.15"
+     ],
+     "callout": true,
+     "color": 4,
+     "offset": [
+      14,
+      -24
+     ],
+     "text": "⑪ 넓이 $\\frac{1}{6}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2.2",
+      "3.7"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      -54,
+      24
+     ],
+     "text": "넓이 $\\frac{10}{3}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2.5",
+      "6.0"
+     ],
+     "callout": true,
+     "color": 2,
+     "offset": [
+      -54,
+      18
+     ],
+     "text": "$g(x)=4x-4$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2.1",
+      "2.31"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      10,
+      -28
+     ],
+     "text": "$f(x)=x^2-x$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "$a=4$일 때 $h(3)$ 적분 구간",
+   "xlim": [
+    "-0.4",
+    "3.5"
+   ],
+   "xticks": [
+    {
+     "at": "1",
+     "label": "1"
+    },
+    {
+     "at": "2",
+     "label": "2"
+    },
+    {
+     "at": "3",
+     "label": "3"
+    }
+   ],
+   "ylim": [
+    "-1.4",
+    "9.2"
+   ],
+   "yticks": [
+    {
+     "at": "2",
+     "label": "2"
+    },
+    {
+     "at": "4",
+     "label": "4"
+    },
+    {
+     "at": "6",
+     "label": "6"
+    },
+    {
+     "at": "8",
+     "label": "8"
+    }
+   ]
+  }
+ ]
+}

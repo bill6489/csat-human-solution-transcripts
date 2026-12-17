@@ -1,0 +1,56 @@
+{
+ "final": "pass",
+ "rounds": [
+  {
+   "round": 1,
+   "by": "mechanical",
+   "verdict": "revise",
+   "recall": 0.954,
+   "issues": [
+    {
+     "severity": "blocker",
+     "category": "format",
+     "where": "기계 검사",
+     "problem": "그림 1 렌더링 오류: ParseFatalException: Unknown symbol: \\le, found '\\'  (at char 2), (line:1, col:3)",
+     "fix": "지적된 항목을 고쳐라"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "by": "claude",
+   "verdict": "pass",
+   "recall": 0.954,
+   "issues": [
+    {
+     "severity": "minor",
+     "category": "figure",
+     "where": "fig1 오른쪽 패널(k=5), t=2 눈금",
+     "problem": "눈금 숫자 '2' 위로 보라색 세로 점선(t=2)이 지나가 글자와 겹친다. ③의 0≤t≤2 표기로 값은 알 수 있지만 가독성이 떨어진다.",
+     "fix": "'2' 라벨을 점선 오른쪽으로 조금 옮기거나 라벨에 흰 배경을 넣어라."
+    },
+    {
+     "severity": "minor",
+     "category": "figure",
+     "where": "fig1 양쪽 패널의 축 이름",
+     "problem": "가로축에 't'와 'x', 세로축에 'v(t)'와 'y'가 함께 적혀 축 이름이 중복된다. 본문의 생략된 추론은 가로축을 t축으로 설명한다.",
+     "fix": "기본 축 이름 x, y를 지우고 t, v(t)만 남겨라."
+    },
+    {
+     "severity": "minor",
+     "category": "figure",
+     "where": "fig1 양쪽 패널의 원점 부근 '0' 라벨과 ⑤ 라벨 상자",
+     "problem": "'0'이 가로축 눈금과 세로축 눈금에 두 번 표시되고 축선과 겹친다. ⑤ 상자는 t=2와 t=3 사이의 t축 일부를 가린다.",
+     "fix": "원점의 '0'은 축 왼쪽 아래에 하나만 두고, ⑤ 상자는 t축과 겹치지 않는 위치로 옮겨라."
+    },
+    {
+     "severity": "minor",
+     "category": "stt",
+     "where": "[17:19] 문단 '-3 -3 -3[불명확] -2죠?' 및 교정 메모",
+     "problem": "2/3-8/3=-6/3=-2를 말하는 대목으로 보이며 원고는 [불명확]으로 남겼고 계산은 생략된 추론에서 보완했다. 다만 교정 메모에는 이 부분과 [15:21] '와 주시면 되고요[불명확]'에 대한 설명이 없다.",
+     "fix": "교정 메모에 두 불명확 구간을 한 줄씩 추가하라. 17:26은 '-6/3=-2 계산 발화로 추정되나 자막만으로 확정할 수 없어 원문 유지'라고 적으면 된다."
+    }
+   ]
+  }
+ ]
+}

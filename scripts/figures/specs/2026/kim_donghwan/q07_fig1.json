@@ -1,0 +1,193 @@
+{
+ "title": "두 이차곡선과 직선 x=2로 둘러싸인 영역의 넓이",
+ "panels": [
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 0,
+     "domain": [
+      "0",
+      "2"
+     ],
+     "expr": "x**2 + 3",
+     "expr2": "-1/5*x**2 + 3",
+     "type": "fill"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "-1.5",
+      "2.3"
+     ],
+     "expr": "x**2 + 3",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 1,
+     "domain": [
+      "-1.5",
+      "2.6"
+     ],
+     "expr": "-1/5*x**2 + 3",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "at": "2",
+     "color": 2,
+     "style": "solid",
+     "type": "vline"
+    },
+    {
+     "at": [
+      "0",
+      "3"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2",
+      "7"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2",
+      "11/5"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "1.4",
+      "1.4**2 + 3"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      -55,
+      28
+     ],
+     "text": "① $y = x^2+3$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1.2",
+      "-1/5*1.2**2 + 3"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      -10,
+      -34
+     ],
+     "text": "② $y = -\\frac{1}{5}x^2+3$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2",
+      "4.6"
+     ],
+     "callout": false,
+     "color": 2,
+     "offset": [
+      8,
+      0
+     ],
+     "text": "$x = 2$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0",
+      "3"
+     ],
+     "callout": true,
+     "color": 3,
+     "offset": [
+      -48,
+      -28
+     ],
+     "text": "$(0, 3)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2",
+      "7"
+     ],
+     "callout": false,
+     "color": 0,
+     "offset": [
+      10,
+      -10
+     ],
+     "text": "$(2, 7)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2",
+      "11/5"
+     ],
+     "callout": false,
+     "color": 1,
+     "offset": [
+      10,
+      8
+     ],
+     "text": "$(2, \\frac{11}{5})$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1.45",
+      "3.85"
+     ],
+     "callout": false,
+     "color": 4,
+     "offset": [
+      0,
+      0
+     ],
+     "text": "$S$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "두 이차곡선과 직선 $x=2$로 둘러싸인 영역",
+   "xlim": [
+    "-1.6",
+    "3.2"
+   ],
+   "xticks": [
+    {
+     "at": "2",
+     "label": "$2$"
+    }
+   ],
+   "ylim": [
+    "-0.8",
+    "8.6"
+   ],
+   "yticks": [
+    {
+     "at": "3",
+     "label": "$3$"
+    }
+   ]
+  }
+ ]
+}

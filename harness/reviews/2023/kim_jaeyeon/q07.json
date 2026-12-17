@@ -1,0 +1,20 @@
+{
+ "final": "pass",
+ "rounds": [
+  {
+   "round": 1,
+   "by": "claude",
+   "verdict": "pass",
+   "recall": 0.734,
+   "issues": [
+    {
+     "severity": "minor",
+     "category": "fidelity",
+     "where": "[08:41] 본문 첫 문장 '이 값($=\\frac{1}{\\sqrt{k}+\\sqrt{k+1}}$)이'",
+     "problem": "괄호 안의 식은 자막에 없는 편집자 보충인데 전사 본문 안에 들어가 있어 강사의 발화처럼 읽힐 수 있다. 수학적으로는 맞는 내용이다.",
+     "fix": "본문은 '그러면 이 값이 분모의 유리화를 통해서'로 두고, '이 값'이 $\\frac{1}{\\sqrt{k}+\\sqrt{k+1}}$을 가리킨다는 설명은 바로 아래 [생략된 추론] 블록으로 옮긴다."
+    }
+   ]
+  }
+ ]
+}

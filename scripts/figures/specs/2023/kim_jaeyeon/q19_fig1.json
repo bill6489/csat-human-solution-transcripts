@@ -1,0 +1,249 @@
+{
+ "title": "방정식 $2x^3 - 6x^2 + k = 0$의 양의 실근이 $2$개인 그래프 개형",
+ "panels": [
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 0,
+     "domain": [
+      "-1.12",
+      "3.12"
+     ],
+     "expr": "2*x**3 - 6*x**2 + 4",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "at": "0",
+     "color": 2,
+     "style": "dashed",
+     "type": "vline"
+    },
+    {
+     "at": "0",
+     "color": 1,
+     "style": "solid",
+     "type": "hline"
+    },
+    {
+     "color": 4,
+     "from": [
+      "2",
+      "0"
+     ],
+     "style": "dashed",
+     "to": [
+      "2",
+      "-4"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 4,
+     "from": [
+      "0",
+      "-4"
+     ],
+     "style": "dashed",
+     "to": [
+      "2",
+      "-4"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "0",
+      "4"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2",
+      "-4"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "1",
+      "0"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "1 + sqrt(3)",
+      "0"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "1 - sqrt(3)",
+      "0"
+     ],
+     "color": 4,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "3",
+      "4"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      -70,
+      14
+     ],
+     "text": "① $y=f(x)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0",
+      "4"
+     ],
+     "callout": true,
+     "color": 2,
+     "offset": [
+      -64,
+      16
+     ],
+     "text": "② $(0, k)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0",
+      "6.2"
+     ],
+     "callout": false,
+     "color": 2,
+     "offset": [
+      8,
+      -2
+     ],
+     "text": "$y$축",
+     "type": "text"
+    },
+    {
+     "at": [
+      "3.5",
+      "0"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      -42,
+      -26
+     ],
+     "text": "③ $x$축 ($y=0$)",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2",
+      "-4"
+     ],
+     "callout": false,
+     "color": 0,
+     "offset": [
+      8,
+      -16
+     ],
+     "text": "$(2, k-8)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1",
+      "0"
+     ],
+     "callout": true,
+     "color": 3,
+     "offset": [
+      -52,
+      -24
+     ],
+     "text": "양의 실근",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1 + sqrt(3)",
+      "0"
+     ],
+     "callout": true,
+     "color": 3,
+     "offset": [
+      -66,
+      18
+     ],
+     "text": "양의 실근",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1 - sqrt(3)",
+      "0"
+     ],
+     "callout": true,
+     "color": 4,
+     "offset": [
+      -54,
+      18
+     ],
+     "text": "음의 실근",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "$y = 2x^3 - 6x^2 + k$ ($0 < k < 8$, 예시: $k=4$)",
+   "xlim": [
+    "-1.9",
+    "4.0"
+   ],
+   "xticks": [
+    {
+     "at": "0",
+     "label": "$0$"
+    },
+    {
+     "at": "2",
+     "label": "$2$"
+    }
+   ],
+   "ylim": [
+    "-6.5",
+    "6.8"
+   ],
+   "yticks": [
+    {
+     "at": "-4",
+     "label": "$k-8$"
+    },
+    {
+     "at": "0",
+     "label": "$0$"
+    },
+    {
+     "at": "4",
+     "label": "$k$"
+    }
+   ]
+  }
+ ]
+}

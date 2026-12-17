@@ -1,0 +1,106 @@
+{
+ "title": "구간 $[n-1, n]$에서 $f(x)$의 개형",
+ "panels": [
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 0,
+     "domain": [
+      "0",
+      "1"
+     ],
+     "expr": "6*x*(x-1)",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 1,
+     "domain": [
+      "0",
+      "1"
+     ],
+     "expr": "-6*x*(x-1)",
+     "style": "dashed",
+     "type": "curve"
+    },
+    {
+     "at": [
+      "0",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "1",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "0.5",
+      "-1.5"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      14,
+      -16
+     ],
+     "text": "① $y=6(x-n+1)(x-n)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0.5",
+      "1.5"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      14,
+      12
+     ],
+     "text": "② $y=-6(x-n+1)(x-n)$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "$|f(x)|=|6(x-n+1)(x-n)|$의 두 경우",
+   "xlim": [
+    "-0.25",
+    "1.65"
+   ],
+   "xticks": [
+    {
+     "at": "0",
+     "label": "$n-1$"
+    },
+    {
+     "at": "1",
+     "label": "$n$"
+    }
+   ],
+   "ylim": [
+    "-2.3",
+    "2.3"
+   ],
+   "yticks": [
+    {
+     "at": "-1.5",
+     "label": "$-\\frac{3}{2}$"
+    },
+    {
+     "at": "1.5",
+     "label": "$\\frac{3}{2}$"
+    }
+   ]
+  }
+ ]
+}

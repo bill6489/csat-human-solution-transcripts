@@ -1,0 +1,526 @@
+{
+ "title": "2023학년도 수능 공통 20번 속도 그래프 $v(t)$와 움직인 거리",
+ "panels": [
+  {
+   "axes": false,
+   "elements": [
+    {
+     "arrow": true,
+     "color": 5,
+     "from": [
+      "-2.85",
+      "0"
+     ],
+     "style": "solid",
+     "to": [
+      "2.85",
+      "0"
+     ],
+     "type": "segment"
+    },
+    {
+     "arrow": true,
+     "color": 5,
+     "from": [
+      "0",
+      "-8.3"
+     ],
+     "style": "solid",
+     "to": [
+      "0",
+      "8.4"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "-2.32",
+      "0"
+     ],
+     "expr": "2*x**3 - 8*x",
+     "style": "dashed",
+     "type": "curve"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "2",
+      "2.32"
+     ],
+     "expr": "2*x**3 - 8*x",
+     "style": "dashed",
+     "type": "curve"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "0",
+      "2"
+     ],
+     "expr": "2*x**3 - 8*x",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "at": [
+      "-2",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "0",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "-2",
+      "0"
+     ],
+     "callout": false,
+     "color": 5,
+     "offset": [
+      8,
+      -14
+     ],
+     "text": "$-2$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0",
+      "0"
+     ],
+     "callout": false,
+     "color": 5,
+     "offset": [
+      -14,
+      -14
+     ],
+     "text": "$0$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2",
+      "0"
+     ],
+     "callout": false,
+     "color": 5,
+     "offset": [
+      8,
+      -14
+     ],
+     "text": "$2$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-1.155",
+      "6.158"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      16,
+      8
+     ],
+     "text": "① $y=2t^3-8t$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1.155",
+      "-6.158"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      12,
+      -12
+     ],
+     "text": "② $0\\leq t\\leq 2$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2.85",
+      "0"
+     ],
+     "callout": false,
+     "color": 5,
+     "offset": [
+      6,
+      -4
+     ],
+     "text": "$t$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0",
+      "8.4"
+     ],
+     "callout": false,
+     "color": 5,
+     "offset": [
+      8,
+      -2
+     ],
+     "text": "$v(t)$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "$0 \\leq t \\leq 2$에서의 $v(t)$ 개형",
+   "xlim": [
+    "-3.0",
+    "3.15"
+   ],
+   "xticks": [],
+   "ylim": [
+    "-8.8",
+    "9.0"
+   ],
+   "yticks": []
+  },
+  {
+   "axes": false,
+   "elements": [
+    {
+     "color": 3,
+     "domain": [
+      "0",
+      "2"
+     ],
+     "expr": "2*x**3 - 8*x",
+     "expr2": "0",
+     "type": "fill"
+    },
+    {
+     "color": 1,
+     "domain": [
+      "2",
+      "3"
+     ],
+     "expr": "3*x**2 + 4*x - 20",
+     "expr2": "0",
+     "type": "fill"
+    },
+    {
+     "arrow": true,
+     "color": 5,
+     "from": [
+      "-4.7",
+      "0"
+     ],
+     "style": "solid",
+     "to": [
+      "4.4",
+      "0"
+     ],
+     "type": "segment"
+    },
+    {
+     "arrow": true,
+     "color": 5,
+     "from": [
+      "0",
+      "-23.5"
+     ],
+     "style": "solid",
+     "to": [
+      "0",
+      "22.3"
+     ],
+     "type": "segment"
+    },
+    {
+     "arrow": false,
+     "color": 5,
+     "from": [
+      "-0.12",
+      "19"
+     ],
+     "style": "solid",
+     "to": [
+      "0.12",
+      "19"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 1,
+     "domain": [
+      "-3.65",
+      "2"
+     ],
+     "expr": "3*x**2 + 4*x - 20",
+     "style": "dashed",
+     "type": "curve"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "0",
+      "2"
+     ],
+     "expr": "2*x**3 - 8*x",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 1,
+     "domain": [
+      "2",
+      "3.1"
+     ],
+     "expr": "3*x**2 + 4*x - 20",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 2,
+     "from": [
+      "3",
+      "0"
+     ],
+     "style": "dashed",
+     "to": [
+      "3",
+      "19"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "-10/3",
+      "0"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "0",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "3",
+      "0"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "3",
+      "19"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "-10/3",
+      "0"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      18,
+      22
+     ],
+     "text": "$-\\frac{10}{3}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0",
+      "0"
+     ],
+     "callout": false,
+     "color": 5,
+     "offset": [
+      -14,
+      -14
+     ],
+     "text": "$0$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2",
+      "0"
+     ],
+     "callout": false,
+     "color": 5,
+     "offset": [
+      6,
+      -14
+     ],
+     "text": "$2$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "3",
+      "0"
+     ],
+     "callout": false,
+     "color": 5,
+     "offset": [
+      4,
+      -14
+     ],
+     "text": "$3$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0",
+      "19"
+     ],
+     "callout": false,
+     "color": 5,
+     "offset": [
+      -22,
+      -3
+     ],
+     "text": "$19$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2.7",
+      "12.67"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      -112,
+      10
+     ],
+     "text": "③ $v(t)=3t^2+4t-20$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "3",
+      "13"
+     ],
+     "callout": true,
+     "color": 2,
+     "offset": [
+      14,
+      0
+     ],
+     "text": "④ $t=3$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1.25",
+      "-3.2"
+     ],
+     "callout": true,
+     "color": 3,
+     "offset": [
+      28,
+      -66
+     ],
+     "text": "⑤ 넓이 $8$ ($v\\leq 0$)",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2.7",
+      "4.0"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      32,
+      -2
+     ],
+     "text": "넓이 $9$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "4.4",
+      "0"
+     ],
+     "callout": false,
+     "color": 5,
+     "offset": [
+      6,
+      -4
+     ],
+     "text": "$t$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0",
+      "22.3"
+     ],
+     "callout": false,
+     "color": 5,
+     "offset": [
+      10,
+      -2
+     ],
+     "text": "$v(t)$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "전체 $v(t)$와 움직인 거리",
+   "xlim": [
+    "-5.0",
+    "4.85"
+   ],
+   "xticks": [],
+   "ylim": [
+    "-24.5",
+    "23.5"
+   ],
+   "yticks": []
+  }
+ ]
+}

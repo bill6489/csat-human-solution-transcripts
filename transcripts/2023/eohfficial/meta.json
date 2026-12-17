@@ -1,0 +1,145 @@
+{
+ "year": 2023,
+ "lecturer": "eohfficial",
+ "channel_name": "어피셜 수학",
+ "title": "2023학년도 수능 수학 전문항 해설 (공통, 확통, 미적분, 기하)",
+ "video_id": "hnsh2xd2HSM",
+ "url": "https://www.youtube.com/watch?v=hnsh2xd2HSM",
+ "video_duration_seconds": 5638,
+ "caption": "auto-generated",
+ "questions": {
+  "1": {
+   "video_id": "hnsh2xd2HSM",
+   "raw": "raw/2023/hnsh2xd2HSM_eohfficial_raw.json",
+   "start_sec": 9.4,
+   "end_sec": 29.2
+  },
+  "2": {
+   "video_id": "hnsh2xd2HSM",
+   "raw": "raw/2023/hnsh2xd2HSM_eohfficial_raw.json",
+   "start_sec": 29.2,
+   "end_sec": 42.4
+  },
+  "3": {
+   "video_id": "hnsh2xd2HSM",
+   "raw": "raw/2023/hnsh2xd2HSM_eohfficial_raw.json",
+   "start_sec": 42.4,
+   "end_sec": 82.3
+  },
+  "4": {
+   "video_id": "hnsh2xd2HSM",
+   "raw": "raw/2023/hnsh2xd2HSM_eohfficial_raw.json",
+   "start_sec": 82.3,
+   "end_sec": 114.7
+  },
+  "5": {
+   "video_id": "hnsh2xd2HSM",
+   "raw": "raw/2023/hnsh2xd2HSM_eohfficial_raw.json",
+   "start_sec": 114.7,
+   "end_sec": 161.8
+  },
+  "6": {
+   "video_id": "hnsh2xd2HSM",
+   "raw": "raw/2023/hnsh2xd2HSM_eohfficial_raw.json",
+   "start_sec": 161.8,
+   "end_sec": 199.5
+  },
+  "7": {
+   "video_id": "hnsh2xd2HSM",
+   "raw": "raw/2023/hnsh2xd2HSM_eohfficial_raw.json",
+   "start_sec": 199.5,
+   "end_sec": 291.3
+  },
+  "8": {
+   "video_id": "hnsh2xd2HSM",
+   "raw": "raw/2023/hnsh2xd2HSM_eohfficial_raw.json",
+   "start_sec": 291.3,
+   "end_sec": 349.7
+  },
+  "9": {
+   "video_id": "hnsh2xd2HSM",
+   "raw": "raw/2023/hnsh2xd2HSM_eohfficial_raw.json",
+   "start_sec": 349.7,
+   "end_sec": 492.6
+  },
+  "10": {
+   "video_id": "hnsh2xd2HSM",
+   "raw": "raw/2023/hnsh2xd2HSM_eohfficial_raw.json",
+   "start_sec": 492.6,
+   "end_sec": 556.8
+  },
+  "11": {
+   "video_id": "hnsh2xd2HSM",
+   "raw": "raw/2023/hnsh2xd2HSM_eohfficial_raw.json",
+   "start_sec": 556.8,
+   "end_sec": 687.6
+  },
+  "12": {
+   "video_id": "hnsh2xd2HSM",
+   "raw": "raw/2023/hnsh2xd2HSM_eohfficial_raw.json",
+   "start_sec": 687.6,
+   "end_sec": 883.9
+  },
+  "13": {
+   "video_id": "hnsh2xd2HSM",
+   "raw": "raw/2023/hnsh2xd2HSM_eohfficial_raw.json",
+   "start_sec": 883.9,
+   "end_sec": 1007.3
+  },
+  "14": {
+   "video_id": "ePyZAt_sOr0",
+   "raw": "raw/2023/ePyZAt_sOr0_eohfficial_q14_raw.json",
+   "start_sec": 0.04,
+   "end_sec": 539,
+   "note": "본영상에 없는 문항 — 같은 채널의 보완 영상"
+  },
+  "15": {
+   "video_id": "hnsh2xd2HSM",
+   "raw": "raw/2023/hnsh2xd2HSM_eohfficial_raw.json",
+   "start_sec": 1007.3,
+   "end_sec": 1359.2
+  },
+  "16": {
+   "video_id": "hnsh2xd2HSM",
+   "raw": "raw/2023/hnsh2xd2HSM_eohfficial_raw.json",
+   "start_sec": 1359.2,
+   "end_sec": 1383
+  },
+  "17": {
+   "video_id": "hnsh2xd2HSM",
+   "raw": "raw/2023/hnsh2xd2HSM_eohfficial_raw.json",
+   "start_sec": 1383,
+   "end_sec": 1402.5
+  },
+  "18": {
+   "video_id": "hnsh2xd2HSM",
+   "raw": "raw/2023/hnsh2xd2HSM_eohfficial_raw.json",
+   "start_sec": 1402.5,
+   "end_sec": 1436
+  },
+  "19": {
+   "video_id": "hnsh2xd2HSM",
+   "raw": "raw/2023/hnsh2xd2HSM_eohfficial_raw.json",
+   "start_sec": 1436,
+   "end_sec": 1499.9
+  },
+  "20": {
+   "video_id": "hnsh2xd2HSM",
+   "raw": "raw/2023/hnsh2xd2HSM_eohfficial_raw.json",
+   "start_sec": 1499.9,
+   "end_sec": 1649.2
+  },
+  "21": {
+   "video_id": "hnsh2xd2HSM",
+   "raw": "raw/2023/hnsh2xd2HSM_eohfficial_raw.json",
+   "start_sec": 1649.2,
+   "end_sec": 1894.9
+  },
+  "22": {
+   "video_id": "hnsh2xd2HSM",
+   "raw": "raw/2023/hnsh2xd2HSM_eohfficial_raw.json",
+   "start_sec": 1894.9,
+   "end_sec": 2236.6
+  }
+ }
+}

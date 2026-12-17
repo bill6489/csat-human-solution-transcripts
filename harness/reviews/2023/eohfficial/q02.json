@@ -1,0 +1,12 @@
+{
+ "final": "pass",
+ "rounds": [
+  {
+   "round": 1,
+   "by": "claude",
+   "verdict": "pass",
+   "recall": 0.905,
+   "issues": []
+  }
+ ]
+}

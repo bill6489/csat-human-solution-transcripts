@@ -1,0 +1,146 @@
+{
+ "title": "직각삼각형에서의 삼각비",
+ "panels": [
+  {
+   "axes": false,
+   "elements": [
+    {
+     "color": 0,
+     "filled": false,
+     "points": [
+      [
+       "0",
+       "0"
+      ],
+      [
+       "2*sqrt(5)",
+       "0"
+      ],
+      [
+       "2*sqrt(5)",
+       "sqrt(5)"
+      ]
+     ],
+     "style": "solid",
+     "type": "polygon"
+    },
+    {
+     "color": 1,
+     "from": [
+      "0",
+      "0"
+     ],
+     "style": "solid",
+     "to": [
+      "2*sqrt(5)",
+      "0"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 0,
+     "from": [
+      "2*sqrt(5)-0.35",
+      "0"
+     ],
+     "style": "solid",
+     "to": [
+      "2*sqrt(5)-0.35",
+      "0.35"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 0,
+     "from": [
+      "2*sqrt(5)-0.35",
+      "0.35"
+     ],
+     "style": "solid",
+     "to": [
+      "2*sqrt(5)",
+      "0.35"
+     ],
+     "type": "segment"
+    },
+    {
+     "center": [
+      "0",
+      "0"
+     ],
+     "color": 2,
+     "domain": [
+      "0",
+      "26.565"
+     ],
+     "r": "0.9",
+     "style": "solid",
+     "type": "arc"
+    },
+    {
+     "at": [
+      "1.18",
+      "0.26"
+     ],
+     "color": 2,
+     "offset": [
+      0,
+      0
+     ],
+     "text": "$\\theta$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "sqrt(5)",
+      "sqrt(5)/2"
+     ],
+     "color": 0,
+     "offset": [
+      -10,
+      12
+     ],
+     "text": "$5$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2*sqrt(5)",
+      "sqrt(5)/2"
+     ],
+     "color": 0,
+     "offset": [
+      14,
+      0
+     ],
+     "text": "$\\sqrt{5}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "sqrt(5)",
+      "0"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      0,
+      -24
+     ],
+     "text": "① $2\\sqrt{5}$",
+     "type": "text"
+    }
+   ],
+   "equal": true,
+   "title": "$|\\sin\\theta|=\\frac{\\sqrt{5}}{5}$인 직각삼각형",
+   "xlim": [
+    "-0.8",
+    "5.8"
+   ],
+   "ylim": [
+    "-1.0",
+    "3.0"
+   ]
+  }
+ ]
+}

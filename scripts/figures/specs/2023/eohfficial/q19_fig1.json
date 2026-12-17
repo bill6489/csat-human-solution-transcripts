@@ -1,0 +1,426 @@
+{
+ "title": "2023학년도 수능 공통 19번 그래프 해설",
+ "panels": [
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 0,
+     "domain": [
+      "-1.12",
+      "3.20"
+     ],
+     "expr": "2*x**3 - 6*x**2",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 4,
+     "from": [
+      "2",
+      "0"
+     ],
+     "style": "dashed",
+     "to": [
+      "2",
+      "-8"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 4,
+     "from": [
+      "0",
+      "-8"
+     ],
+     "style": "dashed",
+     "to": [
+      "2",
+      "-8"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 2,
+     "from": [
+      "2",
+      "0"
+     ],
+     "style": "dotted",
+     "to": [
+      "2",
+      "0.9"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 2,
+     "from": [
+      "3",
+      "0"
+     ],
+     "style": "dotted",
+     "to": [
+      "3",
+      "0.9"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 2,
+     "from": [
+      "0",
+      "0.9"
+     ],
+     "style": "solid",
+     "to": [
+      "2",
+      "0.9"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 3,
+     "from": [
+      "2",
+      "0.9"
+     ],
+     "style": "solid",
+     "to": [
+      "3",
+      "0.9"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "0",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "3",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2",
+      "0"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2",
+      "-8"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "1",
+      "0.9"
+     ],
+     "callout": false,
+     "color": 2,
+     "offset": [
+      0,
+      6
+     ],
+     "text": "$2$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2.5",
+      "0.9"
+     ],
+     "callout": false,
+     "color": 3,
+     "offset": [
+      0,
+      6
+     ],
+     "text": "$1$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "3.15",
+      "2*3.15**3 - 6*3.15**2"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      -95,
+      12
+     ],
+     "text": "① $y=2x^2(x-3)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0",
+      "0"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      -72,
+      18
+     ],
+     "text": "② 접함 $(0, 0)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2",
+      "0"
+     ],
+     "callout": true,
+     "color": 2,
+     "offset": [
+      -80,
+      -22
+     ],
+     "text": "③ $2:1$ 내분점",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2",
+      "-8"
+     ],
+     "callout": false,
+     "color": 1,
+     "offset": [
+      10,
+      -14
+     ],
+     "text": "$(2, -8)$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "$y=2x^2(x-3)$의 개형과 극솟점",
+   "xlim": [
+    "-1.6",
+    "4.0"
+   ],
+   "xticks": [
+    {
+     "at": "0",
+     "label": "$0$"
+    },
+    {
+     "at": "2",
+     "label": "$2$"
+    },
+    {
+     "at": "3",
+     "label": "$3$"
+    }
+   ],
+   "ylim": [
+    "-10.5",
+    "4.5"
+   ],
+   "yticks": [
+    {
+     "at": "-8",
+     "label": "$-8$"
+    }
+   ]
+  },
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 0,
+     "domain": [
+      "-1.12",
+      "3.20"
+     ],
+     "expr": "2*x**3 - 6*x**2",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "at": "-8",
+     "color": 4,
+     "style": "dashed",
+     "type": "hline"
+    },
+    {
+     "at": "2*3.15**3 - 6*3.15**2",
+     "color": 2,
+     "style": "dashed",
+     "type": "hline"
+    },
+    {
+     "at": "-4",
+     "color": 1,
+     "style": "solid",
+     "type": "hline"
+    },
+    {
+     "at": [
+      "3.15",
+      "2*3.15**3 - 6*3.15**2"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "1 - sqrt(3)",
+      "-4"
+     ],
+     "color": 3,
+     "filled": false,
+     "type": "point"
+    },
+    {
+     "at": [
+      "1",
+      "-4"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "1 + sqrt(3)",
+      "-4"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2",
+      "-8"
+     ],
+     "color": 4,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "3.15",
+      "2*3.15**3 - 6*3.15**2"
+     ],
+     "callout": true,
+     "color": 2,
+     "offset": [
+      -115,
+      10
+     ],
+     "text": "④ $y=-k$ (교점 1개)",
+     "type": "text"
+    },
+    {
+     "at": [
+      "3.55",
+      "-4"
+     ],
+     "callout": false,
+     "color": 1,
+     "offset": [
+      -12,
+      12
+     ],
+     "text": "⑤ $y=-k$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1.85",
+      "-4"
+     ],
+     "callout": false,
+     "color": 1,
+     "offset": [
+      0,
+      12
+     ],
+     "text": "양의 실근 2개",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1 - sqrt(3)",
+      "-4"
+     ],
+     "callout": true,
+     "color": 3,
+     "offset": [
+      -38,
+      22
+     ],
+     "text": "음의 실근",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2",
+      "-8"
+     ],
+     "callout": true,
+     "color": 4,
+     "offset": [
+      16,
+      -18
+     ],
+     "text": "⑥ 극솟값 $-8$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "직선 $y=-k$와의 교점과 양의 실근",
+   "xlim": [
+    "-1.6",
+    "4.2"
+   ],
+   "xticks": [
+    {
+     "at": "0",
+     "label": "$0$"
+    },
+    {
+     "at": "2",
+     "label": "$2$"
+    },
+    {
+     "at": "3",
+     "label": "$3$"
+    }
+   ],
+   "ylim": [
+    "-10.5",
+    "4.5"
+   ],
+   "yticks": [
+    {
+     "at": "-8",
+     "label": "$-8$"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,223 @@
+{
+ "title": "$y=-\\sqrt{3}\\tan 2x$의 그래프와 점근선, $x=-\\frac{\\pi}{6}$의 위치",
+ "panels": [
+  {
+   "axes": true,
+   "elements": [
+    {
+     "at": "-pi/4",
+     "color": 3,
+     "style": "dashed",
+     "type": "vline"
+    },
+    {
+     "at": "pi/4",
+     "color": 3,
+     "style": "dashed",
+     "type": "vline"
+    },
+    {
+     "at": "3*pi/4",
+     "color": 3,
+     "style": "dashed",
+     "type": "vline"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "-0.65",
+      "0.65"
+     ],
+     "expr": "-sqrt(3)*tan(2*x)",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "pi/2 - 0.65",
+      "pi/2 + 0.65"
+     ],
+     "expr": "-sqrt(3)*tan(2*x)",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "at": [
+      "0",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "pi/2",
+      "0"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "-pi/6",
+      "0"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "-pi/6",
+      "3"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "color": 2,
+     "from": [
+      "-pi/6",
+      "0"
+     ],
+     "style": "dotted",
+     "to": [
+      "-pi/6",
+      "3"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "-0.30",
+      "sqrt(3)*tan(0.6)"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      22,
+      22
+     ],
+     "text": "$y=-\\sqrt{3}\\tan 2x$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "pi/2 - 0.45",
+      "sqrt(3)*tan(0.9)"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      18,
+      12
+     ],
+     "text": "① 다음 가지",
+     "type": "text"
+    },
+    {
+     "at": [
+      "pi/2",
+      "0"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      14,
+      18
+     ],
+     "text": "② $\\frac{\\pi}{2}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "pi/4",
+      "-4.5"
+     ],
+     "callout": false,
+     "color": 3,
+     "offset": [
+      10,
+      0
+     ],
+     "text": "③ $x=\\frac{\\pi}{4}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-pi/4",
+      "-4.5"
+     ],
+     "callout": false,
+     "color": 3,
+     "offset": [
+      10,
+      0
+     ],
+     "text": "④ $x=-\\frac{\\pi}{4}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-pi/6",
+      "0"
+     ],
+     "callout": true,
+     "color": 2,
+     "offset": [
+      8,
+      -24
+     ],
+     "text": "⑤ $-\\frac{\\pi}{6}$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "$y=-\\sqrt{3}\\tan 2x$의 그래프와 점근선",
+   "xlim": [
+    "-1.05",
+    "2.60"
+   ],
+   "xticks": [
+    {
+     "at": "-pi/4",
+     "label": "$-\\frac{\\pi}{4}$"
+    },
+    {
+     "at": "0",
+     "label": "$0$"
+    },
+    {
+     "at": "pi/4",
+     "label": "$\\frac{\\pi}{4}$"
+    },
+    {
+     "at": "pi/2",
+     "label": "$\\frac{\\pi}{2}$"
+    },
+    {
+     "at": "3*pi/4",
+     "label": "$\\frac{3\\pi}{4}$"
+    }
+   ],
+   "ylim": [
+    "-6",
+    "6"
+   ],
+   "yticks": [
+    {
+     "at": "-3",
+     "label": "$-3$"
+    },
+    {
+     "at": "3",
+     "label": "$3$"
+    }
+   ]
+  }
+ ]
+}

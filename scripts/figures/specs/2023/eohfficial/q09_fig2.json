@@ -1,0 +1,401 @@
+{
+ "title": "$y$축 평행이동($a<0$, $a>0$)에 따른 최댓값 $7$과 최솟값 $3$의 위치",
+ "panels": [
+  {
+   "axes": true,
+   "elements": [
+    {
+     "at": "-pi/4",
+     "color": 3,
+     "style": "dashed",
+     "type": "vline"
+    },
+    {
+     "at": "pi/4",
+     "color": 3,
+     "style": "dashed",
+     "type": "vline"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "-0.71",
+      "0.53"
+     ],
+     "expr": "-1 - sqrt(3)*tan(2*x)",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 1,
+     "domain": [
+      "-0.6788",
+      "-0.5811"
+     ],
+     "expr": "-1 - sqrt(3)*tan(2*x)",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 1,
+     "from": [
+      "-0.6788",
+      "7"
+     ],
+     "style": "dotted",
+     "to": [
+      "0",
+      "7"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 1,
+     "from": [
+      "-0.6788",
+      "7"
+     ],
+     "style": "dotted",
+     "to": [
+      "-0.6788",
+      "0"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 2,
+     "from": [
+      "-0.5811",
+      "3"
+     ],
+     "style": "dotted",
+     "to": [
+      "0",
+      "3"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 2,
+     "from": [
+      "-0.5811",
+      "3"
+     ],
+     "style": "dotted",
+     "to": [
+      "-0.5811",
+      "0"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "0",
+      "-1"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "-0.6788",
+      "7"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "-0.5811",
+      "3"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "0",
+      "-1"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      -66,
+      -16
+     ],
+     "text": "$(0, a)$ ($a<0$)",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-0.6788",
+      "7"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      18,
+      12
+     ],
+     "text": "⑦ 최대 $7$ ($x=-\\frac{\\pi}{6}$ 가정)",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-0.5811",
+      "3"
+     ],
+     "callout": true,
+     "color": 2,
+     "offset": [
+      20,
+      10
+     ],
+     "text": "⑥ 최소 $3$ ($x=b$ 가정)",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "$a<0$ 가정 (개형)",
+   "xlim": [
+    "-1.0",
+    "1.0"
+   ],
+   "xticks": [
+    {
+     "at": "-pi/4",
+     "label": "$-\\frac{\\pi}{4}$"
+    },
+    {
+     "at": "0",
+     "label": "$0$"
+    },
+    {
+     "at": "pi/4",
+     "label": "$\\frac{\\pi}{4}$"
+    }
+   ],
+   "ylim": [
+    "-4",
+    "10"
+   ],
+   "yticks": [
+    {
+     "at": "3",
+     "label": "$3$"
+    },
+    {
+     "at": "7",
+     "label": "$7$"
+    }
+   ]
+  },
+  {
+   "axes": true,
+   "elements": [
+    {
+     "at": "-pi/4",
+     "color": 3,
+     "style": "dashed",
+     "type": "vline"
+    },
+    {
+     "at": "pi/4",
+     "color": 3,
+     "style": "dashed",
+     "type": "vline"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "-0.65",
+      "0.68"
+     ],
+     "expr": "4 - sqrt(3)*tan(2*x)",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 1,
+     "domain": [
+      "-pi/6",
+      "pi/12"
+     ],
+     "expr": "4 - sqrt(3)*tan(2*x)",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 1,
+     "from": [
+      "-pi/6",
+      "7"
+     ],
+     "style": "dotted",
+     "to": [
+      "0",
+      "7"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 1,
+     "from": [
+      "-pi/6",
+      "7"
+     ],
+     "style": "dotted",
+     "to": [
+      "-pi/6",
+      "0"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 2,
+     "from": [
+      "pi/12",
+      "3"
+     ],
+     "style": "dotted",
+     "to": [
+      "0",
+      "3"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 2,
+     "from": [
+      "pi/12",
+      "3"
+     ],
+     "style": "dotted",
+     "to": [
+      "pi/12",
+      "0"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "0",
+      "4"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "-pi/6",
+      "7"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "pi/12",
+      "3"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "0",
+      "4"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      12,
+      22
+     ],
+     "text": "$(0, 4)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-pi/6",
+      "7"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      16,
+      12
+     ],
+     "text": "⑧ $(-\\frac{\\pi}{6}, 7)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "pi/12",
+      "3"
+     ],
+     "callout": true,
+     "color": 2,
+     "offset": [
+      18,
+      4
+     ],
+     "text": "⑨ $(b, 3)=(\\frac{\\pi}{12}, 3)$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "$a>0$ (실제: $a=4, b=\\frac{\\pi}{12}$)",
+   "xlim": [
+    "-1.0",
+    "1.0"
+   ],
+   "xticks": [
+    {
+     "at": "-pi/4",
+     "label": "$-\\frac{\\pi}{4}$"
+    },
+    {
+     "at": "-pi/6",
+     "label": "$-\\frac{\\pi}{6}$"
+    },
+    {
+     "at": "0",
+     "label": "$0$"
+    },
+    {
+     "at": "pi/12",
+     "label": "$\\frac{\\pi}{12}$"
+    },
+    {
+     "at": "pi/4",
+     "label": "$\\frac{\\pi}{4}$"
+    }
+   ],
+   "ylim": [
+    "-4",
+    "10"
+   ],
+   "yticks": [
+    {
+     "at": "3",
+     "label": "$3$"
+    },
+    {
+     "at": "4",
+     "label": "$4$"
+    },
+    {
+     "at": "7",
+     "label": "$7$"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+{
+ "final": "pass",
+ "rounds": [
+  {
+   "round": 1,
+   "by": "mechanical",
+   "verdict": "revise",
+   "recall": 0.396,
+   "issues": [
+    {
+     "severity": "blocker",
+     "category": "format",
+     "where": "기계 검사",
+     "problem": "원 자막 한글 발화 보존율 40% (<62%): 요약되거나 빠진 발화가 있다. 빠진 부분을 원문 순서대로 복원하라.",
+     "fix": "지적된 항목을 고쳐라"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "by": "claude",
+   "verdict": "pass",
+   "recall": 0.943,
+   "issues": [
+    {
+     "severity": "minor",
+     "category": "fidelity",
+     "where": "[05:13] 문단, 원 자막 05:29~05:38 부분",
+     "problem": "'-사인 세타이기 때문에'와 '사인 세타가 - 5분의 루트 5라는 것이 되고'의 발화가 한글 없이 수식($-\\sin\\theta$, $-\\frac{\\sqrt{5}}{5}$)으로만 적혀 있다. 다른 곳의 '한글 발화(수식)' 병기 방식과 다르다. 의미 손실은 없다.",
+     "fix": "'마이너스 사인 세타($-\\sin\\theta$)이기 때문에', '사인 세타($\\sin\\theta$)가 마이너스 5분의 루트 5($-\\frac{\\sqrt{5}}{5}$)라는 것이 되고'로 한글 발화를 병기한다."
+    }
+   ]
+  }
+ ]
+}

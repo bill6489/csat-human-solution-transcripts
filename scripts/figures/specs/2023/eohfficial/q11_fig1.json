@@ -1,0 +1,506 @@
+{
+ "title": "2023학년도 수능 공통 11번 도형 및 보조 직각삼각형",
+ "panels": [
+  {
+   "axes": false,
+   "elements": [
+    {
+     "center": [
+      "0",
+      "0"
+     ],
+     "color": 0,
+     "r": "5*sqrt(2)/2",
+     "style": "solid",
+     "type": "circle"
+    },
+    {
+     "color": 1,
+     "from": [
+      "-3*sqrt(2)/2",
+      "2*sqrt(2)"
+     ],
+     "style": "solid",
+     "to": [
+      "-2*sqrt(2)",
+      "-3*sqrt(2)/2"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 2,
+     "from": [
+      "-2*sqrt(2)",
+      "-3*sqrt(2)/2"
+     ],
+     "style": "solid",
+     "to": [
+      "0",
+      "-5*sqrt(2)/2"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 2,
+     "from": [
+      "0",
+      "-5*sqrt(2)/2"
+     ],
+     "style": "solid",
+     "to": [
+      "2*sqrt(2)",
+      "-3*sqrt(2)/2"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 1,
+     "from": [
+      "2*sqrt(2)",
+      "-3*sqrt(2)/2"
+     ],
+     "style": "solid",
+     "to": [
+      "-3*sqrt(2)/2",
+      "2*sqrt(2)"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 3,
+     "from": [
+      "-3*sqrt(2)/2",
+      "2*sqrt(2)"
+     ],
+     "style": "solid",
+     "to": [
+      "0",
+      "-5*sqrt(2)/2"
+     ],
+     "type": "segment"
+    },
+    {
+     "center": [
+      "-3*sqrt(2)/2",
+      "2*sqrt(2)"
+     ],
+     "color": 4,
+     "domain": [
+      "261.87",
+      "288.43"
+     ],
+     "r": "1.15",
+     "style": "solid",
+     "type": "arc"
+    },
+    {
+     "center": [
+      "-3*sqrt(2)/2",
+      "2*sqrt(2)"
+     ],
+     "color": 5,
+     "domain": [
+      "288.43",
+      "315"
+     ],
+     "r": "1.45",
+     "style": "solid",
+     "type": "arc"
+    },
+    {
+     "at": [
+      "-3*sqrt(2)/2",
+      "2*sqrt(2)"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "-2*sqrt(2)",
+      "-3*sqrt(2)/2"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "0",
+      "-5*sqrt(2)/2"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2*sqrt(2)",
+      "-3*sqrt(2)/2"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "-3*sqrt(2)/2",
+      "2*sqrt(2)"
+     ],
+     "color": 0,
+     "offset": [
+      -12,
+      8
+     ],
+     "text": "A",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-2*sqrt(2)",
+      "-3*sqrt(2)/2"
+     ],
+     "color": 0,
+     "offset": [
+      -14,
+      -6
+     ],
+     "text": "B",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0",
+      "-5*sqrt(2)/2"
+     ],
+     "color": 0,
+     "offset": [
+      0,
+      -16
+     ],
+     "text": "C",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2*sqrt(2)",
+      "-3*sqrt(2)/2"
+     ],
+     "color": 0,
+     "offset": [
+      12,
+      -6
+     ],
+     "text": "D",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-7*sqrt(2)/4",
+      "sqrt(2)/4"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      -48,
+      6
+     ],
+     "text": "① $5$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-1.18",
+      "0"
+     ],
+     "color": 3,
+     "offset": [
+      14,
+      0
+     ],
+     "text": "② $3\\sqrt{5}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "sqrt(2)/4",
+      "sqrt(2)/4"
+     ],
+     "color": 1,
+     "offset": [
+      16,
+      14
+     ],
+     "text": "③ $7$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-2.02",
+      "1.68"
+     ],
+     "callout": true,
+     "color": 4,
+     "offset": [
+      -62,
+      16
+     ],
+     "text": "④ $\\theta$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-1.36",
+      "1.59"
+     ],
+     "callout": true,
+     "color": 5,
+     "offset": [
+      46,
+      32
+     ],
+     "text": "⑤ $\\theta$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-sqrt(2)",
+      "-2*sqrt(2)"
+     ],
+     "callout": true,
+     "color": 2,
+     "offset": [
+      -26,
+      -24
+     ],
+     "text": "⑥ $a$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "sqrt(2)",
+      "-2*sqrt(2)"
+     ],
+     "callout": true,
+     "color": 2,
+     "offset": [
+      22,
+      -22
+     ],
+     "text": "$a$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-1.75",
+      "-1.45"
+     ],
+     "color": 4,
+     "offset": [
+      0,
+      0
+     ],
+     "text": "⑦",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0.65",
+      "-1.35"
+     ],
+     "color": 5,
+     "offset": [
+      0,
+      0
+     ],
+     "text": "⑧",
+     "type": "text"
+    }
+   ],
+   "equal": true,
+   "title": "원에 내접하는 사각형 ABCD",
+   "xlim": [
+    "-5.0",
+    "5.0"
+   ],
+   "ylim": [
+    "-4.8",
+    "4.8"
+   ]
+  },
+  {
+   "axes": false,
+   "elements": [
+    {
+     "color": 1,
+     "from": [
+      "0",
+      "0"
+     ],
+     "style": "solid",
+     "to": [
+      "2",
+      "0"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 2,
+     "from": [
+      "2",
+      "0"
+     ],
+     "style": "solid",
+     "to": [
+      "2",
+      "1"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 1,
+     "from": [
+      "0",
+      "0"
+     ],
+     "style": "solid",
+     "to": [
+      "2",
+      "1"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 0,
+     "from": [
+      "1.82",
+      "0"
+     ],
+     "style": "solid",
+     "to": [
+      "1.82",
+      "0.18"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 0,
+     "from": [
+      "1.82",
+      "0.18"
+     ],
+     "style": "solid",
+     "to": [
+      "2",
+      "0.18"
+     ],
+     "type": "segment"
+    },
+    {
+     "center": [
+      "0",
+      "0"
+     ],
+     "color": 4,
+     "domain": [
+      "0",
+      "26.57"
+     ],
+     "r": "0.45",
+     "style": "solid",
+     "type": "arc"
+    },
+    {
+     "at": [
+      "0",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2",
+      "1"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "0.62",
+      "0.14"
+     ],
+     "color": 4,
+     "offset": [
+      0,
+      0
+     ],
+     "text": "$\\theta$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1",
+      "0"
+     ],
+     "color": 1,
+     "offset": [
+      0,
+      -14
+     ],
+     "text": "$2$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1",
+      "0.5"
+     ],
+     "color": 1,
+     "offset": [
+      -12,
+      12
+     ],
+     "text": "$\\sqrt{5}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2",
+      "0.5"
+     ],
+     "color": 2,
+     "offset": [
+      18,
+      0
+     ],
+     "text": "⑨ $1$",
+     "type": "text"
+    }
+   ],
+   "equal": true,
+   "title": "직각삼각형으로 사인값 구하기",
+   "xlim": [
+    "-0.5",
+    "2.9"
+   ],
+   "ylim": [
+    "-0.6",
+    "1.8"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,381 @@
+{
+ "title": "함수 $f(x)=a-\\sqrt{3}\\tan 2x$의 개형과 최대·최소 조건",
+ "panels": [
+  {
+   "axes": true,
+   "elements": [
+    {
+     "at": "-pi/4",
+     "color": 2,
+     "style": "dashed",
+     "type": "vline"
+    },
+    {
+     "at": "pi/4",
+     "color": 2,
+     "style": "dashed",
+     "type": "vline"
+    },
+    {
+     "color": 2,
+     "from": [
+      "-pi/4",
+      "-0.2"
+     ],
+     "style": "solid",
+     "to": [
+      "-pi/4",
+      "0.2"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 2,
+     "from": [
+      "pi/4",
+      "-0.2"
+     ],
+     "style": "solid",
+     "to": [
+      "pi/4",
+      "0.2"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "-0.675",
+      "0.675"
+     ],
+     "expr": "4 - sqrt(3)*tan(2*x)",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 1,
+     "domain": [
+      "-pi/6",
+      "pi/12"
+     ],
+     "expr": "4 - sqrt(3)*tan(2*x)",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 3,
+     "domain": [
+      "pi/2 - 0.675",
+      "1.55"
+     ],
+     "expr": "4 - sqrt(3)*tan(2*x)",
+     "style": "dashed",
+     "type": "curve"
+    },
+    {
+     "color": 1,
+     "from": [
+      "-pi/6",
+      "0"
+     ],
+     "style": "solid",
+     "to": [
+      "pi/12",
+      "0"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 1,
+     "from": [
+      "-pi/6",
+      "0"
+     ],
+     "style": "dotted",
+     "to": [
+      "-pi/6",
+      "7"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 1,
+     "from": [
+      "-pi/6",
+      "7"
+     ],
+     "style": "dotted",
+     "to": [
+      "0",
+      "7"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 1,
+     "from": [
+      "pi/12",
+      "0"
+     ],
+     "style": "dotted",
+     "to": [
+      "pi/12",
+      "3"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 1,
+     "from": [
+      "0",
+      "3"
+     ],
+     "style": "dotted",
+     "to": [
+      "pi/12",
+      "3"
+     ],
+     "type": "segment"
+    },
+    {
+     "arrow": true,
+     "color": 2,
+     "from": [
+      "0",
+      "10.8"
+     ],
+     "style": "solid",
+     "to": [
+      "-pi/4",
+      "10.8"
+     ],
+     "type": "segment"
+    },
+    {
+     "arrow": true,
+     "color": 2,
+     "from": [
+      "0",
+      "10.8"
+     ],
+     "style": "solid",
+     "to": [
+      "pi/4",
+      "10.8"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "-pi/6",
+      "7"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "pi/12",
+      "3"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "-pi/6",
+      "0"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "pi/12",
+      "0"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "-pi/4",
+      "10.8"
+     ],
+     "callout": false,
+     "color": 2,
+     "offset": [
+      -44,
+      0
+     ],
+     "text": "$x=-\\frac{\\pi}{4}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-pi/4",
+      "0"
+     ],
+     "callout": false,
+     "color": 2,
+     "offset": [
+      -30,
+      -12
+     ],
+     "text": "$-\\frac{\\pi}{4}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "pi/4",
+      "0"
+     ],
+     "callout": false,
+     "color": 2,
+     "offset": [
+      6,
+      -12
+     ],
+     "text": "$\\frac{\\pi}{4}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "pi/4",
+      "-3.0"
+     ],
+     "callout": false,
+     "color": 2,
+     "offset": [
+      6,
+      0
+     ],
+     "text": "$x=\\frac{\\pi}{4}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-0.15",
+      "4 - sqrt(3)*tan(-0.3)"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      28,
+      16
+     ],
+     "text": "① $y=f(x)$ (감소)",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0.05",
+      "10.8"
+     ],
+     "callout": false,
+     "color": 2,
+     "offset": [
+      0,
+      6
+     ],
+     "text": "② $(-\\frac{\\pi}{4}, \\frac{\\pi}{4})$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "pi/4",
+      "1.5"
+     ],
+     "callout": true,
+     "color": 3,
+     "offset": [
+      16,
+      0
+     ],
+     "text": "③ $\\frac{\\pi}{4}$ 넘으면 발산",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-pi/12",
+      "0"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      0,
+      16
+     ],
+     "text": "④ $[-\\frac{\\pi}{6}, b]$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-pi/6",
+      "7"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      36,
+      28
+     ],
+     "text": "최댓값 $(-\\frac{\\pi}{6}, 7)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "pi/12",
+      "3"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      8,
+      12
+     ],
+     "text": "최솟값 $(b, 3)$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "$f(x)=4-\\sqrt{3}\\tan 2x$의 그래프와 구간 $[-\\frac{\\pi}{6}, b]$",
+   "xlim": [
+    "-1.28",
+    "1.65"
+   ],
+   "xticks": [
+    {
+     "at": "-pi/6",
+     "label": "$-\\frac{\\pi}{6}$"
+    },
+    {
+     "at": "pi/12",
+     "label": "$b=\\frac{\\pi}{12}$"
+    }
+   ],
+   "ylim": [
+    "-3.8",
+    "12.2"
+   ],
+   "yticks": [
+    {
+     "at": "3",
+     "label": "$3$"
+    },
+    {
+     "at": "4",
+     "label": "$4$"
+    },
+    {
+     "at": "7",
+     "label": "$7$"
+    }
+   ]
+  }
+ ]
+}

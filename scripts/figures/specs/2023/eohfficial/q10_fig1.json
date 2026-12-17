@@ -1,0 +1,222 @@
+{
+ "title": "두 곡선으로 둘러싸인 넓이 A, B와 공통 영역(별)",
+ "panels": [
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 1,
+     "domain": [
+      "0",
+      "1.2064"
+     ],
+     "expr": "-x**2+14/3",
+     "expr2": "x**3+x**2",
+     "type": "fill"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "1.2064",
+      "2"
+     ],
+     "expr": "x**3+x**2",
+     "expr2": "-x**2+14/3",
+     "type": "fill"
+    },
+    {
+     "color": 2,
+     "domain": [
+      "0",
+      "1.2064"
+     ],
+     "expr": "x**3+x**2",
+     "expr2": "0",
+     "type": "fill"
+    },
+    {
+     "color": 2,
+     "domain": [
+      "1.2064",
+      "2"
+     ],
+     "expr": "-x**2+14/3",
+     "expr2": "0",
+     "type": "fill"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "-1.45",
+      "2.08"
+     ],
+     "expr": "x**3+x**2",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 1,
+     "domain": [
+      "-1.6",
+      "2.45"
+     ],
+     "expr": "-x**2+14/3",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "at": "2",
+     "color": 3,
+     "style": "dashed",
+     "type": "vline"
+    },
+    {
+     "at": [
+      "1.2064",
+      "3.2112"
+     ],
+     "color": 4,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "0",
+      "14/3"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2",
+      "12"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2",
+      "2/3"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "0.45",
+      "2.7"
+     ],
+     "callout": false,
+     "color": 1,
+     "offset": [
+      0,
+      0
+     ],
+     "text": "① $A$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1.7",
+      "4.8"
+     ],
+     "callout": false,
+     "color": 0,
+     "offset": [
+      0,
+      0
+     ],
+     "text": "② $B$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1.15",
+      "1.1"
+     ],
+     "callout": false,
+     "color": 2,
+     "offset": [
+      0,
+      0
+     ],
+     "text": "③ 별",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-0.7",
+      "-(-0.7)**2+14/3"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      -10,
+      26
+     ],
+     "text": "④ $y=-x^2+k$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1.85",
+      "1.85**3+1.85**2"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      -70,
+      8
+     ],
+     "text": "⑤ $y=x^3+x^2$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2",
+      "10.5"
+     ],
+     "callout": false,
+     "color": 3,
+     "offset": [
+      8,
+      0
+     ],
+     "text": "$x=2$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "영역 A, B와 공통 영역(별)의 위치 관계 ($k=14/3$)",
+   "xlim": [
+    "-1.6",
+    "2.8"
+   ],
+   "xticks": [
+    {
+     "at": "0",
+     "label": "$0$"
+    },
+    {
+     "at": "2",
+     "label": "$2$"
+    }
+   ],
+   "ylim": [
+    "-1.5",
+    "13.5"
+   ],
+   "yticks": [
+    {
+     "at": "14/3",
+     "label": "$k$"
+    }
+   ]
+  }
+ ]
+}

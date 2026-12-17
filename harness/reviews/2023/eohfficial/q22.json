@@ -1,0 +1,63 @@
+{
+ "final": "pass",
+ "rounds": [
+  {
+   "round": 1,
+   "by": "mechanical",
+   "verdict": "revise",
+   "recall": 0.912,
+   "issues": [
+    {
+     "severity": "blocker",
+     "category": "format",
+     "where": "기계 검사",
+     "problem": "그림 1 렌더링 오류: ParseFatalException: Unknown symbol: \\ge, found '\\'  (at char 2), (line:1, col:3)",
+     "fix": "지적된 항목을 고쳐라"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "by": "claude",
+   "verdict": "pass",
+   "recall": 0.912,
+   "issues": [
+    {
+     "severity": "minor",
+     "category": "figure",
+     "where": "fig1.png 왼쪽 패널, y축 눈금 4 부근",
+     "problem": "흰 배경의 '(1, f(1))' 라벨이 y축 선과 눈금 숫자 '4'의 위쪽을 덮어 '4'가 반쯤 잘려 보인다. 점 (1,4)의 위치 자체는 정확하다.",
+     "fix": "'(1, f(1))' 라벨을 점의 오른쪽 아래(예: x=1.1, y=3.6 부근)로 옮겨 y축과 눈금을 가리지 않게 한다."
+    },
+    {
+     "severity": "minor",
+     "category": "figure",
+     "where": "fig1.png 오른쪽 패널, ⑤·⑨ 라벨",
+     "problem": "⑤ (1,4) 상자가 y축 선과 눈금 '4' 바로 위에 걸쳐 있다. ⑨ y=mx+n 상자는 직선·곡선의 일부와 x=3 점선을 가린다. 읽을 수는 있다.",
+     "fix": "⑤는 y축 안쪽의 빈 공간으로, ⑨는 직선 오른쪽 아래의 빈 공간(예: x=3.3, y=4.8 부근)으로 옮기고 화살표로 연결한다."
+    },
+    {
+     "severity": "minor",
+     "category": "figure",
+     "where": "fig1.png 왼쪽 패널, 빨간 할선과 '평행 접점 (3/2)'",
+     "problem": "이동점을 x=3.5로 잡아 할선의 세 근이 1, 3/2, 7/2(합 6)가 된다. 그래서 할선이 평행 접점 (3/2, 39/8)을 정확히 지난다. 수학적으로는 맞지만, 할선과 이 점이 관련 있는 것처럼 오해할 수 있다.",
+     "fix": "이동점의 x좌표를 3.3이나 3.7 등으로 바꿔 우연한 일치를 없애고 ①②의 위치를 다시 계산한다."
+    },
+    {
+     "severity": "minor",
+     "category": "format",
+     "where": "그림 삽입부의 대체 텍스트와 그림 제목",
+     "problem": "대체 텍스트에 '2023 수능 공통 22번 — 2023학년도 수능 공통 22번'이 중복되어 있고, 그림 제목의 수식이 'f(x)=(x-2)^3+5'처럼 캐럿으로 표시된다.",
+     "fix": "대체 텍스트의 중복을 지우고, 제목 수식을 $f(x)=(x-2)^3+5$로 렌더링한다."
+    },
+    {
+     "severity": "minor",
+     "category": "stt",
+     "where": "교정 메모 (33:47, 36:45~36:47)",
+     "problem": "본문에서 고친 '아까지는' → '아까 전에는', '3 44 13' → 3/4, 13/4가 교정 메모에 빠져 있다. 교정 자체는 문맥에 맞다.",
+     "fix": "두 항목을 교정 메모에 추가한다."
+    }
+   ]
+  }
+ ]
+}

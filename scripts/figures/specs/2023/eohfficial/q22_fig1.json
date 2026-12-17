@@ -1,0 +1,684 @@
+{
+ "title": "2023학년도 수능 공통 22번 — f(x)=(x-2)^3+5의 접선과 g(x) 해석",
+ "panels": [
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 0,
+     "domain": [
+      "0.7",
+      "3.63"
+     ],
+     "expr": "(x-2)**3 + 5",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "at": [
+      "3.55",
+      "8.72"
+     ],
+     "color": 0,
+     "offset": [
+      -44,
+      4
+     ],
+     "text": "$y=f(x)$",
+     "type": "text"
+    },
+    {
+     "color": 1,
+     "from": [
+      "0.7",
+      "4 + 1.75*(0.7-1)"
+     ],
+     "style": "solid",
+     "to": [
+      "3.65",
+      "4 + 1.75*(3.65-1)"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "1",
+      "4"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "1",
+      "4"
+     ],
+     "color": 0,
+     "offset": [
+      -50,
+      8
+     ],
+     "text": "$(1, f(1))$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "3.5",
+      "8.375"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "3.5",
+      "8.375"
+     ],
+     "color": 1,
+     "offset": [
+      6,
+      -14
+     ],
+     "text": "$(x, f(x))$",
+     "type": "text"
+    },
+    {
+     "color": 1,
+     "from": [
+      "2 - sqrt(7/12) - 0.32",
+      "5 - (7/12)**1.5 - 1.75*0.32"
+     ],
+     "style": "dashed",
+     "to": [
+      "2 - sqrt(7/12) + 0.32",
+      "5 - (7/12)**1.5 + 1.75*0.32"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "2 - sqrt(7/12)",
+      "5 - (7/12)**1.5"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2 - sqrt(7/12)",
+      "5 - (7/12)**1.5"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      -16,
+      20
+     ],
+     "text": "①",
+     "type": "text"
+    },
+    {
+     "color": 1,
+     "from": [
+      "2 + sqrt(7/12) - 0.32",
+      "5 + (7/12)**1.5 - 1.75*0.32"
+     ],
+     "style": "dashed",
+     "to": [
+      "2 + sqrt(7/12) + 0.32",
+      "5 + (7/12)**1.5 + 1.75*0.32"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "2 + sqrt(7/12)",
+      "5 + (7/12)**1.5"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2 + sqrt(7/12)",
+      "5 + (7/12)**1.5"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      -18,
+      22
+     ],
+     "text": "②",
+     "type": "text"
+    },
+    {
+     "color": 2,
+     "from": [
+      "0.7",
+      "0.75*0.7 + 13/4"
+     ],
+     "style": "solid",
+     "to": [
+      "3.7",
+      "0.75*3.7 + 13/4"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 5,
+     "from": [
+      "2.5",
+      "2.5"
+     ],
+     "style": "dashed",
+     "to": [
+      "2.5",
+      "41/8"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "2.5",
+      "41/8"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2.5",
+      "41/8"
+     ],
+     "callout": true,
+     "color": 2,
+     "offset": [
+      14,
+      -26
+     ],
+     "text": "③ 접점 ($\\frac{5}{2}$)",
+     "type": "text"
+    },
+    {
+     "color": 3,
+     "from": [
+      "1.15",
+      "39/8 - 0.75*0.35"
+     ],
+     "style": "dotted",
+     "to": [
+      "1.85",
+      "39/8 + 0.75*0.35"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "1.5",
+      "39/8"
+     ],
+     "color": 3,
+     "filled": false,
+     "type": "point"
+    },
+    {
+     "at": [
+      "1.5",
+      "39/8"
+     ],
+     "callout": true,
+     "color": 3,
+     "offset": [
+      -10,
+      42
+     ],
+     "text": "평행 접점 ($\\frac{3}{2}$)",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2",
+      "5"
+     ],
+     "color": 4,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "arrow": true,
+     "color": 2,
+     "from": [
+      "2.5",
+      "2.95"
+     ],
+     "style": "solid",
+     "to": [
+      "3.8",
+      "2.95"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "3.15",
+      "2.95"
+     ],
+     "color": 2,
+     "offset": [
+      -38,
+      8
+     ],
+     "text": "④ $g(x)$ 범위 ($x \\geq \\frac{5}{2}$)",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "평균변화율과 g(x) 후보",
+   "xlim": [
+    "0.4",
+    "3.9"
+   ],
+   "xticks": [
+    {
+     "at": "1",
+     "label": "$1$"
+    },
+    {
+     "at": "1.5",
+     "label": "$\\frac{3}{2}$"
+    },
+    {
+     "at": "2",
+     "label": "$2$"
+    },
+    {
+     "at": "2.5",
+     "label": "$\\frac{5}{2}$"
+    },
+    {
+     "at": "3.5",
+     "label": "$x$"
+    }
+   ],
+   "ylim": [
+    "2.5",
+    "9.4"
+   ],
+   "yticks": [
+    {
+     "at": "4",
+     "label": "$4$"
+    },
+    {
+     "at": "5",
+     "label": "$5$"
+    }
+   ]
+  },
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 0,
+     "domain": [
+      "0.72",
+      "3.4"
+     ],
+     "expr": "(x-2)**3 + 5",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 1,
+     "from": [
+      "0.65",
+      "0.75*0.65 + 13/4"
+     ],
+     "style": "solid",
+     "to": [
+      "3.45",
+      "0.75*3.45 + 13/4"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "3.2",
+      "0.75*3.2 + 13/4"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      -16,
+      -28
+     ],
+     "text": "⑨ $y=mx+n$",
+     "type": "text"
+    },
+    {
+     "color": 5,
+     "from": [
+      "1",
+      "2.8"
+     ],
+     "style": "dashed",
+     "to": [
+      "1",
+      "4"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 5,
+     "from": [
+      "1.5",
+      "2.8"
+     ],
+     "style": "dashed",
+     "to": [
+      "1.5",
+      "39/8"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 5,
+     "from": [
+      "2",
+      "2.8"
+     ],
+     "style": "dashed",
+     "to": [
+      "2",
+      "5"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 5,
+     "from": [
+      "2.5",
+      "2.8"
+     ],
+     "style": "dashed",
+     "to": [
+      "2.5",
+      "41/8"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 5,
+     "from": [
+      "3",
+      "2.8"
+     ],
+     "style": "dashed",
+     "to": [
+      "3",
+      "6"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 5,
+     "from": [
+      "1",
+      "3.25"
+     ],
+     "style": "solid",
+     "to": [
+      "2.5",
+      "3.25"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "1.25",
+      "3.25"
+     ],
+     "color": 5,
+     "offset": [
+      -3,
+      5
+     ],
+     "text": "$1$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1.75",
+      "3.25"
+     ],
+     "color": 5,
+     "offset": [
+      -3,
+      5
+     ],
+     "text": "$1$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2.25",
+      "3.25"
+     ],
+     "color": 5,
+     "offset": [
+      -3,
+      5
+     ],
+     "text": "$1$",
+     "type": "text"
+    },
+    {
+     "color": 4,
+     "from": [
+      "0.75",
+      "4 - 3*0.25"
+     ],
+     "style": "dashed",
+     "to": [
+      "1.25",
+      "4 + 3*0.25"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "1",
+      "4"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "1",
+      "4"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      -48,
+      14
+     ],
+     "text": "⑤ $(1, 4)$",
+     "type": "text"
+    },
+    {
+     "color": 3,
+     "from": [
+      "1.2",
+      "39/8 - 0.75*0.3"
+     ],
+     "style": "dotted",
+     "to": [
+      "1.8",
+      "39/8 + 0.75*0.3"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "1.5",
+      "39/8"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "1.5",
+      "39/8"
+     ],
+     "callout": true,
+     "color": 3,
+     "offset": [
+      -34,
+      28
+     ],
+     "text": "⑦ $x=\\frac{3}{2}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2",
+      "5"
+     ],
+     "color": 4,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2",
+      "5"
+     ],
+     "callout": true,
+     "color": 4,
+     "offset": [
+      -14,
+      34
+     ],
+     "text": "⑥ 변곡점 $(2, 5)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2.5",
+      "41/8"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2.5",
+      "41/8"
+     ],
+     "callout": true,
+     "color": 2,
+     "offset": [
+      -18,
+      -32
+     ],
+     "text": "접점 $(\\frac{5}{2}, \\frac{41}{8})$",
+     "type": "text"
+    },
+    {
+     "color": 4,
+     "from": [
+      "2.75",
+      "6 - 3*0.25"
+     ],
+     "style": "dashed",
+     "to": [
+      "3.25",
+      "6 + 3*0.25"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "3",
+      "6"
+     ],
+     "color": 4,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "3",
+      "6"
+     ],
+     "callout": true,
+     "color": 4,
+     "offset": [
+      -58,
+      24
+     ],
+     "text": "⑧ $(3, 6)$, $g(1)=3$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "비율 관계 (1:1:1) 및 g(1)=3",
+   "xlim": [
+    "0.5",
+    "3.6"
+   ],
+   "xticks": [
+    {
+     "at": "1",
+     "label": "$1$"
+    },
+    {
+     "at": "1.5",
+     "label": "$\\frac{3}{2}$"
+    },
+    {
+     "at": "2",
+     "label": "$2$"
+    },
+    {
+     "at": "2.5",
+     "label": "$\\frac{5}{2}$"
+    },
+    {
+     "at": "3",
+     "label": "$3$"
+    }
+   ],
+   "ylim": [
+    "2.8",
+    "7.8"
+   ],
+   "yticks": [
+    {
+     "at": "4",
+     "label": "$4$"
+    },
+    {
+     "at": "5",
+     "label": "$5$"
+    },
+    {
+     "at": "6",
+     "label": "$6$"
+    }
+   ]
+  }
+ ]
+}

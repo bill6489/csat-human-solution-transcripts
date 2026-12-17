@@ -1,0 +1,416 @@
+{
+ "title": "각 구간 x절편의 부호 조건 판정",
+ "panels": [
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 0,
+     "domain": [
+      "-3.5",
+      "-1"
+     ],
+     "expr": "3**(x+2)-3",
+     "style": "dashed",
+     "type": "curve"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "-3.5",
+      "-1"
+     ],
+     "expr": "3-3**(x+2)",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "-1",
+      "0"
+     ],
+     "expr": "3**(x+2)-3",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 3,
+     "from": [
+      "-3.5",
+      "3"
+     ],
+     "style": "dashed",
+     "to": [
+      "0",
+      "3"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "0",
+      "6"
+     ],
+     "color": 0,
+     "filled": false,
+     "type": "point"
+    },
+    {
+     "at": [
+      "-1",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "color": 1,
+     "domain": [
+      "0",
+      "4"
+     ],
+     "expr": "log2(x+4)-3",
+     "style": "dashed",
+     "type": "curve"
+    },
+    {
+     "color": 1,
+     "domain": [
+      "0",
+      "4"
+     ],
+     "expr": "3-log2(x+4)",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 1,
+     "domain": [
+      "4",
+      "10.5"
+     ],
+     "expr": "log2(x+4)-3",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "at": [
+      "0",
+      "-1"
+     ],
+     "color": 1,
+     "filled": false,
+     "type": "point"
+    },
+    {
+     "at": [
+      "0",
+      "1"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "4",
+      "0"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": "0.7",
+     "color": 2,
+     "style": "dashed",
+     "type": "hline"
+    },
+    {
+     "at": [
+      "log(2.3)/log(3)-2",
+      "0.7"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "log(3.7)/log(3)-2",
+      "0.7"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2**2.3-4",
+      "0.7"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2**3.7-4",
+      "0.7"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "-1",
+      "0"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      -40,
+      -28
+     ],
+     "text": "⑦ $\\log_3 n - 2 < 0$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0",
+      "-1"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      22,
+      -16
+     ],
+     "text": "$(0, 2-n)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0",
+      "1"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      18,
+      18
+     ],
+     "text": "$(0, n-2)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "4",
+      "0"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      16,
+      -26
+     ],
+     "text": "⑧ $2^n - 4 > 0$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "6.0",
+      "0.7"
+     ],
+     "callout": false,
+     "color": 2,
+     "offset": [
+      0,
+      18
+     ],
+     "text": "$y=t$ (4점)",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "조건 만족: $x$절편이 음수·양수 ($n=3$)",
+   "xlim": [
+    "-3.5",
+    "10.5"
+   ],
+   "xticks": [
+    {
+     "at": "-1",
+     "label": "$-1$"
+    },
+    {
+     "at": "0",
+     "label": "$0$"
+    },
+    {
+     "at": "4",
+     "label": "$4$"
+    }
+   ],
+   "ylim": [
+    "-3.2",
+    "6.8"
+   ],
+   "yticks": [
+    {
+     "at": "-1",
+     "label": "$-1$"
+    },
+    {
+     "at": "1",
+     "label": "$1$"
+    },
+    {
+     "at": "3",
+     "label": "$3$"
+    },
+    {
+     "at": "6",
+     "label": "$6$"
+    }
+   ]
+  },
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 1,
+     "domain": [
+      "-3.5",
+      "0"
+     ],
+     "expr": "log2(x+4)-1",
+     "style": "dashed",
+     "type": "curve"
+    },
+    {
+     "color": 1,
+     "domain": [
+      "0",
+      "8.5"
+     ],
+     "expr": "log2(x+4)-1",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "at": [
+      "-2",
+      "0"
+     ],
+     "color": 1,
+     "filled": false,
+     "type": "point"
+    },
+    {
+     "at": [
+      "0",
+      "1"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": "1.6",
+     "color": 2,
+     "style": "dashed",
+     "type": "hline"
+    },
+    {
+     "at": [
+      "2**2.6-4",
+      "1.6"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "-2",
+      "0"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      -14,
+      -24
+     ],
+     "text": "$2^n-4 < 0$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "4",
+      "2"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      -18,
+      22
+     ],
+     "text": "⑨ 안 꺾이고 증가",
+     "type": "text"
+    },
+    {
+     "at": [
+      "5.6",
+      "1.6"
+     ],
+     "callout": false,
+     "color": 2,
+     "offset": [
+      0,
+      -16
+     ],
+     "text": "$y=t$ ($x \\geq 0$ 교점 1개)",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "불가능: $2^n-4 \\leq 0$인 경우 ($n=1$)",
+   "xlim": [
+    "-3.8",
+    "8.5"
+   ],
+   "xticks": [
+    {
+     "at": "-2",
+     "label": "$-2$"
+    },
+    {
+     "at": "0",
+     "label": "$0$"
+    },
+    {
+     "at": "4",
+     "label": "$4$"
+    }
+   ],
+   "ylim": [
+    "-2.2",
+    "4.2"
+   ],
+   "yticks": [
+    {
+     "at": "1",
+     "label": "$1$"
+    },
+    {
+     "at": "2",
+     "label": "$2$"
+    }
+   ]
+  }
+ ]
+}

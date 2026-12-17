@@ -1,0 +1,561 @@
+{
+ "title": "함수 y=f(x)의 개형과 y=t와의 교점 개수 비교",
+ "panels": [
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 0,
+     "domain": [
+      "-3.5",
+      "0"
+     ],
+     "expr": "3**(x+2)",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "at": [
+      "0",
+      "9"
+     ],
+     "color": 0,
+     "filled": false,
+     "type": "point"
+    },
+    {
+     "color": 1,
+     "domain": [
+      "-3.5",
+      "0"
+     ],
+     "expr": "log2(x+4)",
+     "style": "dashed",
+     "type": "curve"
+    },
+    {
+     "color": 1,
+     "domain": [
+      "0",
+      "8.5"
+     ],
+     "expr": "log2(x+4)",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "at": [
+      "0",
+      "2"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": "3",
+     "color": 2,
+     "style": "dashed",
+     "type": "hline"
+    },
+    {
+     "at": [
+      "-1",
+      "3"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "4",
+      "3"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "-0.6",
+      "3**1.4"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      -52,
+      16
+     ],
+     "text": "① $x$축 위(안 꺾임)",
+     "type": "text"
+    },
+    {
+     "at": [
+      "5.5",
+      "log2(9.5)"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      -18,
+      26
+     ],
+     "text": "② 올라오는 로그",
+     "type": "text"
+    },
+    {
+     "at": [
+      "7.0",
+      "3"
+     ],
+     "callout": false,
+     "color": 2,
+     "offset": [
+      0,
+      -16
+     ],
+     "text": "$y=t$ (2점)",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "둘 다 안 꺾인 개형 (가정, 최대 2점)",
+   "xlim": [
+    "-3.5",
+    "8.5"
+   ],
+   "xticks": [
+    {
+     "at": "-3",
+     "label": "$-3$"
+    },
+    {
+     "at": "0",
+     "label": "$0$"
+    },
+    {
+     "at": "4",
+     "label": "$4$"
+    }
+   ],
+   "ylim": [
+    "-1.8",
+    "9.5"
+   ],
+   "yticks": [
+    {
+     "at": "2",
+     "label": "$2$"
+    },
+    {
+     "at": "3",
+     "label": "$3$"
+    },
+    {
+     "at": "9",
+     "label": "$9$"
+    }
+   ]
+  },
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 0,
+     "domain": [
+      "-3.5",
+      "0"
+     ],
+     "expr": "3**(x+2)",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "at": [
+      "0",
+      "9"
+     ],
+     "color": 0,
+     "filled": false,
+     "type": "point"
+    },
+    {
+     "color": 1,
+     "domain": [
+      "0",
+      "4"
+     ],
+     "expr": "log2(x+4)-3",
+     "style": "dashed",
+     "type": "curve"
+    },
+    {
+     "color": 1,
+     "domain": [
+      "0",
+      "4"
+     ],
+     "expr": "3-log2(x+4)",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 1,
+     "domain": [
+      "4",
+      "11"
+     ],
+     "expr": "log2(x+4)-3",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "at": [
+      "0",
+      "1"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "4",
+      "0"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": "0.7",
+     "color": 2,
+     "style": "dashed",
+     "type": "hline"
+    },
+    {
+     "at": [
+      "log(0.7)/log(3)-2",
+      "0.7"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2**2.3-4",
+      "0.7"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2**3.7-4",
+      "0.7"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "4",
+      "0"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      6,
+      -24
+     ],
+     "text": "③ 한쪽만 꺾임(최대 3점)",
+     "type": "text"
+    },
+    {
+     "at": [
+      "6.0",
+      "0.7"
+     ],
+     "callout": false,
+     "color": 2,
+     "offset": [
+      0,
+      18
+     ],
+     "text": "$y=t$ (3점)",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "한쪽만 꺾인 개형 (가정, 최대 3점)",
+   "xlim": [
+    "-3.5",
+    "11"
+   ],
+   "xticks": [
+    {
+     "at": "0",
+     "label": "$0$"
+    },
+    {
+     "at": "4",
+     "label": "$4$"
+    }
+   ],
+   "ylim": [
+    "-2.2",
+    "9.5"
+   ],
+   "yticks": [
+    {
+     "at": "1",
+     "label": "$1$"
+    },
+    {
+     "at": "9",
+     "label": "$9$"
+    }
+   ]
+  },
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 0,
+     "domain": [
+      "-3.5",
+      "-1"
+     ],
+     "expr": "3**(x+2)-3",
+     "style": "dashed",
+     "type": "curve"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "-3.5",
+      "-1"
+     ],
+     "expr": "3-3**(x+2)",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "-1",
+      "0"
+     ],
+     "expr": "3**(x+2)-3",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 3,
+     "from": [
+      "-3.5",
+      "3"
+     ],
+     "style": "dashed",
+     "to": [
+      "0",
+      "3"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "0",
+      "6"
+     ],
+     "color": 0,
+     "filled": false,
+     "type": "point"
+    },
+    {
+     "at": [
+      "-1",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "color": 1,
+     "domain": [
+      "0",
+      "4"
+     ],
+     "expr": "log2(x+4)-3",
+     "style": "dashed",
+     "type": "curve"
+    },
+    {
+     "color": 1,
+     "domain": [
+      "0",
+      "4"
+     ],
+     "expr": "3-log2(x+4)",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 1,
+     "domain": [
+      "4",
+      "11"
+     ],
+     "expr": "log2(x+4)-3",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "at": [
+      "0",
+      "1"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "4",
+      "0"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": "0.75",
+     "color": 2,
+     "style": "dashed",
+     "type": "hline"
+    },
+    {
+     "at": [
+      "log(2.25)/log(3)-2",
+      "0.75"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "log(3.75)/log(3)-2",
+      "0.75"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2**2.25-4",
+      "0.75"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2**3.75-4",
+      "0.75"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "-2.2",
+      "3"
+     ],
+     "callout": true,
+     "color": 3,
+     "offset": [
+      4,
+      16
+     ],
+     "text": "④ 점근선 $y=n$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "4",
+      "0"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      14,
+      -24
+     ],
+     "text": "⑤ 꺾이는 점",
+     "type": "text"
+    },
+    {
+     "at": [
+      "5.8",
+      "0.75"
+     ],
+     "callout": true,
+     "color": 2,
+     "offset": [
+      0,
+      22
+     ],
+     "text": "⑥ $y=t$ (교점 4개)",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "둘 다 꺾인 경우 ($n=3$, 최대 4점)",
+   "xlim": [
+    "-3.5",
+    "11"
+   ],
+   "xticks": [
+    {
+     "at": "-1",
+     "label": "$-1$"
+    },
+    {
+     "at": "0",
+     "label": "$0$"
+    },
+    {
+     "at": "4",
+     "label": "$4$"
+    }
+   ],
+   "ylim": [
+    "-3.5",
+    "6.8"
+   ],
+   "yticks": [
+    {
+     "at": "1",
+     "label": "$1$"
+    },
+    {
+     "at": "3",
+     "label": "$3$"
+    },
+    {
+     "at": "6",
+     "label": "$6$"
+    }
+   ]
+  }
+ ]
+}

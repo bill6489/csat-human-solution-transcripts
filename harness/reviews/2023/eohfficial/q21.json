@@ -1,0 +1,49 @@
+{
+ "final": "pass",
+ "rounds": [
+  {
+   "round": 1,
+   "by": "mechanical",
+   "verdict": "revise",
+   "recall": 0.901,
+   "issues": [
+    {
+     "severity": "blocker",
+     "category": "format",
+     "where": "기계 검사",
+     "problem": "그림 2 렌더링 오류: ParseFatalException: Unknown symbol: \\le, found '\\'  (at char 6), (line:1, col:7)",
+     "fix": "지적된 항목을 고쳐라"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "by": "claude",
+   "verdict": "pass",
+   "recall": 0.901,
+   "issues": [
+    {
+     "severity": "minor",
+     "category": "figure",
+     "where": "fig1 왼쪽 아래 패널(n=3), fig2 왼쪽 패널의 y축 눈금 '3'",
+     "problem": "눈금 숫자 '3'이 파란 지수 곡선과 보라색 점근선 파선에 겹쳐 읽기 어렵다. fig1 첫 패널의 '3', '2'와 x축의 '-1', fig2의 '-1', '-2'도 파선과 일부 겹친다. ④ 라벨(y=n)과 제목(n=3)으로 값은 알 수 있어 수학적 오해는 없다.",
+     "fix": "n=3 패널의 눈금 '3'을 y축 오른쪽으로 옮기거나 흰 배경(bbox)을 넣고, zorder를 곡선보다 높인다. 나머지 겹친 눈금에도 흰 배경을 넣는다."
+    },
+    {
+     "severity": "minor",
+     "category": "figure",
+     "where": "fig1 왼쪽 아래 패널의 ④ 라벨 상자",
+     "problem": "④ 점근선 라벨 상자가 x<0의 파란 곡선 일부와 y축을 가린다.",
+     "fix": "라벨 상자를 왼쪽으로 옮겨 곡선과 y축에서 떨어뜨린다."
+    },
+    {
+     "severity": "minor",
+     "category": "figure",
+     "where": "fig2 왼쪽 패널의 (0, 2-n) 열린 점과 보라색 파선",
+     "problem": "y=log_2(x+4)-n은 x=0에서 정의되는데 (0, 2-n)이 열린 점으로 표시되어 정의되지 않는 점으로 오해될 수 있다. 보라색 점근선 y=n에는 라벨이 없다.",
+     "fix": "(0, 2-n)을 연한 색의 닫힌 점으로 바꾸거나 '절댓값을 씌우기 전'이라고 적는다. 점근선 옆에는 'y=n'을 적는다."
+    }
+   ]
+  }
+ ]
+}

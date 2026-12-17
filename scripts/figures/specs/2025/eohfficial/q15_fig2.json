@@ -1,0 +1,543 @@
+{
+ "title": "$y=g'(x)$의 개형 분석: 두 음의 실근과 최종 실근 결정",
+ "panels": [
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 1,
+     "domain": [
+      "-5.3",
+      "0"
+     ],
+     "expr": "3*x**2 + 15*x + 15",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "0",
+      "6.8"
+     ],
+     "expr": "-10/3*x + 15",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "at": [
+      "0",
+      "15"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "(-5 - sqrt(5))/2",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "(-5 + sqrt(5))/2",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "4.5",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "(3 - sqrt(5))/2",
+      "0"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "(3 + sqrt(5))/2",
+      "0"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "8.5",
+      "0"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "arrow": true,
+     "color": 3,
+     "from": [
+      "(-5 - sqrt(5))/2",
+      "-5.2"
+     ],
+     "style": "dashed",
+     "to": [
+      "(3 - sqrt(5))/2",
+      "-5.2"
+     ],
+     "type": "segment"
+    },
+    {
+     "arrow": true,
+     "color": 3,
+     "from": [
+      "(-5 + sqrt(5))/2",
+      "-7.2"
+     ],
+     "style": "dashed",
+     "to": [
+      "(3 + sqrt(5))/2",
+      "-7.2"
+     ],
+     "type": "segment"
+    },
+    {
+     "arrow": true,
+     "color": 3,
+     "from": [
+      "4.5",
+      "-9.0"
+     ],
+     "style": "dashed",
+     "to": [
+      "8.5",
+      "-9.0"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "6.5",
+      "-9.0"
+     ],
+     "callout": false,
+     "color": 3,
+     "offset": [
+      0,
+      -10
+     ],
+     "text": "$+4$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-2.5",
+      "-3.75"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      -68,
+      -26
+     ],
+     "text": "⑦ 두 실근 교차",
+     "type": "text"
+    },
+    {
+     "at": [
+      "4.5",
+      "0"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      -26,
+      34
+     ],
+     "text": "원래 근 3개",
+     "type": "text"
+    },
+    {
+     "at": [
+      "8.5",
+      "0"
+     ],
+     "callout": true,
+     "color": 3,
+     "offset": [
+      -54,
+      16
+     ],
+     "text": "⑧ $+4$ 이동 근 3개",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "경우 3-1: 평행이동 근이 겹치지 않을 때 (총 6개)",
+   "xlim": [
+    "-6",
+    "9.5"
+   ],
+   "xticks": [
+    {
+     "at": "0",
+     "label": "0"
+    }
+   ],
+   "ylim": [
+    "-11",
+    "20"
+   ],
+   "yticks": [
+    {
+     "at": "15",
+     "label": "15"
+    }
+   ]
+  },
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 1,
+     "domain": [
+      "-6.3",
+      "0"
+     ],
+     "expr": "3*x**2 + 18*x + 15",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "0",
+      "5.5"
+     ],
+     "expr": "-5*x + 15",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "at": [
+      "0",
+      "15"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "-5",
+      "0"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "-1",
+      "0"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "3",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "7",
+      "0"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "arrow": false,
+     "color": 3,
+     "from": [
+      "-5",
+      "0"
+     ],
+     "style": "dotted",
+     "to": [
+      "-5",
+      "4.5"
+     ],
+     "type": "segment"
+    },
+    {
+     "arrow": false,
+     "color": 3,
+     "from": [
+      "-1",
+      "0"
+     ],
+     "style": "dotted",
+     "to": [
+      "-1",
+      "4.5"
+     ],
+     "type": "segment"
+    },
+    {
+     "arrow": false,
+     "color": 3,
+     "from": [
+      "-1",
+      "0"
+     ],
+     "style": "dotted",
+     "to": [
+      "-1",
+      "-4.5"
+     ],
+     "type": "segment"
+    },
+    {
+     "arrow": false,
+     "color": 3,
+     "from": [
+      "3",
+      "0"
+     ],
+     "style": "dotted",
+     "to": [
+      "3",
+      "-4.5"
+     ],
+     "type": "segment"
+    },
+    {
+     "arrow": false,
+     "color": 3,
+     "from": [
+      "3",
+      "0"
+     ],
+     "style": "dotted",
+     "to": [
+      "3",
+      "4.5"
+     ],
+     "type": "segment"
+    },
+    {
+     "arrow": false,
+     "color": 3,
+     "from": [
+      "7",
+      "0"
+     ],
+     "style": "dotted",
+     "to": [
+      "7",
+      "4.5"
+     ],
+     "type": "segment"
+    },
+    {
+     "arrow": true,
+     "color": 3,
+     "from": [
+      "-5",
+      "4.5"
+     ],
+     "style": "dashed",
+     "to": [
+      "-1",
+      "4.5"
+     ],
+     "type": "segment"
+    },
+    {
+     "arrow": true,
+     "color": 3,
+     "from": [
+      "-1",
+      "-4.5"
+     ],
+     "style": "dashed",
+     "to": [
+      "3",
+      "-4.5"
+     ],
+     "type": "segment"
+    },
+    {
+     "arrow": true,
+     "color": 3,
+     "from": [
+      "3",
+      "4.5"
+     ],
+     "style": "dashed",
+     "to": [
+      "7",
+      "4.5"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "-3",
+      "4.5"
+     ],
+     "callout": false,
+     "color": 3,
+     "offset": [
+      0,
+      10
+     ],
+     "text": "⑨ 간격 $4$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1",
+      "-4.5"
+     ],
+     "callout": false,
+     "color": 3,
+     "offset": [
+      0,
+      -14
+     ],
+     "text": "⑩ 간격 $4$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "5",
+      "4.5"
+     ],
+     "callout": false,
+     "color": 3,
+     "offset": [
+      0,
+      10
+     ],
+     "text": "$+4$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "7",
+      "0"
+     ],
+     "callout": true,
+     "color": 3,
+     "offset": [
+      -18,
+      -24
+     ],
+     "text": "⑪ 새 근 $7$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-5",
+      "0"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      -30,
+      -16
+     ],
+     "text": "⑫ $-5$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-1",
+      "0"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      -22,
+      -16
+     ],
+     "text": "$-1$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "3",
+      "0"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      14,
+      10
+     ],
+     "text": "$3$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0",
+      "15"
+     ],
+     "callout": false,
+     "color": 0,
+     "offset": [
+      10,
+      8
+     ],
+     "text": "$(0, 15)$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "경우 3-2: 간격이 모두 4로 겹칠 때 (최종: $a=9, k=-\\frac{5}{2}$)",
+   "xlim": [
+    "-7",
+    "8.5"
+   ],
+   "xticks": [
+    {
+     "at": "0",
+     "label": "0"
+    }
+   ],
+   "ylim": [
+    "-15",
+    "22"
+   ],
+   "yticks": [
+    {
+     "at": "15",
+     "label": "15"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,353 @@
+{
+ "title": "$f(x)=a\\cos bx+3$의 개형 및 $x=\\frac{\\pi}{3}$ 최댓값 지점 후보",
+ "panels": [
+  {
+   "axes": false,
+   "elements": [
+    {
+     "color": 0,
+     "domain": [
+      "0",
+      "3.45"
+     ],
+     "expr": "10*cos(6*x)+3",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 1,
+     "from": [
+      "-0.15",
+      "13"
+     ],
+     "style": "dashed",
+     "to": [
+      "3.55",
+      "13"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 4,
+     "from": [
+      "-0.15",
+      "3"
+     ],
+     "style": "dotted",
+     "to": [
+      "3.55",
+      "3"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 2,
+     "from": [
+      "-0.15",
+      "-7"
+     ],
+     "style": "dashed",
+     "to": [
+      "3.55",
+      "-7"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 4,
+     "from": [
+      "0",
+      "-7.4"
+     ],
+     "style": "dotted",
+     "to": [
+      "0",
+      "14"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 4,
+     "from": [
+      "pi/3",
+      "-7.4"
+     ],
+     "style": "dashed",
+     "to": [
+      "pi/3",
+      "14"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 4,
+     "from": [
+      "2*pi/3",
+      "-7.4"
+     ],
+     "style": "dashed",
+     "to": [
+      "2*pi/3",
+      "14"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 4,
+     "from": [
+      "pi",
+      "-7.4"
+     ],
+     "style": "dashed",
+     "to": [
+      "pi",
+      "14"
+     ],
+     "type": "segment"
+    },
+    {
+     "arrow": true,
+     "color": 0,
+     "from": [
+      "pi/6",
+      "-11.0"
+     ],
+     "style": "solid",
+     "to": [
+      "0",
+      "-11.0"
+     ],
+     "type": "segment"
+    },
+    {
+     "arrow": true,
+     "color": 0,
+     "from": [
+      "pi/6",
+      "-11.0"
+     ],
+     "style": "solid",
+     "to": [
+      "pi/3",
+      "-11.0"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "0",
+      "13"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "pi/3",
+      "13"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2*pi/3",
+      "13"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "pi",
+      "13"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "-0.70",
+      "13"
+     ],
+     "callout": false,
+     "color": 1,
+     "offset": [
+      0,
+      0
+     ],
+     "text": "① $a+3=13$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-0.55",
+      "3"
+     ],
+     "callout": false,
+     "color": 4,
+     "offset": [
+      0,
+      0
+     ],
+     "text": "$y=3$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-0.65",
+      "-7"
+     ],
+     "callout": false,
+     "color": 2,
+     "offset": [
+      0,
+      0
+     ],
+     "text": "② $-a+3$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0",
+      "-8.6"
+     ],
+     "callout": false,
+     "color": 4,
+     "offset": [
+      0,
+      0
+     ],
+     "text": "$0$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "pi/3",
+      "-8.6"
+     ],
+     "callout": false,
+     "color": 0,
+     "offset": [
+      0,
+      0
+     ],
+     "text": "$\\frac{2\\pi}{b}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2*pi/3",
+      "-8.6"
+     ],
+     "callout": false,
+     "color": 2,
+     "offset": [
+      0,
+      0
+     ],
+     "text": "④ $\\frac{4\\pi}{b}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "pi",
+      "-8.6"
+     ],
+     "callout": false,
+     "color": 3,
+     "offset": [
+      0,
+      0
+     ],
+     "text": "$\\frac{6\\pi}{b}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "pi/6",
+      "-11.0"
+     ],
+     "callout": false,
+     "color": 0,
+     "offset": [
+      0,
+      -14
+     ],
+     "text": "③ 한 주기 ($\\frac{2\\pi}{b}$)",
+     "type": "text"
+    },
+    {
+     "at": [
+      "pi/3",
+      "13"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      0,
+      20
+     ],
+     "text": "⑤ $\\frac{2\\pi}{b}=\\frac{\\pi}{3}$ ($b=6$)",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2*pi/3",
+      "13"
+     ],
+     "callout": true,
+     "color": 2,
+     "offset": [
+      0,
+      48
+     ],
+     "text": "⑥ $\\frac{4\\pi}{b}=\\frac{\\pi}{3}$ ($b=12$)",
+     "type": "text"
+    },
+    {
+     "at": [
+      "pi",
+      "13"
+     ],
+     "callout": true,
+     "color": 3,
+     "offset": [
+      0,
+      20
+     ],
+     "text": "⑦ $\\frac{6\\pi}{b}=\\frac{\\pi}{3}$ ($b=18$)",
+     "type": "text"
+    },
+    {
+     "at": [
+      "3.72",
+      "3"
+     ],
+     "callout": false,
+     "color": 4,
+     "offset": [
+      0,
+      0
+     ],
+     "text": "$\\cdots$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "$f(x)=a\\cos bx+3$의 개형과 최댓값 지점 후보 ($a=10, b=6$ 기준)",
+   "xlim": [
+    "-1.25",
+    "4.15"
+   ],
+   "ylim": [
+    "-14.8",
+    "24.8"
+   ]
+  }
+ ]
+}

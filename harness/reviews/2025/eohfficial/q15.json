@@ -1,0 +1,84 @@
+{
+ "final": "pass",
+ "rounds": [
+  {
+   "round": 1,
+   "by": "mechanical",
+   "verdict": "revise",
+   "recall": 0.892,
+   "issues": [
+    {
+     "severity": "blocker",
+     "category": "format",
+     "where": "기계 검사",
+     "problem": "그림 1 렌더링 오류: ParseFatalException: Unknown symbol: \\le, found '\\'  (at char 2), (line:1, col:3)",
+     "fix": "지적된 항목을 고쳐라"
+    },
+    {
+     "severity": "blocker",
+     "category": "format",
+     "where": "기계 검사",
+     "problem": "그림 2: mark '⑬'는 원문자 하나여야 함",
+     "fix": "지적된 항목을 고쳐라"
+    },
+    {
+     "severity": "blocker",
+     "category": "format",
+     "where": "기계 검사",
+     "problem": "그림 2: mark '⑭'는 원문자 하나여야 함",
+     "fix": "지적된 항목을 고쳐라"
+    },
+    {
+     "severity": "blocker",
+     "category": "format",
+     "where": "기계 검사",
+     "problem": "그림 2: mark '⑮'는 원문자 하나여야 함",
+     "fix": "지적된 항목을 고쳐라"
+    },
+    {
+     "severity": "blocker",
+     "category": "format",
+     "where": "기계 검사",
+     "problem": "그림 2: mark '⑯'는 원문자 하나여야 함",
+     "fix": "지적된 항목을 고쳐라"
+    },
+    {
+     "severity": "blocker",
+     "category": "format",
+     "where": "기계 검사",
+     "problem": "그림 2: mark '⑰'는 원문자 하나여야 함",
+     "fix": "지적된 항목을 고쳐라"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "by": "claude",
+   "verdict": "pass",
+   "recall": 0.896,
+   "issues": [
+    {
+     "severity": "minor",
+     "category": "figure",
+     "where": "fig1.png 오른쪽 패널, ⑤ 상자 오른쪽 끝 (x축 0 아래)",
+     "problem": "접점의 평행이동 화살표에 붙은 '+4' 라벨이 '⑤ +4 이동' 상자에 가려져 '4'만 상자 밖으로 보인다. '⑤ +4 이동 4'처럼 읽힐 수 있다. ⑤의 지시선도 원점 라벨 '0' 바로 옆을 지난다. 같은 정보가 상자 안에 있어 의미 전달에는 지장이 없다.",
+     "fix": "왼쪽 화살표의 '+4' 라벨을 지우거나, ⑤ 상자를 왼쪽 아래로 옮겨 라벨과 '0'에서 떨어뜨린다."
+    },
+    {
+     "severity": "minor",
+     "category": "figure",
+     "where": "fig2.png 왼쪽 패널, '원래 근 3개' 상자와 '⑧ +4 이동 근 3개' 상자",
+     "problem": "두 상자가 맞붙어 있고, ⑧ 상자가 파란 직선과 '원래 근 3개'의 지시선 일부를 가린다. 글자는 읽을 수 있다.",
+     "fix": "⑧ 상자를 오른쪽 위 빈 공간(예: x≈6~8, y≈5)으로 옮겨 직선·지시선과 겹치지 않게 한다."
+    },
+    {
+     "severity": "minor",
+     "category": "figure",
+     "where": "fig2.png 왼쪽 패널, ⑦ 지시선",
+     "problem": "'⑦ 두 실근 교차'의 화살표가 x축과의 교점이 아니라 포물선의 꼭짓점을 가리킨다. 본문의 ⑦은 '두 점에서 만납니다'이다.",
+     "fix": "화살표 끝을 두 음의 실근 중 하나(또는 둘 다)로 옮긴다."
+    }
+   ]
+  }
+ ]
+}

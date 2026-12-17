@@ -1,0 +1,246 @@
+{
+ "title": "2025학년도 수능 공통 13번 그래프와 영역 A, B",
+ "panels": [
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 1,
+     "domain": [
+      "0",
+      "(-3+sqrt(17))/2"
+     ],
+     "expr": "x**3 - 7*x + 6",
+     "expr2": "4*x",
+     "type": "fill"
+    },
+    {
+     "color": 2,
+     "domain": [
+      "(-3+sqrt(17))/2",
+      "3"
+     ],
+     "expr": "4*x",
+     "expr2": "x**3 - 7*x + 6",
+     "type": "fill"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "-2.4",
+      "3.15"
+     ],
+     "expr": "x**3 - 7*x + 6",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 3,
+     "from": [
+      "0",
+      "0"
+     ],
+     "style": "solid",
+     "to": [
+      "3",
+      "12"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 3,
+     "from": [
+      "3",
+      "12"
+     ],
+     "style": "dashed",
+     "to": [
+      "3.55",
+      "14.2"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 4,
+     "from": [
+      "3",
+      "0"
+     ],
+     "style": "dashed",
+     "to": [
+      "3",
+      "12"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 4,
+     "from": [
+      "0",
+      "12"
+     ],
+     "style": "dotted",
+     "to": [
+      "3",
+      "12"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "0",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "(-3+sqrt(17))/2",
+      "2*sqrt(17)-6"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "3",
+      "12"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "0",
+      "0"
+     ],
+     "offset": [
+      -12,
+      -12
+     ],
+     "text": "$\\mathrm{O}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "(-3+sqrt(17))/2",
+      "2*sqrt(17)-6"
+     ],
+     "offset": [
+      10,
+      -2
+     ],
+     "text": "$\\mathrm{Q}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-1.53",
+      "13.13"
+     ],
+     "color": 0,
+     "offset": [
+      -8,
+      10
+     ],
+     "text": "$y=f(x)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0.18",
+      "2.9"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      -48,
+      -4
+     ],
+     "text": "① $A$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1.8",
+      "3.2"
+     ],
+     "callout": false,
+     "color": 2,
+     "offset": [
+      0,
+      0
+     ],
+     "text": "② $B$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "3",
+      "12"
+     ],
+     "callout": true,
+     "color": 3,
+     "offset": [
+      -58,
+      14
+     ],
+     "text": "③ $\\mathrm{P}(3, 12)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1.6",
+      "6.4"
+     ],
+     "callout": true,
+     "color": 3,
+     "offset": [
+      -46,
+      22
+     ],
+     "text": "④ $y=4x$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "곡선 $y=f(x)=x^3-7x+6$과 직선 $\\mathrm{OP}$ ($y=4x$) 및 영역 $A$, $B$",
+   "xlim": [
+    "-2.4",
+    "3.7"
+   ],
+   "xticks": [
+    {
+     "at": "1",
+     "label": "$1$"
+    },
+    {
+     "at": "2",
+     "label": "$2$"
+    },
+    {
+     "at": "3",
+     "label": "$3$"
+    }
+   ],
+   "ylim": [
+    "-2.8",
+    "15.8"
+   ],
+   "yticks": [
+    {
+     "at": "6",
+     "label": "$6$"
+    },
+    {
+     "at": "12",
+     "label": "$12$"
+    }
+   ]
+  }
+ ]
+}

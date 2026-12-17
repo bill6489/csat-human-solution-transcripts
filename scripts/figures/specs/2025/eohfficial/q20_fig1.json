@@ -1,0 +1,302 @@
+{
+ "title": "곡선 $y=\\left(\\frac{1}{5}\\right)^{x-3}$과 직선 $y=x$의 교점 $k$의 위치 관찰",
+ "panels": [
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 5,
+     "from": [
+      "2",
+      "0"
+     ],
+     "style": "dotted",
+     "to": [
+      "2",
+      "5"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 5,
+     "from": [
+      "0",
+      "5"
+     ],
+     "style": "dotted",
+     "to": [
+      "2",
+      "5"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 5,
+     "from": [
+      "0",
+      "2"
+     ],
+     "style": "dotted",
+     "to": [
+      "2",
+      "2"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 5,
+     "from": [
+      "3",
+      "0"
+     ],
+     "style": "dotted",
+     "to": [
+      "3",
+      "3"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 5,
+     "from": [
+      "0",
+      "3"
+     ],
+     "style": "dotted",
+     "to": [
+      "3",
+      "3"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 5,
+     "from": [
+      "0",
+      "1"
+     ],
+     "style": "dotted",
+     "to": [
+      "3",
+      "1"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 2,
+     "from": [
+      "2.4446",
+      "0"
+     ],
+     "style": "dashed",
+     "to": [
+      "2.4446",
+      "2.4446"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "1.87",
+      "2.4446"
+     ],
+     "expr": "5**(3-x)",
+     "style": "dashed",
+     "type": "curve"
+    },
+    {
+     "color": 3,
+     "domain": [
+      "2.4446",
+      "5.0"
+     ],
+     "expr": "5**(3-x)",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 1,
+     "domain": [
+      "-0.3",
+      "5.0"
+     ],
+     "expr": "x",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "at": [
+      "3",
+      "1"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2",
+      "5"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2",
+      "2"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "3",
+      "3"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2.4446",
+      "2.4446"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "3",
+      "1"
+     ],
+     "callout": true,
+     "color": 3,
+     "offset": [
+      18,
+      28
+     ],
+     "text": "① $(3, 1)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2",
+      "5"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      -72,
+      8
+     ],
+     "text": "② $(2, 5)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2.15",
+      "5**(3-2.15)"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      18,
+      24
+     ],
+     "text": "③ $y=\\left(\\frac{1}{5}\\right)^{x-3}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "3.9",
+      "3.9"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      14,
+      -14
+     ],
+     "text": "④ $y=x$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2.4446",
+      "2.4446"
+     ],
+     "callout": true,
+     "color": 2,
+     "offset": [
+      -82,
+      10
+     ],
+     "text": "⑤ $(k, k)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "3.85",
+      "5**(3-3.85)"
+     ],
+     "callout": true,
+     "color": 3,
+     "offset": [
+      -12,
+      20
+     ],
+     "text": "⑥ $f(x)\\ (x>k)$",
+     "type": "text"
+    }
+   ],
+   "equal": true,
+   "title": "$y=\\left(\\frac{1}{5}\\right)^{x-3}$과 $y=x$의 교점 $k$ 및 $f(x)$ ($x>k$)",
+   "xlim": [
+    "-0.5",
+    "5.2"
+   ],
+   "xticks": [
+    {
+     "at": "2",
+     "label": "$2$"
+    },
+    {
+     "at": "2.4446",
+     "label": "$k$"
+    },
+    {
+     "at": "3",
+     "label": "$3$"
+    }
+   ],
+   "ylim": [
+    "-0.5",
+    "6.2"
+   ],
+   "yticks": [
+    {
+     "at": "1",
+     "label": "$1$"
+    },
+    {
+     "at": "2",
+     "label": "$2$"
+    },
+    {
+     "at": "3",
+     "label": "$3$"
+    },
+    {
+     "at": "5",
+     "label": "$5$"
+    }
+   ]
+  }
+ ]
+}

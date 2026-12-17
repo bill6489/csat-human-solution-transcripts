@@ -1,0 +1,458 @@
+{
+ "title": "$y=g'(x)$의 개형 분석: $x \\leq 0$에서 실근이 0개·1개인 경우",
+ "panels": [
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 0,
+     "domain": [
+      "0",
+      "4.8"
+     ],
+     "expr": "-5*x + 15",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 1,
+     "domain": [
+      "-3",
+      "0"
+     ],
+     "expr": "3*x**2 + 6*x + 15",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 2,
+     "domain": [
+      "-1",
+      "0"
+     ],
+     "expr": "3*x**2 - 6*x + 15",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 2,
+     "domain": [
+      "0",
+      "3"
+     ],
+     "expr": "3*x**2 - 6*x + 15",
+     "style": "dashed",
+     "type": "curve"
+    },
+    {
+     "at": [
+      "0",
+      "15"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "3",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "7",
+      "0"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "arrow": true,
+     "color": 3,
+     "from": [
+      "3",
+      "-2.5"
+     ],
+     "style": "dashed",
+     "to": [
+      "7",
+      "-2.5"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "5",
+      "-2.5"
+     ],
+     "callout": false,
+     "color": 3,
+     "offset": [
+      0,
+      -12
+     ],
+     "text": "$+4$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0",
+      "15"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      12,
+      20
+     ],
+     "text": "$(0, 15)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1.8",
+      "6"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      18,
+      6
+     ],
+     "text": "① $y=2kx+15$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "3",
+      "0"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      -32,
+      -24
+     ],
+     "text": "$-\\frac{15}{2k}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-2",
+      "15"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      -48,
+      -16
+     ],
+     "text": "② 붕 뜬 개형",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2.4",
+      "17.88"
+     ],
+     "callout": true,
+     "color": 2,
+     "offset": [
+      18,
+      -6
+     ],
+     "text": "③ 꼭짓점이 $x>0$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "7",
+      "0"
+     ],
+     "callout": false,
+     "color": 3,
+     "offset": [
+      -14,
+      14
+     ],
+     "text": "$-\\frac{15}{2k}+4$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "경우 1: $x \\leq 0$에서 실근 없음 (총 2개)",
+   "xlim": [
+    "-5",
+    "8.5"
+   ],
+   "xticks": [
+    {
+     "at": "0",
+     "label": "0"
+    }
+   ],
+   "ylim": [
+    "-9",
+    "24"
+   ],
+   "yticks": [
+    {
+     "at": "15",
+     "label": "15"
+    }
+   ]
+  },
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 0,
+     "domain": [
+      "0",
+      "6.8"
+     ],
+     "expr": "-15/4*x + 15",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 1,
+     "domain": [
+      "-5",
+      "0"
+     ],
+     "expr": "3*x**2 + 6*sqrt(5)*x + 15",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 2,
+     "domain": [
+      "-0.55",
+      "0"
+     ],
+     "expr": "3*x**2 - 6*sqrt(5)*x + 15",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 2,
+     "domain": [
+      "0",
+      "5"
+     ],
+     "expr": "3*x**2 - 6*sqrt(5)*x + 15",
+     "style": "dashed",
+     "type": "curve"
+    },
+    {
+     "at": [
+      "0",
+      "15"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "-sqrt(5)",
+      "0"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "4 - sqrt(5)",
+      "0"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "sqrt(5)",
+      "0"
+     ],
+     "color": 2,
+     "filled": false,
+     "type": "point"
+    },
+    {
+     "at": [
+      "4",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "8",
+      "0"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "arrow": true,
+     "color": 3,
+     "from": [
+      "-sqrt(5)",
+      "-2.0"
+     ],
+     "style": "dashed",
+     "to": [
+      "4 - sqrt(5)",
+      "-2.0"
+     ],
+     "type": "segment"
+    },
+    {
+     "arrow": true,
+     "color": 3,
+     "from": [
+      "4",
+      "-2.0"
+     ],
+     "style": "dashed",
+     "to": [
+      "8",
+      "-2.0"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "2 - sqrt(5)",
+      "-2.0"
+     ],
+     "callout": false,
+     "color": 3,
+     "offset": [
+      0,
+      -11
+     ],
+     "text": "$+4$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "6",
+      "-2.0"
+     ],
+     "callout": false,
+     "color": 3,
+     "offset": [
+      0,
+      -11
+     ],
+     "text": "$+4$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-sqrt(5)",
+      "0"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      -72,
+      -16
+     ],
+     "text": "④ $a=3\\sqrt{5}$ 접점",
+     "type": "text"
+    },
+    {
+     "at": [
+      "4 - sqrt(5)",
+      "0"
+     ],
+     "callout": true,
+     "color": 3,
+     "offset": [
+      -58,
+      -34
+     ],
+     "text": "⑤ $+4$ 이동",
+     "type": "text"
+    },
+    {
+     "at": [
+      "8",
+      "0"
+     ],
+     "callout": true,
+     "color": 3,
+     "offset": [
+      -32,
+      22
+     ],
+     "text": "$+4$ 이동",
+     "type": "text"
+    },
+    {
+     "at": [
+      "sqrt(5)",
+      "0"
+     ],
+     "callout": true,
+     "color": 2,
+     "offset": [
+      22,
+      -36
+     ],
+     "text": "⑥ $a=-3\\sqrt{5}$ (오른쪽)",
+     "type": "text"
+    },
+    {
+     "at": [
+      "4",
+      "0"
+     ],
+     "callout": false,
+     "color": 0,
+     "offset": [
+      10,
+      14
+     ],
+     "text": "$-\\frac{15}{2k}$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "경우 2: $x<0$에서 접함 ($a=3\\sqrt{5}$ 제외, $a=-3\\sqrt{5}$ 불가)",
+   "xlim": [
+    "-6",
+    "9.5"
+   ],
+   "xticks": [
+    {
+     "at": "0",
+     "label": "0"
+    }
+   ],
+   "ylim": [
+    "-11",
+    "24"
+   ],
+   "yticks": [
+    {
+     "at": "15",
+     "label": "15"
+    }
+   ]
+  }
+ ]
+}

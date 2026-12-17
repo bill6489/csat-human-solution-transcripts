@@ -1,0 +1,315 @@
+{
+ "title": "삼차함수 $y=f(x)$의 실근 개수에 따른 개형 비교",
+ "panels": [
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 0,
+     "domain": [
+      "-1.35",
+      "3.27"
+     ],
+     "expr": "x**3 - 3*x**2 + 4",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "at": [
+      "-1",
+      "0"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2",
+      "0"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "5",
+      "0"
+     ],
+     "color": 2,
+     "filled": false,
+     "type": "point"
+    },
+    {
+     "arrow": true,
+     "color": 2,
+     "from": [
+      "2.1",
+      "-0.6"
+     ],
+     "style": "dashed",
+     "to": [
+      "4.9",
+      "-0.6"
+     ],
+     "type": "segment"
+    },
+    {
+     "arrow": true,
+     "color": 2,
+     "from": [
+      "5.15",
+      "-0.6"
+     ],
+     "style": "dashed",
+     "to": [
+      "6.05",
+      "-0.6"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "-1",
+      "0"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      -28,
+      24
+     ],
+     "text": "① $x=-1$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2",
+      "0"
+     ],
+     "callout": true,
+     "color": 2,
+     "offset": [
+      -38,
+      -24
+     ],
+     "text": "② $x=2$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "5",
+      "0"
+     ],
+     "callout": true,
+     "color": 2,
+     "offset": [
+      0,
+      22
+     ],
+     "text": "$f(5)=0$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "3.5",
+      "-0.6"
+     ],
+     "color": 2,
+     "offset": [
+      0,
+      -14
+     ],
+     "text": "$2x+1$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "5.6",
+      "-0.6"
+     ],
+     "color": 2,
+     "offset": [
+      -4,
+      -14
+     ],
+     "text": "11, 23, ...",
+     "type": "text"
+    },
+    {
+     "at": [
+      "3.0",
+      "4.0"
+     ],
+     "color": 0,
+     "offset": [
+      14,
+      -4
+     ],
+     "text": "$y=f(x)$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "$-1$ 외의 실근(예: $x=2$)이 있는 경우 (모순)",
+   "xlim": [
+    "-2.2",
+    "6.2"
+   ],
+   "xticks": [
+    {
+     "at": "-1",
+     "label": "$-1$"
+    },
+    {
+     "at": "2",
+     "label": "$2$"
+    },
+    {
+     "at": "5",
+     "label": "$5$"
+    }
+   ],
+   "ylim": [
+    "-4",
+    "7"
+   ],
+   "yticks": [
+    {
+     "at": "4",
+     "label": "$4$"
+    }
+   ]
+  },
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 0,
+     "domain": [
+      "-2.5",
+      "1.12"
+     ],
+     "expr": "x**3 + 4*x**2 + 7*x + 4",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "at": [
+      "-1",
+      "0"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "1",
+      "16"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "color": 3,
+     "from": [
+      "1",
+      "0"
+     ],
+     "style": "dashed",
+     "to": [
+      "1",
+      "16"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 3,
+     "from": [
+      "0",
+      "16"
+     ],
+     "style": "dashed",
+     "to": [
+      "1",
+      "16"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "-1",
+      "0"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      -52,
+      24
+     ],
+     "text": "③ 유일한 실근 $(-1, 0)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1",
+      "16"
+     ],
+     "color": 3,
+     "offset": [
+      -48,
+      4
+     ],
+     "text": "$(1, 16)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-2.1",
+      "-2.32"
+     ],
+     "color": 0,
+     "offset": [
+      14,
+      -14
+     ],
+     "text": "$y=f(x)$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "실근이 $x=-1$뿐인 경우 (예: $a=4, b=7$)",
+   "xlim": [
+    "-2.8",
+    "1.8"
+   ],
+   "xticks": [
+    {
+     "at": "-1",
+     "label": "$-1$"
+    },
+    {
+     "at": "1",
+     "label": "$1$"
+    }
+   ],
+   "ylim": [
+    "-5",
+    "19"
+   ],
+   "yticks": [
+    {
+     "at": "4",
+     "label": "$4$"
+    },
+    {
+     "at": "16",
+     "label": "$16$"
+    }
+   ]
+  }
+ ]
+}

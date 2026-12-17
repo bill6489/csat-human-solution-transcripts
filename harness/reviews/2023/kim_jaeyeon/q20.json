@@ -1,0 +1,63 @@
+{
+ "final": "pass",
+ "rounds": [
+  {
+   "round": 1,
+   "by": "mechanical",
+   "verdict": "revise",
+   "recall": 0.839,
+   "issues": [
+    {
+     "severity": "blocker",
+     "category": "format",
+     "where": "기계 검사",
+     "problem": "그림 1 렌더링 오류: ParseFatalException: Unknown symbol: \\le, found '\\'  (at char 2), (line:1, col:3)",
+     "fix": "지적된 항목을 고쳐라"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "by": "claude",
+   "verdict": "pass",
+   "recall": 0.839,
+   "issues": [
+    {
+     "severity": "minor",
+     "category": "figure",
+     "where": "fig1.png 좌표축 라벨",
+     "problem": "가로축 끝에 't'와 'x'가, 세로축 끝에 'v(t)'와 'y'가 함께 표시되어 있다. 이 그래프의 가로축 변수는 t이므로 'x'는 불필요하고 혼동을 줄 수 있다. 곡선 개형, 극소점(t≈1.155, 약 -6.16), (2,0), (3,19), ①② 표기는 모두 정확하다.",
+     "fix": "가로축의 기본 라벨 'x'를 지우고 't'만 남긴다. 세로축도 'y' 또는 'v(t)' 중 하나만 남긴다."
+    },
+    {
+     "severity": "minor",
+     "category": "figure",
+     "where": "fig1.png 원점 부근 눈금",
+     "problem": "원점의 '0'이 세로축 눈금과 가로축 눈금에 중복 표시되고, 두 숫자 모두 축선과 겹쳐 있다.",
+     "fix": "세로축 눈금에서 0을 빼고, 원점 라벨은 축선과 겹치지 않게 왼쪽 아래에 하나만 둔다."
+    },
+    {
+     "severity": "minor",
+     "category": "stt",
+     "where": "[54:11] 문단의 '부호를 바꿔서 적분을 해야 된다' 및 교정 메모 54:59",
+     "problem": "자막의 '부호를 바꿔서 접근을 해야 된다'는 그 자체로 자연스러운 말이어서 오인식이라고 볼 근거가 약하다. 수학적 의미는 달라지지 않지만 과잉 교정일 수 있다.",
+     "fix": "본문을 '부호를 바꿔서 접근을 해야 된다'로 되돌리고 교정 메모의 54:59 항목을 삭제한다."
+    },
+    {
+     "severity": "minor",
+     "category": "format",
+     "where": "첫 번째 [생략된 추론] 블록의 '아래 [53:20]에서는'",
+     "problem": "본문에는 [53:20] 타임스탬프 표지가 없고 해당 발화는 [53:01] 문단 안에 있어 참조 위치를 찾기 어렵다.",
+     "fix": "'아래 [53:01] 문단(53:20 부근)에서는'으로 고친다."
+    },
+    {
+     "severity": "minor",
+     "category": "format",
+     "where": "[54:11] 문단의 '$-2t^3 + 8t\\,dt$'",
+     "problem": "피적분함수에 괄호가 없어 dt가 8t에만 붙은 것처럼 읽힌다. 바로 아래 블록에는 올바른 식이 있다.",
+     "fix": "'$(-2t^3 + 8t)\\,dt$'로 괄호를 넣는다."
+    }
+   ]
+  }
+ ]
+}

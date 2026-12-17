@@ -1,0 +1,49 @@
+{
+ "final": "pass",
+ "rounds": [
+  {
+   "round": 1,
+   "by": "mechanical",
+   "verdict": "revise",
+   "recall": 0.871,
+   "issues": [
+    {
+     "severity": "blocker",
+     "category": "format",
+     "where": "기계 검사",
+     "problem": "그림 1 렌더링 오류: ParseFatalException: Unknown symbol: \\ge, found '\\'  (at char 2), (line:1, col:3)",
+     "fix": "지적된 항목을 고쳐라"
+    }
+   ]
+  },
+  {
+   "round": 2,
+   "by": "claude",
+   "verdict": "pass",
+   "recall": 0.871,
+   "issues": [
+    {
+     "severity": "minor",
+     "category": "figure",
+     "where": "그림 1 왼쪽 패널 y축 눈금 'n', '-n', '0' 및 오른쪽 패널 '0'",
+     "problem": "눈금 글자 'n'은 빨간 점근선 파선과, '-n'은 초록 점선과, '0'은 x축 선과 겹쳐 취소선이 그어진 것처럼 보인다. '③ 점근선 y=n'과 '점근선 y=-n' 라벨이 따로 있어 의미 파악은 가능하다.",
+     "fix": "눈금 글자를 선 위나 아래로 조금 옮기거나 흰 배경을 준다. y축 쪽 '0'은 지우고 원점 표시는 하나만 남긴다."
+    },
+    {
+     "severity": "minor",
+     "category": "figure",
+     "where": "그림 1 좌우 패널의 y=t",
+     "problem": "두 패널 모두 t=0.65 정도로 값은 같지만 y축 축척이 달라 y=t의 높이가 서로 다르게 보인다. '같은 t에서 좌우 교점이 2개씩, 합계 4개'라는 핵심이 시각적으로 덜 드러난다.",
+     "fix": "두 패널의 y축 범위를 통일하거나, '두 패널의 y=t는 같은 t값이며 세로 축척만 다르다'는 주석을 그림이나 설명에 넣는다."
+    },
+    {
+     "severity": "minor",
+     "category": "logic",
+     "where": "[1:00:22] 뒤 [생략된 추론] 블록의 '단순 계산 실수이며'",
+     "problem": "합이 33이라는 정정은 옳다. 다만 자막만으로는 '44'가 강사의 말실수나 계산 실수인지 자동자막 오인식인지 확정할 수 없는데 단정했다.",
+     "fix": "'자막상 44로 나오나 올바른 합은 33이며(강사의 실수 또는 자막 오인식), 이어서 최종 정답을 33으로 밝혔다' 정도로 완화한다."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,221 @@
+{
+ "title": "속도 함수 $y=v(t)$의 그래프와 부호 판정",
+ "panels": [
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 0,
+     "domain": [
+      "0",
+      "2"
+     ],
+     "expr": "2*x**3-8*x",
+     "expr2": "0",
+     "type": "fill"
+    },
+    {
+     "color": 1,
+     "domain": [
+      "2",
+      "3"
+     ],
+     "expr": "3*x**2+4*x-20",
+     "expr2": "0",
+     "type": "fill"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "0",
+      "2"
+     ],
+     "expr": "2*x**3-8*x",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 1,
+     "domain": [
+      "2",
+      "3.1"
+     ],
+     "expr": "3*x**2+4*x-20",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 2,
+     "from": [
+      "3",
+      "0"
+     ],
+     "style": "dashed",
+     "to": [
+      "3",
+      "19"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 2,
+     "from": [
+      "0",
+      "19"
+     ],
+     "style": "dashed",
+     "to": [
+      "3",
+      "19"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "0",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "3",
+      "19"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2/sqrt(3)",
+      "-32*sqrt(3)/9"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      42,
+      -16
+     ],
+     "text": "① $v(t)=2t^3-8t$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2.55",
+      "3*2.55**2+4*2.55-20"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      -48,
+      22
+     ],
+     "text": "② $v(t)=(t-2)(3t+10)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1.05",
+      "-2.6"
+     ],
+     "callout": false,
+     "color": 0,
+     "offset": [
+      0,
+      0
+     ],
+     "text": "$-$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2.68",
+      "4.5"
+     ],
+     "callout": false,
+     "color": 1,
+     "offset": [
+      0,
+      0
+     ],
+     "text": "$+$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "3.42",
+      "0"
+     ],
+     "callout": false,
+     "color": 2,
+     "offset": [
+      0,
+      -10
+     ],
+     "text": "$t$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0",
+      "21.8"
+     ],
+     "callout": false,
+     "color": 2,
+     "offset": [
+      18,
+      0
+     ],
+     "text": "$v(t)$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "$y=v(t)$의 그래프 (구간 $[0, 3]$)",
+   "xlim": [
+    "-0.4",
+    "3.5"
+   ],
+   "xticks": [
+    {
+     "at": "0",
+     "label": "$0$"
+    },
+    {
+     "at": "2",
+     "label": "$2$"
+    },
+    {
+     "at": "3",
+     "label": "$3$"
+    }
+   ],
+   "ylim": [
+    "-11",
+    "23"
+   ],
+   "yticks": [
+    {
+     "at": "0",
+     "label": "$0$"
+    },
+    {
+     "at": "19",
+     "label": "$19$"
+    }
+   ]
+  }
+ ]
+}

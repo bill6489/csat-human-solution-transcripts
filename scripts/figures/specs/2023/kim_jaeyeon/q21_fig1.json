@@ -1,0 +1,412 @@
+{
+ "title": "$g(t)$의 최댓값이 $4$가 되도록 하는 $y=f(x)$의 구간별 그래프 개형 ($2<n<9$)",
+ "panels": [
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 2,
+     "domain": [
+      "-3.0",
+      "-1"
+     ],
+     "expr": "3**(x+2) - 3",
+     "style": "dashed",
+     "type": "curve"
+    },
+    {
+     "at": "-3",
+     "color": 2,
+     "style": "dotted",
+     "type": "hline"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "-3.0",
+      "-1"
+     ],
+     "expr": "3 - 3**(x+2)",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "-1",
+      "0"
+     ],
+     "expr": "3**(x+2) - 3",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "at": "3",
+     "color": 1,
+     "style": "dashed",
+     "type": "hline"
+    },
+    {
+     "at": "0.65",
+     "color": 3,
+     "style": "solid",
+     "type": "hline"
+    },
+    {
+     "at": [
+      "0",
+      "6"
+     ],
+     "color": 0,
+     "filled": false,
+     "type": "point"
+    },
+    {
+     "at": [
+      "-1",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "log(2.35)/log(3) - 2",
+      "0.65"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "log(3.65)/log(3) - 2",
+      "0.65"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "-0.35",
+      "3**(-0.35+2) - 3"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      -70,
+      28
+     ],
+     "text": "① $y=|3^{x+2}-n|$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-2.7",
+      "3"
+     ],
+     "callout": false,
+     "color": 1,
+     "offset": [
+      0,
+      8
+     ],
+     "text": "③ 점근선 $y=n$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0",
+      "6"
+     ],
+     "callout": false,
+     "color": 0,
+     "offset": [
+      8,
+      -3
+     ],
+     "text": "④ $9-n$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-2.0",
+      "-2"
+     ],
+     "callout": true,
+     "color": 2,
+     "offset": [
+      22,
+      16
+     ],
+     "text": "$y=3^{x+2}-n$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-2.7",
+      "-3"
+     ],
+     "callout": false,
+     "color": 2,
+     "offset": [
+      0,
+      -14
+     ],
+     "text": "점근선 $y=-n$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0.2",
+      "0.65"
+     ],
+     "callout": false,
+     "color": 3,
+     "offset": [
+      0,
+      8
+     ],
+     "text": "$y=t$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "$x<0$: $y=|3^{x+2}-n|$ ($n=3$ 예시)",
+   "xlim": [
+    "-3.0",
+    "0.8"
+   ],
+   "xticks": [
+    {
+     "at": "0",
+     "label": "$0$"
+    }
+   ],
+   "ylim": [
+    "-4.2",
+    "6.8"
+   ],
+   "yticks": [
+    {
+     "at": "-3",
+     "label": "$-n$"
+    },
+    {
+     "at": "0",
+     "label": "$0$"
+    },
+    {
+     "at": "3",
+     "label": "$n$"
+    },
+    {
+     "at": "6",
+     "label": "$9-n$"
+    }
+   ]
+  },
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 2,
+     "domain": [
+      "0",
+      "4"
+     ],
+     "expr": "log2(x+4) - 3",
+     "style": "dashed",
+     "type": "curve"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "0",
+      "4"
+     ],
+     "expr": "3 - log2(x+4)",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "4",
+      "13"
+     ],
+     "expr": "log2(x+4) - 3",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "at": "0.65",
+     "color": 3,
+     "style": "solid",
+     "type": "hline"
+    },
+    {
+     "arrow": true,
+     "color": 2,
+     "from": [
+      "2",
+      "log2(6) - 3"
+     ],
+     "style": "dotted",
+     "to": [
+      "2",
+      "3 - log2(6)"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "0",
+      "-1"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "0",
+      "1"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "4",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2**2.35 - 4",
+      "0.65"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2**3.65 - 4",
+      "0.65"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "6.8",
+      "log2(10.8) - 3"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      -25,
+      45
+     ],
+     "text": "② $y=|\\log_2(x+4)-n|$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2.2",
+      "log2(6.2) - 3"
+     ],
+     "callout": true,
+     "color": 2,
+     "offset": [
+      35,
+      -34
+     ],
+     "text": "⑤ $y=\\log_2(x+4)-n$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0",
+      "-1"
+     ],
+     "callout": false,
+     "color": 2,
+     "offset": [
+      8,
+      -15
+     ],
+     "text": "⑥ $2-n$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0",
+      "1"
+     ],
+     "callout": false,
+     "color": 0,
+     "offset": [
+      8,
+      12
+     ],
+     "text": "⑦ $n-2$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "11.0",
+      "0.65"
+     ],
+     "callout": false,
+     "color": 3,
+     "offset": [
+      0,
+      -14
+     ],
+     "text": "$y=t$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "$x \\geq 0$: $y=|\\log_2(x+4)-n|$ ($n=3$ 예시)",
+   "xlim": [
+    "-1.8",
+    "13.0"
+   ],
+   "xticks": [
+    {
+     "at": "0",
+     "label": "$0$"
+    }
+   ],
+   "ylim": [
+    "-1.9",
+    "2.2"
+   ],
+   "yticks": [
+    {
+     "at": "-1",
+     "label": "$2-n$"
+    },
+    {
+     "at": "0",
+     "label": "$0$"
+    },
+    {
+     "at": "1",
+     "label": "$n-2$"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "year": 2025,
+ "month": 6,
+ "exam_id": "2025_06",
+ "exam_type": "mock_subset",
+ "lecturer": "eohfficial",
+ "channel_name": "어피셜",
+ "title": "2025학년도 6월 모의고사 수학 공통 해설",
+ "video_id": "8KpFTgnZzH0",
+ "url": "https://www.youtube.com/watch?v=8KpFTgnZzH0",
+ "video_duration_seconds": 3425,
+ "caption": "auto-generated",
+ "questions": {
+  "10": {
+   "video_id": "8KpFTgnZzH0",
+   "raw": "raw/2025_06/8KpFTgnZzH0_eohfficial_raw.json",
+   "start_sec": 433.4,
+   "end_sec": 589.1
+  },
+  "14": {
+   "video_id": "8KpFTgnZzH0",
+   "raw": "raw/2025_06/8KpFTgnZzH0_eohfficial_raw.json",
+   "start_sec": 1127.0,
+   "end_sec": 1362.5
+  },
+  "20": {
+   "video_id": "8KpFTgnZzH0",
+   "raw": "raw/2025_06/8KpFTgnZzH0_eohfficial_raw.json",
+   "start_sec": 2314.4,
+   "end_sec": 2695.9
+  },
+  "22": {
+   "video_id": "8KpFTgnZzH0",
+   "raw": "raw/2025_06/8KpFTgnZzH0_eohfficial_raw.json",
+   "start_sec": 2997.2,
+   "end_sec": 3405.2
+  }
+ }
+}

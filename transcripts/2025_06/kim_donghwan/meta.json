@@ -1,0 +1,39 @@
+{
+ "year": 2025,
+ "month": 6,
+ "exam_id": "2025_06",
+ "exam_type": "mock_subset",
+ "lecturer": "kim_donghwan",
+ "channel_name": "[Official] 수학강사 김동환",
+ "title": "2025학년도 6월 평가원 [공통] 전문항 해설강의 (240604)",
+ "video_id": "RRhSCpzf6RU",
+ "url": "https://www.youtube.com/watch?v=RRhSCpzf6RU",
+ "video_duration_seconds": 5198,
+ "caption": "auto-generated",
+ "questions": {
+  "10": {
+   "video_id": "RRhSCpzf6RU",
+   "raw": "raw/2025_06/RRhSCpzf6RU_kim_donghwan_raw.json",
+   "start_sec": 611.0,
+   "end_sec": 815.4
+  },
+  "14": {
+   "video_id": "RRhSCpzf6RU",
+   "raw": "raw/2025_06/RRhSCpzf6RU_kim_donghwan_raw.json",
+   "start_sec": 1579.4,
+   "end_sec": 1873.6
+  },
+  "20": {
+   "video_id": "RRhSCpzf6RU",
+   "raw": "raw/2025_06/RRhSCpzf6RU_kim_donghwan_raw.json",
+   "start_sec": 3700.6,
+   "end_sec": 4057.2
+  },
+  "22": {
+   "video_id": "RRhSCpzf6RU",
+   "raw": "raw/2025_06/RRhSCpzf6RU_kim_donghwan_raw.json",
+   "start_sec": 4364.9,
+   "end_sec": 5176.8
+  }
+ }
+}

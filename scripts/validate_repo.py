@@ -3,11 +3,14 @@
 import json, pathlib, re, sys, xml.etree.ElementTree as ET
 R = pathlib.Path(__file__).resolve().parent.parent; err = []; st = dict(files=0, omitted=0, svg=0, rounds=0, revised=0)
 metas = sorted(R.glob("transcripts/*/*/meta.json"))
-if len(metas) != 10: err.append(f"영상 meta.json {len(metas)}/10")
+full_metas = [mp for mp in metas if json.loads(mp.read_text()).get("exam_type") != "mock_subset"]
+if len(full_metas) != 10: err.append(f"수능 영상 meta.json {len(full_metas)}/10")
 for mp in metas:
-    M = json.loads(mp.read_text()); d = mp.parent; y = M["year"]; rel = d.relative_to(R / "transcripts")
-    ans = {q["no"]: q["answer"] for q in json.loads((R / f"metadata/exams/{y}_common.json").read_text())["questions"]}; used = set()
-    for n in range(1, 23):
+    M = json.loads(mp.read_text()); d = mp.parent; ex_id = M.get("exam_id") or str(M["year"]); rel = d.relative_to(R / "transcripts")
+    is_sub = M.get("exam_type") == "mock_subset"
+    ans = {q["no"]: q["answer"] for q in json.loads((R / f"metadata/exams/{ex_id}_common.json").read_text())["questions"]}; used = set()
+    q_nos = sorted(int(k) for k in M["questions"]) if is_sub else list(range(1, 23))
+    for n in q_nos:
         p = d / f"q{n:02d}.md"; Q = M["questions"].get(str(n)); w = f"{rel}/q{n:02d}"
         if not Q: err.append(f"{w}: meta 없음"); continue
         if not Q["start_sec"] < Q["end_sec"]: err.append(f"{w}: 구간 역전")

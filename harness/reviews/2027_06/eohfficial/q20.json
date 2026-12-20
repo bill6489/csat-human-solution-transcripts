@@ -1,0 +1,20 @@
+{
+ "final": "pass",
+ "rounds": [
+  {
+   "round": 1,
+   "by": "claude",
+   "verdict": "pass",
+   "recall": 0.82,
+   "issues": [
+    {
+     "severity": "minor",
+     "category": "fidelity",
+     "where": "[23:23] 본문 '빈칸 채워 넣으면 돼요'",
+     "problem": "원 자막은 '빈칸 채워놓으면 돼요'인데 '채워 넣으면'으로 어휘가 바뀌었다. 의미 차이는 없지만 구어 원형 보존 원칙에서 벗어난다.",
+     "fix": "'빈칸 채워놓으면 돼요'로 원 발화를 되살린다."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "final": "pass",
+ "rounds": [
+  {
+   "round": 1,
+   "by": "claude",
+   "verdict": "pass",
+   "recall": 0.915,
+   "issues": [
+    {
+     "severity": "minor",
+     "category": "stt",
+     "where": "[06:25] '유행인[불명확] 거 같아요'",
+     "problem": "The caption '유행인' is probably a mishearing of '유리한'. In context the instructor seems to be saying that matching everything to base 3 is the better move. Marking it [불명확] keeps the text faithful, but the likely correction is not given.",
+     "fix": "Change it to '유리한[불명확: 자막 \"유행인\"] 거 같아요', or add a note in the correction memo that '유행인' was probably '유리한'."
+    }
+   ]
+  }
+ ]
+}

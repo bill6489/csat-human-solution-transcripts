@@ -1,0 +1,317 @@
+{
+ "title": "2027학년도 9월 모의평가 공통 12번 도형",
+ "panels": [
+  {
+   "axes": false,
+   "elements": [
+    {
+     "center": [
+      "0",
+      "0"
+     ],
+     "color": 0,
+     "r": "8/sqrt(7)",
+     "style": "solid",
+     "type": "circle"
+    },
+    {
+     "color": 1,
+     "from": [
+      "-3/4",
+      "31/(4*sqrt(7))"
+     ],
+     "style": "solid",
+     "to": [
+      "-3",
+      "-1/sqrt(7)"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 1,
+     "from": [
+      "-3/4",
+      "31/(4*sqrt(7))"
+     ],
+     "style": "solid",
+     "to": [
+      "3",
+      "-1/sqrt(7)"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 2,
+     "from": [
+      "-3",
+      "-1/sqrt(7)"
+     ],
+     "style": "solid",
+     "to": [
+      "3",
+      "-1/sqrt(7)"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 3,
+     "from": [
+      "-3",
+      "-1/sqrt(7)"
+     ],
+     "style": "solid",
+     "to": [
+      "5/2",
+      "-9/(2*sqrt(7))"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 0,
+     "from": [
+      "3",
+      "-1/sqrt(7)"
+     ],
+     "style": "solid",
+     "to": [
+      "5/2",
+      "-9/(2*sqrt(7))"
+     ],
+     "type": "segment"
+    },
+    {
+     "center": [
+      "-3/4",
+      "31/(4*sqrt(7))"
+     ],
+     "color": 1,
+     "domain": [
+      "235.8",
+      "318.6"
+     ],
+     "r": "0.55",
+     "style": "solid",
+     "type": "arc"
+    },
+    {
+     "center": [
+      "3",
+      "-1/sqrt(7)"
+     ],
+     "color": 3,
+     "domain": [
+      "180",
+      "249.3"
+     ],
+     "r": "0.55",
+     "style": "solid",
+     "type": "arc"
+    },
+    {
+     "at": [
+      "-3/4",
+      "31/(4*sqrt(7))"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "-3",
+      "-1/sqrt(7)"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "3",
+      "-1/sqrt(7)"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "5/2",
+      "-9/(2*sqrt(7))"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "-3/4",
+      "31/(4*sqrt(7))"
+     ],
+     "color": 0,
+     "offset": [
+      -6,
+      10
+     ],
+     "text": "$A$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-3",
+      "-1/sqrt(7)"
+     ],
+     "color": 0,
+     "offset": [
+      -14,
+      -4
+     ],
+     "text": "$B$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "3",
+      "-1/sqrt(7)"
+     ],
+     "color": 0,
+     "offset": [
+      10,
+      -2
+     ],
+     "text": "$C$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "5/2",
+      "-9/(2*sqrt(7))"
+     ],
+     "color": 0,
+     "offset": [
+      10,
+      -12
+     ],
+     "text": "$D$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-15/8",
+      "27/(8*sqrt(7))"
+     ],
+     "color": 1,
+     "offset": [
+      -14,
+      4
+     ],
+     "text": "$4$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "9/8",
+      "27/(8*sqrt(7))"
+     ],
+     "color": 1,
+     "offset": [
+      10,
+      6
+     ],
+     "text": "$5$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-3/4",
+      "31/(4*sqrt(7))-0.85"
+     ],
+     "color": 1,
+     "offset": [
+      2,
+      -2
+     ],
+     "text": "$\\theta$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2.35",
+      "-0.82"
+     ],
+     "color": 3,
+     "offset": [
+      0,
+      0
+     ],
+     "text": "①",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-0.25",
+      "-1.04"
+     ],
+     "callout": true,
+     "color": 3,
+     "offset": [
+      -18,
+      -22
+     ],
+     "text": "② $BD$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-0.1",
+      "0.9"
+     ],
+     "color": 1,
+     "offset": [
+      0,
+      0
+     ],
+     "text": "③ $\\triangle ABC$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "8/sqrt(14)",
+      "8/sqrt(14)"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      16,
+      14
+     ],
+     "text": "④ 외접원 ($R$)",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0",
+      "-1/sqrt(7)"
+     ],
+     "color": 2,
+     "offset": [
+      0,
+      10
+     ],
+     "text": "⑤ $6$",
+     "type": "text"
+    }
+   ],
+   "equal": true,
+   "title": "삼각형 ABC와 외접원 위의 점 D",
+   "xlim": [
+    "-4.2",
+    "4.2"
+   ],
+   "ylim": [
+    "-3.8",
+    "3.8"
+   ]
+  }
+ ]
+}

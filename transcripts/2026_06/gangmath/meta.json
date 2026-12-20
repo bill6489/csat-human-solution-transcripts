@@ -1,0 +1,45 @@
+{
+ "year": 2026,
+ "month": 6,
+ "exam_id": "2026_06",
+ "exam_type": "mock_subset",
+ "lecturer": "gangmath",
+ "channel_name": "강수학온라인",
+ "title": "[모의고사 해설] 2026학년도 (2025년 시행) 고3 6월 모의고사 공통 전문항 해설",
+ "video_id": "7ir4q953KD4",
+ "url": "https://www.youtube.com/watch?v=7ir4q953KD4",
+ "video_duration_seconds": 2302,
+ "caption": "auto-generated",
+ "questions": {
+  "10": {
+   "video_id": "7ir4q953KD4",
+   "raw": "raw/2026_06/7ir4q953KD4_gangmath_raw.json",
+   "start_sec": 223.7,
+   "end_sec": 320.8
+  },
+  "12": {
+   "video_id": "7ir4q953KD4",
+   "raw": "raw/2026_06/7ir4q953KD4_gangmath_raw.json",
+   "start_sec": 371.7,
+   "end_sec": 450.1
+  },
+  "14": {
+   "video_id": "7ir4q953KD4",
+   "raw": "raw/2026_06/7ir4q953KD4_gangmath_raw.json",
+   "start_sec": 581.7,
+   "end_sec": 805.2
+  },
+  "20": {
+   "video_id": "7ir4q953KD4",
+   "raw": "raw/2026_06/7ir4q953KD4_gangmath_raw.json",
+   "start_sec": 1402.5,
+   "end_sec": 1613.4
+  },
+  "22": {
+   "video_id": "7ir4q953KD4",
+   "raw": "raw/2026_06/7ir4q953KD4_gangmath_raw.json",
+   "start_sec": 1837.6,
+   "end_sec": 2294.0
+  }
+ }
+}

@@ -1,0 +1,205 @@
+{
+ "title": "삼각함수 $y=a\\sin x+b$의 그래프 기본 구조",
+ "panels": [
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 0,
+     "domain": [
+      "0",
+      "2*pi"
+     ],
+     "expr": "2*sin(x)+3",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "at": "3",
+     "color": 1,
+     "style": "dashed",
+     "type": "hline"
+    },
+    {
+     "at": "5",
+     "color": 2,
+     "style": "dotted",
+     "type": "hline"
+    },
+    {
+     "at": "1",
+     "color": 2,
+     "style": "dotted",
+     "type": "hline"
+    },
+    {
+     "at": "pi",
+     "color": 3,
+     "style": "dashed",
+     "type": "vline"
+    },
+    {
+     "at": [
+      "0",
+      "3"
+     ],
+     "color": 0,
+     "filled": false,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2*pi",
+      "3"
+     ],
+     "color": 0,
+     "filled": false,
+     "type": "point"
+    },
+    {
+     "at": [
+      "pi",
+      "3"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "pi/2",
+      "5"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "3*pi/2",
+      "1"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "pi/2",
+      "5"
+     ],
+     "callout": false,
+     "color": 2,
+     "offset": [
+      0,
+      12
+     ],
+     "text": "① $a+b$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "3*pi/2",
+      "1"
+     ],
+     "callout": false,
+     "color": 2,
+     "offset": [
+      0,
+      -16
+     ],
+     "text": "② $-a+b$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "pi",
+      "3"
+     ],
+     "callout": true,
+     "color": 3,
+     "offset": [
+      26,
+      18
+     ],
+     "text": "③ $(\\pi, b) \\in A$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2*pi",
+      "3"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      16,
+      18
+     ],
+     "text": "④ 빈 점",
+     "type": "text"
+    },
+    {
+     "at": [
+      "pi",
+      "5.7"
+     ],
+     "callout": false,
+     "color": 3,
+     "offset": [
+      14,
+      0
+     ],
+     "text": "$x=\\pi$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "$y=a\\sin x+b$ ($0<x<2\\pi$)",
+   "xlim": [
+    "-0.6",
+    "2*pi+1.1"
+   ],
+   "xticks": [
+    {
+     "at": "0",
+     "label": "$0$"
+    },
+    {
+     "at": "pi/2",
+     "label": "$\\frac{\\pi}{2}$"
+    },
+    {
+     "at": "pi",
+     "label": "$\\pi$"
+    },
+    {
+     "at": "3*pi/2",
+     "label": "$\\frac{3\\pi}{2}$"
+    },
+    {
+     "at": "2*pi",
+     "label": "$2\\pi$"
+    }
+   ],
+   "ylim": [
+    "0",
+    "6.2"
+   ],
+   "yticks": [
+    {
+     "at": "1",
+     "label": "$-a+b$"
+    },
+    {
+     "at": "3",
+     "label": "$b$"
+    },
+    {
+     "at": "5",
+     "label": "$a+b$"
+    }
+   ]
+  }
+ ]
+}

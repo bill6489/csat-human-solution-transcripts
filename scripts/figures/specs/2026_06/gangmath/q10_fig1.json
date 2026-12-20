@@ -1,0 +1,215 @@
+{
+ "title": "2026학년도 6월 모의평가 공통 10번 그래프 및 정삼각형 ABC",
+ "panels": [
+  {
+   "axes": true,
+   "elements": [
+    {
+     "at": "-3",
+     "color": 5,
+     "style": "dashed",
+     "type": "vline"
+    },
+    {
+     "at": "3",
+     "color": 5,
+     "style": "dashed",
+     "type": "vline"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "-2.35",
+      "1.5"
+     ],
+     "expr": "2*sqrt(3)*log(x+3)/log(3)",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 1,
+     "domain": [
+      "-1.5",
+      "2.35"
+     ],
+     "expr": "2*sqrt(3)*log(-x+3)/log(3)",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 2,
+     "filled": true,
+     "points": [
+      [
+       "0",
+       "2*sqrt(3)"
+      ],
+      [
+       "-2",
+       "0"
+      ],
+      [
+       "2",
+       "0"
+      ]
+     ],
+     "style": "solid",
+     "type": "polygon"
+    },
+    {
+     "at": [
+      "0",
+      "2*sqrt(3)"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "-2",
+      "0"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2",
+      "0"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "1.4",
+      "4.55"
+     ],
+     "color": 0,
+     "offset": [
+      8,
+      0
+     ],
+     "text": "$y=\\log_a(x+3)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-1.4",
+      "4.55"
+     ],
+     "color": 1,
+     "offset": [
+      -95,
+      0
+     ],
+     "text": "$y=\\log_a(-x+3)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0.15",
+      "1.15"
+     ],
+     "color": 2,
+     "offset": [
+      4,
+      0
+     ],
+     "text": "① $\\triangle\\mathrm{ABC}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-2",
+      "0"
+     ],
+     "color": 3,
+     "offset": [
+      -62,
+      -20
+     ],
+     "text": "② $\\mathrm{B}(-2,0)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2",
+      "0"
+     ],
+     "color": 3,
+     "offset": [
+      10,
+      -20
+     ],
+     "text": "③ $\\mathrm{C}(2,0)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0",
+      "2*sqrt(3)"
+     ],
+     "callout": true,
+     "color": 3,
+     "offset": [
+      -42,
+      24
+     ],
+     "text": "④ $\\mathrm{A}(0,\\log_a 3)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-1",
+      "0"
+     ],
+     "color": 4,
+     "offset": [
+      -4,
+      -15
+     ],
+     "text": "$2$",
+     "type": "text"
+    }
+   ],
+   "equal": true,
+   "title": "두 로그함수의 교점과 정삼각형 ABC",
+   "xlim": [
+    "-3.6",
+    "3.6"
+   ],
+   "xticks": [
+    {
+     "at": "-3",
+     "label": "$-3$"
+    },
+    {
+     "at": "-2",
+     "label": "$-2$"
+    },
+    {
+     "at": "2",
+     "label": "$2$"
+    },
+    {
+     "at": "3",
+     "label": "$3$"
+    }
+   ],
+   "ylim": [
+    "-1.5",
+    "4.8"
+   ],
+   "yticks": [
+    {
+     "at": "2*sqrt(3)",
+     "label": "$2\\sqrt{3}$"
+    }
+   ]
+  }
+ ]
+}

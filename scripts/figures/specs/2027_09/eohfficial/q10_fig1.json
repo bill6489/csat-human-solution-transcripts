@@ -1,0 +1,253 @@
+{
+ "title": "2027학년도 9월 모의평가 공통 10번 그래프",
+ "panels": [
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 0,
+     "domain": [
+      "-2.2",
+      "0.18"
+     ],
+     "expr": "16*(2*sqrt(2))**x",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 1,
+     "domain": [
+      "-2.2",
+      "4.15"
+     ],
+     "expr": "(1/4)*(2*sqrt(2))**x",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "at": "7",
+     "color": 2,
+     "style": "dashed",
+     "type": "hline"
+    },
+    {
+     "color": 3,
+     "from": [
+      "log(7/16)/log(2*sqrt(2))",
+      "7"
+     ],
+     "style": "solid",
+     "to": [
+      "log(28)/log(2*sqrt(2))",
+      "7"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 4,
+     "from": [
+      "log(7/16)/log(2*sqrt(2))",
+      "7"
+     ],
+     "style": "dotted",
+     "to": [
+      "log(7/16)/log(2*sqrt(2))",
+      "0"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 4,
+     "from": [
+      "log(28)/log(2*sqrt(2))",
+      "7"
+     ],
+     "style": "dotted",
+     "to": [
+      "log(28)/log(2*sqrt(2))",
+      "0"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "0",
+      "16"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "0",
+      "0.25"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "log(7/16)/log(2*sqrt(2))",
+      "7"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "log(28)/log(2*sqrt(2))",
+      "7"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "0",
+      "16"
+     ],
+     "callout": false,
+     "color": 0,
+     "offset": [
+      8,
+      0
+     ],
+     "text": "① $(0, 16)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-0.4",
+      "16*(2*sqrt(2))**(-0.4)"
+     ],
+     "callout": false,
+     "color": 0,
+     "offset": [
+      -62,
+      8
+     ],
+     "text": "$y=16a^x$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0",
+      "0.25"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      14,
+      -14
+     ],
+     "text": "② $(0, \\frac{1}{4})$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "3.7",
+      "(1/4)*(2*sqrt(2))**(3.7)"
+     ],
+     "callout": false,
+     "color": 1,
+     "offset": [
+      8,
+      0
+     ],
+     "text": "$y=\\frac{1}{4}a^x$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-1.95",
+      "7"
+     ],
+     "callout": false,
+     "color": 2,
+     "offset": [
+      0,
+      8
+     ],
+     "text": "③ $y=7$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "log(7/16)/log(2*sqrt(2))",
+      "7"
+     ],
+     "callout": false,
+     "color": 0,
+     "offset": [
+      -28,
+      10
+     ],
+     "text": "④ $A$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "log(28)/log(2*sqrt(2))",
+      "7"
+     ],
+     "callout": false,
+     "color": 1,
+     "offset": [
+      8,
+      -14
+     ],
+     "text": "⑤ $B$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1.2",
+      "7"
+     ],
+     "callout": false,
+     "color": 3,
+     "offset": [
+      0,
+      10
+     ],
+     "text": "⑥ $\\overline{AB}=4$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "두 지수함수와 직선 $y=7$의 교점 ($a=2\\sqrt{2}$)",
+   "xlim": [
+    "-2.2",
+    "4.5"
+   ],
+   "xticks": [
+    {
+     "at": "log(7/16)/log(2*sqrt(2))",
+     "label": "$\\log_a\\frac{7}{16}$"
+    },
+    {
+     "at": "log(28)/log(2*sqrt(2))",
+     "label": "$\\log_a 28$"
+    }
+   ],
+   "ylim": [
+    "-2.5",
+    "19"
+   ],
+   "yticks": [
+    {
+     "at": "7",
+     "label": "$7$"
+    },
+    {
+     "at": "16",
+     "label": "$16$"
+    }
+   ]
+  }
+ ]
+}

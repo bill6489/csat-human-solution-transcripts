@@ -1,0 +1,45 @@
+{
+ "year": 2027,
+ "month": 9,
+ "exam_id": "2027_09",
+ "exam_type": "mock_subset",
+ "lecturer": "kim_donghwan",
+ "channel_name": "[Official] 수학강사 김동환",
+ "title": "27학년도 9월 모의평가 수학 공통 전문항 해설 (2026.09.02)",
+ "video_id": "kMh4baphPIM",
+ "url": "https://www.youtube.com/watch?v=kMh4baphPIM",
+ "video_duration_seconds": 4142,
+ "caption": "auto-generated",
+ "questions": {
+  "10": {
+   "video_id": "kMh4baphPIM",
+   "raw": "raw/2027_09/kMh4baphPIM_kim_donghwan_raw.json",
+   "start_sec": 408.0,
+   "end_sec": 555.0
+  },
+  "12": {
+   "video_id": "kMh4baphPIM",
+   "raw": "raw/2027_09/kMh4baphPIM_kim_donghwan_raw.json",
+   "start_sec": 647.3,
+   "end_sec": 775.6
+  },
+  "14": {
+   "video_id": "kMh4baphPIM",
+   "raw": "raw/2027_09/kMh4baphPIM_kim_donghwan_raw.json",
+   "start_sec": 1176.3,
+   "end_sec": 1606.5
+  },
+  "20": {
+   "video_id": "kMh4baphPIM",
+   "raw": "raw/2027_09/kMh4baphPIM_kim_donghwan_raw.json",
+   "start_sec": 2285.2,
+   "end_sec": 2564.9
+  },
+  "22": {
+   "video_id": "kMh4baphPIM",
+   "raw": "raw/2027_09/kMh4baphPIM_kim_donghwan_raw.json",
+   "start_sec": 3414.9,
+   "end_sec": 4133.0
+  }
+ }
+}

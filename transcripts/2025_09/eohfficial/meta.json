@@ -1,0 +1,45 @@
+{
+ "year": 2025,
+ "month": 9,
+ "exam_id": "2025_09",
+ "exam_type": "mock_subset",
+ "lecturer": "eohfficial",
+ "channel_name": "어피셜",
+ "title": "2025학년도 9월 모의고사 수학 공통 해설 (선택 과목은 고정 댓글 링크)",
+ "video_id": "adtr7iwtlGw",
+ "url": "https://www.youtube.com/watch?v=adtr7iwtlGw",
+ "video_duration_seconds": 2371,
+ "caption": "auto-generated",
+ "questions": {
+  "10": {
+   "video_id": "adtr7iwtlGw",
+   "raw": "raw/2025_09/adtr7iwtlGw_eohfficial_raw.json",
+   "start_sec": 340.2,
+   "end_sec": 454.2
+  },
+  "12": {
+   "video_id": "adtr7iwtlGw",
+   "raw": "raw/2025_09/adtr7iwtlGw_eohfficial_raw.json",
+   "start_sec": 519.4,
+   "end_sec": 746.5
+  },
+  "14": {
+   "video_id": "adtr7iwtlGw",
+   "raw": "raw/2025_09/adtr7iwtlGw_eohfficial_raw.json",
+   "start_sec": 953.8,
+   "end_sec": 1378.6
+  },
+  "20": {
+   "video_id": "adtr7iwtlGw",
+   "raw": "raw/2025_09/adtr7iwtlGw_eohfficial_raw.json",
+   "start_sec": 1680.7,
+   "end_sec": 1843.6
+  },
+  "22": {
+   "video_id": "adtr7iwtlGw",
+   "raw": "raw/2025_09/adtr7iwtlGw_eohfficial_raw.json",
+   "start_sec": 2049.3,
+   "end_sec": 2346.2
+  }
+ }
+}

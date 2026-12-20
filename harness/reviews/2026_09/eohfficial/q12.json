@@ -1,0 +1,34 @@
+{
+ "final": "pass",
+ "rounds": [
+  {
+   "round": 1,
+   "by": "claude",
+   "verdict": "pass",
+   "recall": 0.915,
+   "issues": [
+    {
+     "severity": "minor",
+     "category": "figure",
+     "where": "fig1.png 상단 제목",
+     "problem": "제목이 두 줄로 겹쳐 나온다('곡선 y=a^x와 삼각형 ACB의 기하적 관계'와 '지수함수 y=a^x와 이등변삼각형 ACB (a=2^{1/4}, t=4)'). 중복이며, 두 번째 줄의 지수 1/4은 글자가 작아 읽기 어렵다.",
+     "fix": "제목을 하나로 줄이고, a=2^{1/4}는 지수를 크게 하거나 a^4=2처럼 표기한다."
+    },
+    {
+     "severity": "minor",
+     "category": "figure",
+     "where": "fig1.png ⑧ 라벨",
+     "problem": "'⑧ BC=a^{2t}' 라벨이 수선의 발 H 점(보라색) 바로 옆에 있어서, 선분 BC 전체가 아니라 점 H를 가리키는 것처럼 보일 수 있다. H에는 따로 라벨이 없다.",
+     "fix": "⑧ 라벨을 선분 BC 옆 위쪽이나 아래쪽으로 옮기거나 중괄호로 선분 전체를 표시하고, 점 H에는 'H(2t, a^t)' 라벨을 단다."
+    },
+    {
+     "severity": "minor",
+     "category": "omitted-reasoning",
+     "where": "[14:35] 뒤 첫 번째 [생략된 추론]",
+     "problem": "'a>1이므로 a^t>0'이라고 했지만, a^t>0은 a>0이기만 하면 성립한다. 수학적으로 틀린 말은 아니지만 근거를 불필요하게 강하게 잡았다.",
+     "fix": "'a^t>0이므로' 정도로 간단히 쓴다."
+    }
+   ]
+  }
+ ]
+}

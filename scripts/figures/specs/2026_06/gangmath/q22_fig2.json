@@ -1,0 +1,265 @@
+{
+ "title": "삼각형 AOB의 넓이와 직선 AB의 절편 계산",
+ "panels": [
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 0,
+     "filled": true,
+     "points": [
+      [
+       "0",
+       "0"
+      ],
+      [
+       "2.0989",
+       "8.5677"
+      ],
+      [
+       "5.0989",
+       "5.5677"
+      ]
+     ],
+     "type": "polygon"
+    },
+    {
+     "color": 1,
+     "from": [
+      "-0.8",
+      "32/3+0.8"
+     ],
+     "style": "solid",
+     "to": [
+      "32/3+0.8",
+      "-0.8"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 3,
+     "from": [
+      "2.0989",
+      "8.5677"
+     ],
+     "style": "solid",
+     "to": [
+      "5.0989",
+      "5.5677"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 2,
+     "from": [
+      "0",
+      "0"
+     ],
+     "style": "dashed",
+     "to": [
+      "16/3",
+      "16/3"
+     ],
+     "type": "segment"
+    },
+    {
+     "center": [
+      "0",
+      "0"
+     ],
+     "color": 4,
+     "domain": [
+      "0",
+      "45"
+     ],
+     "r": "2.0",
+     "style": "solid",
+     "type": "arc"
+    },
+    {
+     "at": [
+      "0",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2.0989",
+      "8.5677"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "5.0989",
+      "5.5677"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "16/3",
+      "16/3"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "32/3",
+      "0"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "0",
+      "32/3"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "0",
+      "0"
+     ],
+     "color": 0,
+     "offset": [
+      -14,
+      -14
+     ],
+     "text": "$O$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2.0989",
+      "8.5677"
+     ],
+     "color": 3,
+     "offset": [
+      8,
+      8
+     ],
+     "text": "$A$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "5.0989",
+      "5.5677"
+     ],
+     "color": 3,
+     "offset": [
+      10,
+      6
+     ],
+     "text": "$B$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0",
+      "32/3"
+     ],
+     "color": 1,
+     "offset": [
+      -28,
+      2
+     ],
+     "text": "$\\frac{32}{3}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "8.0",
+      "32/3-8.0"
+     ],
+     "color": 1,
+     "offset": [
+      10,
+      10
+     ],
+     "text": "⑤ $y=-x+\\frac{32}{3}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "3.5989",
+      "7.0677"
+     ],
+     "callout": true,
+     "color": 3,
+     "offset": [
+      20,
+      16
+     ],
+     "text": "⑥ $AB=3\\sqrt{2}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2.8",
+      "2.8"
+     ],
+     "callout": true,
+     "color": 2,
+     "offset": [
+      16,
+      -16
+     ],
+     "text": "⑦ 높이 $\\frac{32}{3\\sqrt{2}}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1.9",
+      "0.8"
+     ],
+     "color": 4,
+     "offset": [
+      8,
+      2
+     ],
+     "text": "⑧ $45^\\circ$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "16/3",
+      "0"
+     ],
+     "color": 1,
+     "offset": [
+      -16,
+      -18
+     ],
+     "text": "⑨ $\\frac{32}{3}$",
+     "type": "text"
+    }
+   ],
+   "equal": true,
+   "title": "삼각형 AOB와 기울기 -1인 직선의 절편",
+   "xlim": [
+    "-2.0",
+    "12.5"
+   ],
+   "ylim": [
+    "-2.0",
+    "12.5"
+   ]
+  }
+ ]
+}

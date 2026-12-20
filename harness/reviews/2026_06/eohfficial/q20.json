@@ -1,0 +1,34 @@
+{
+ "final": "pass",
+ "rounds": [
+  {
+   "round": 1,
+   "by": "claude",
+   "verdict": "pass",
+   "recall": 0.923,
+   "issues": [
+    {
+     "severity": "minor",
+     "category": "fidelity",
+     "where": "[24:52] 문단 끝 '잘 살피하셔서 [불명확]'",
+     "problem": "The subtitle continues with '한번 문제부터 볼게요' (25:10–25:12). It is the lead-in to the next problem, so cutting it is fine, but replacing it with [불명확] is inaccurate because the speech itself is clear.",
+     "fix": "Remove the [불명확] tag and end the paragraph at '잘 살피하셔서…'. Optionally add a note that the rest moves on to the next problem."
+    },
+    {
+     "severity": "minor",
+     "category": "stt",
+     "where": "교정 메모 24:55 '그러다 7 → 거기다 7'",
+     "problem": "'그러다' could also have been '그러면' or '거기다', so the correction rests on weak grounds. It does not affect the meaning.",
+     "fix": "Write 거기다 with the note '(추정)', or leave the original '그러다' as it is."
+    },
+    {
+     "severity": "minor",
+     "category": "stt",
+     "where": "[23:53] '얘($a_{3n-2}$)는 $0$, 그 얘는 $-4$가 될 거고'",
+     "problem": "The lecturer is saying the constant term is −4 because the first term is 0, but the annotation is placed only on the first '얘', so it is unclear which sequence the −4 belongs to.",
+     "fix": "Change it to something like '얘($a_{3n-2}$)는 (첫째항이) $0$, 그(래서) 얘는 $-4$가 될 거고' so the −4 clearly refers to $a_{3n-2}$."
+    }
+   ]
+  }
+ ]
+}

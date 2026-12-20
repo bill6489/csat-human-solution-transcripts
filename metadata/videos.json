@@ -164,5 +164,293 @@
   ],
   "supplementary": [],
   "questions_done": 22
+ },
+ {
+  "exam_id": "2025_06",
+  "exam_type": "mock_subset",
+  "year": 2025,
+  "month": 6,
+  "lecturer": "eohfficial",
+  "channel_name": "어피셜",
+  "title": "2025학년도 6월 모의고사 수학 공통 해설",
+  "url": "https://www.youtube.com/watch?v=8KpFTgnZzH0",
+  "video_id": "8KpFTgnZzH0",
+  "duration_seconds": 3425,
+  "caption": "auto-generated",
+  "questions_done": 4,
+  "question_numbers": [
+   10,
+   14,
+   20,
+   22
+  ],
+  "raw_files": [
+   "raw/2025_06/8KpFTgnZzH0_eohfficial_raw.json"
+  ]
+ },
+ {
+  "exam_id": "2025_06",
+  "exam_type": "mock_subset",
+  "year": 2025,
+  "month": 6,
+  "lecturer": "kim_donghwan",
+  "channel_name": "[Official] 수학강사 김동환",
+  "title": "2025학년도 6월 평가원 [공통] 전문항 해설강의 (240604)",
+  "url": "https://www.youtube.com/watch?v=RRhSCpzf6RU",
+  "video_id": "RRhSCpzf6RU",
+  "duration_seconds": 5198,
+  "caption": "auto-generated",
+  "questions_done": 4,
+  "question_numbers": [
+   10,
+   14,
+   20,
+   22
+  ],
+  "raw_files": [
+   "raw/2025_06/RRhSCpzf6RU_kim_donghwan_raw.json"
+  ]
+ },
+ {
+  "exam_id": "2025_09",
+  "exam_type": "mock_subset",
+  "year": 2025,
+  "month": 9,
+  "lecturer": "eohfficial",
+  "channel_name": "어피셜",
+  "title": "2025학년도 9월 모의고사 수학 공통 해설 (선택 과목은 고정 댓글 링크)",
+  "url": "https://www.youtube.com/watch?v=adtr7iwtlGw",
+  "video_id": "adtr7iwtlGw",
+  "duration_seconds": 2371,
+  "caption": "auto-generated",
+  "questions_done": 5,
+  "question_numbers": [
+   10,
+   12,
+   14,
+   20,
+   22
+  ],
+  "raw_files": [
+   "raw/2025_09/adtr7iwtlGw_eohfficial_raw.json"
+  ]
+ },
+ {
+  "exam_id": "2025_09",
+  "exam_type": "mock_subset",
+  "year": 2025,
+  "month": 9,
+  "lecturer": "kim_donghwan",
+  "channel_name": "이투스 채널",
+  "title": "[이투스 수학영역 김동환선생님] 2025학년도 3학년 9월 공통(객관식) 해설강의",
+  "url": "https://www.youtube.com/watch?v=5JIjXHP7Tks",
+  "video_id": "5JIjXHP7Tks",
+  "duration_seconds": 1492,
+  "caption": "auto-generated",
+  "questions_done": 5,
+  "question_numbers": [
+   10,
+   12,
+   14,
+   20,
+   22
+  ],
+  "raw_files": [
+   "raw/2025_09/5JIjXHP7Tks_kim_donghwan_obj_raw.json",
+   "raw/2025_09/_YWbOk9N_SA_kim_donghwan_subj_raw.json"
+  ]
+ },
+ {
+  "exam_id": "2026_06",
+  "exam_type": "mock_subset",
+  "year": 2026,
+  "month": 6,
+  "lecturer": "eohfficial",
+  "channel_name": "어피셜",
+  "title": "2026학년도 6월 모의고사 수학 전문항 해설 (공통, 확통, 미적분)",
+  "url": "https://www.youtube.com/watch?v=YdHTpydLrjI",
+  "video_id": "YdHTpydLrjI",
+  "duration_seconds": 4134,
+  "caption": "auto-generated",
+  "questions_done": 5,
+  "question_numbers": [
+   10,
+   12,
+   14,
+   20,
+   22
+  ],
+  "raw_files": [
+   "raw/2026_06/YdHTpydLrjI_eohfficial_raw.json",
+   "raw/2026_06/jKQ5h4Z3f6s_eohfficial_q22_raw.json"
+  ]
+ },
+ {
+  "exam_id": "2026_06",
+  "exam_type": "mock_subset",
+  "year": 2026,
+  "month": 6,
+  "lecturer": "gangmath",
+  "channel_name": "강수학온라인",
+  "title": "[모의고사 해설] 2026학년도 (2025년 시행) 고3 6월 모의고사 공통 전문항 해설",
+  "url": "https://www.youtube.com/watch?v=7ir4q953KD4",
+  "video_id": "7ir4q953KD4",
+  "duration_seconds": 2302,
+  "caption": "auto-generated",
+  "questions_done": 5,
+  "question_numbers": [
+   10,
+   12,
+   14,
+   20,
+   22
+  ],
+  "raw_files": [
+   "raw/2026_06/7ir4q953KD4_gangmath_raw.json"
+  ]
+ },
+ {
+  "exam_id": "2026_09",
+  "exam_type": "mock_subset",
+  "year": 2026,
+  "month": 9,
+  "lecturer": "eohfficial",
+  "channel_name": "어피셜",
+  "title": "2026학년도 9월 모의고사 수학 전문항 해설 (공통, 확통, 미적분)",
+  "url": "https://www.youtube.com/watch?v=uh074A4is_M",
+  "video_id": "uh074A4is_M",
+  "duration_seconds": 5659,
+  "caption": "auto-generated",
+  "questions_done": 5,
+  "question_numbers": [
+   10,
+   12,
+   14,
+   20,
+   22
+  ],
+  "raw_files": [
+   "raw/2026_09/uh074A4is_M_eohfficial_raw.json"
+  ]
+ },
+ {
+  "exam_id": "2026_09",
+  "exam_type": "mock_subset",
+  "year": 2026,
+  "month": 9,
+  "lecturer": "kim_donghwan",
+  "channel_name": "[Official] 수학강사 김동환",
+  "title": "2026학년도 9월 평가원 [공통] 전문항 해설강의 (250903)",
+  "url": "https://www.youtube.com/watch?v=WFdVG4Z2jZQ",
+  "video_id": "WFdVG4Z2jZQ",
+  "duration_seconds": 4621,
+  "caption": "auto-generated",
+  "questions_done": 5,
+  "question_numbers": [
+   10,
+   12,
+   14,
+   20,
+   22
+  ],
+  "raw_files": [
+   "raw/2026_09/WFdVG4Z2jZQ_kim_donghwan_raw.json"
+  ]
+ },
+ {
+  "exam_id": "2027_06",
+  "exam_type": "mock_subset",
+  "year": 2027,
+  "month": 6,
+  "lecturer": "eohfficial",
+  "channel_name": "어피셜",
+  "title": "2027학년도 6월 모의고사 수학 전 문항 해설 (공통, 확통, 미적분)",
+  "url": "https://www.youtube.com/watch?v=RtZcqVBc4kQ",
+  "video_id": "RtZcqVBc4kQ",
+  "duration_seconds": 3941,
+  "caption": "auto-generated",
+  "questions_done": 5,
+  "question_numbers": [
+   10,
+   12,
+   14,
+   20,
+   22
+  ],
+  "raw_files": [
+   "raw/2027_06/RtZcqVBc4kQ_eohfficial_raw.json"
+  ]
+ },
+ {
+  "exam_id": "2027_06",
+  "exam_type": "mock_subset",
+  "year": 2027,
+  "month": 6,
+  "lecturer": "kim_donghwan",
+  "channel_name": "[Official] 수학강사 김동환",
+  "title": "[27학년도 6월 평가원] 수학 전문항 당일 해설강의 (260604 공통)",
+  "url": "https://www.youtube.com/watch?v=LSuVLFVELg8",
+  "video_id": "LSuVLFVELg8",
+  "duration_seconds": 3624,
+  "caption": "auto-generated",
+  "questions_done": 5,
+  "question_numbers": [
+   10,
+   12,
+   14,
+   20,
+   22
+  ],
+  "raw_files": [
+   "raw/2027_06/LSuVLFVELg8_kim_donghwan_raw.json"
+  ]
+ },
+ {
+  "exam_id": "2027_09",
+  "exam_type": "mock_subset",
+  "year": 2027,
+  "month": 9,
+  "lecturer": "eohfficial",
+  "channel_name": "어피셜",
+  "title": "2027학년도 9월 모의고사 수학 전 문항 해설 (공통, 확통, 미적분)",
+  "url": "https://www.youtube.com/watch?v=2nqZAlbpiGY",
+  "video_id": "2nqZAlbpiGY",
+  "duration_seconds": 5792,
+  "caption": "auto-generated",
+  "questions_done": 5,
+  "question_numbers": [
+   10,
+   12,
+   14,
+   20,
+   22
+  ],
+  "raw_files": [
+   "raw/2027_09/2nqZAlbpiGY_eohfficial_raw.json"
+  ]
+ },
+ {
+  "exam_id": "2027_09",
+  "exam_type": "mock_subset",
+  "year": 2027,
+  "month": 9,
+  "lecturer": "kim_donghwan",
+  "channel_name": "[Official] 수학강사 김동환",
+  "title": "27학년도 9월 모의평가 수학 공통 전문항 해설 (2026.09.02)",
+  "url": "https://www.youtube.com/watch?v=kMh4baphPIM",
+  "video_id": "kMh4baphPIM",
+  "duration_seconds": 4142,
+  "caption": "auto-generated",
+  "questions_done": 5,
+  "question_numbers": [
+   10,
+   12,
+   14,
+   20,
+   22
+  ],
+  "raw_files": [
+   "raw/2027_09/kMh4baphPIM_kim_donghwan_raw.json"
+  ]
  }
 ]

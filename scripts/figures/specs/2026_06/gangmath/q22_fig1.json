@@ -1,0 +1,174 @@
+{
+ "title": "역함수 그래프 위의 기울기 -1인 두 점의 대칭성",
+ "panels": [
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 0,
+     "domain": [
+      "-1.5",
+      "2.7"
+     ],
+     "expr": "2**x",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 1,
+     "domain": [
+      "0.35",
+      "6.5"
+     ],
+     "expr": "log2(x)",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 2,
+     "domain": [
+      "-1.2",
+      "6.2"
+     ],
+     "expr": "x",
+     "style": "dashed",
+     "type": "curve"
+    },
+    {
+     "color": 3,
+     "from": [
+      "1.2",
+      "4.8"
+     ],
+     "style": "dashed",
+     "to": [
+      "4.8",
+      "1.2"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 3,
+     "from": [
+      "2",
+      "4"
+     ],
+     "style": "solid",
+     "to": [
+      "4",
+      "2"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "2",
+      "4"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "4",
+      "2"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2.3",
+      "2**2.3"
+     ],
+     "color": 0,
+     "offset": [
+      -56,
+      6
+     ],
+     "text": "① $y=2^x$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "5.4",
+      "log2(5.4)"
+     ],
+     "color": 1,
+     "offset": [
+      -12,
+      -22
+     ],
+     "text": "② $y=\\log_2 x$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2",
+      "4"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      -72,
+      -4
+     ],
+     "text": "③ $(a, 2^a)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "4",
+      "2"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      10,
+      -24
+     ],
+     "text": "④ $(b, \\log_2 b)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "5.5",
+      "5.5"
+     ],
+     "color": 2,
+     "offset": [
+      -34,
+      8
+     ],
+     "text": "$y=x$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "3.3",
+      "2.7"
+     ],
+     "color": 3,
+     "offset": [
+      16,
+      12
+     ],
+     "text": "기울기 $-1$",
+     "type": "text"
+    }
+   ],
+   "equal": true,
+   "title": "y=2^x와 y=log_2 x 위 두 점의 y=x 대칭",
+   "xlim": [
+    "-1.5",
+    "6.5"
+   ],
+   "ylim": [
+    "-1.5",
+    "6.5"
+   ]
+  }
+ ]
+}

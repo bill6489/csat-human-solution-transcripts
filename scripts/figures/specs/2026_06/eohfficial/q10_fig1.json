@@ -1,0 +1,314 @@
+{
+ "title": "두 로그함수의 교점과 x절편으로 이루어진 정삼각형 ABC",
+ "panels": [
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 1,
+     "domain": [
+      "-2.3",
+      "1.4"
+     ],
+     "expr": "2*sqrt(3)*log(x+3)/log(3)",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 2,
+     "domain": [
+      "-1.4",
+      "2.3"
+     ],
+     "expr": "2*sqrt(3)*log(-x+3)/log(3)",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 0,
+     "filled": true,
+     "points": [
+      [
+       "0",
+       "2*sqrt(3)"
+      ],
+      [
+       "-2",
+       "0"
+      ],
+      [
+       "2",
+       "0"
+      ]
+     ],
+     "type": "polygon"
+    },
+    {
+     "color": 0,
+     "from": [
+      "0",
+      "2*sqrt(3)"
+     ],
+     "style": "solid",
+     "to": [
+      "-2",
+      "0"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 0,
+     "from": [
+      "0",
+      "2*sqrt(3)"
+     ],
+     "style": "solid",
+     "to": [
+      "2",
+      "0"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 0,
+     "from": [
+      "-2",
+      "0"
+     ],
+     "style": "solid",
+     "to": [
+      "2",
+      "0"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 3,
+     "from": [
+      "0",
+      "0"
+     ],
+     "style": "dashed",
+     "to": [
+      "0",
+      "2*sqrt(3)"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 4,
+     "from": [
+      "-2",
+      "-0.85"
+     ],
+     "style": "dashed",
+     "to": [
+      "2",
+      "-0.85"
+     ],
+     "type": "segment"
+    },
+    {
+     "center": [
+      "-2",
+      "0"
+     ],
+     "color": 5,
+     "domain": [
+      "0",
+      "60"
+     ],
+     "r": "0.55",
+     "type": "arc"
+    },
+    {
+     "at": [
+      "-2",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "0",
+      "2*sqrt(3)"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "1.3",
+      "4.5"
+     ],
+     "color": 1,
+     "offset": [
+      6,
+      -4
+     ],
+     "text": "$y=\\log_a(x+3)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-1.3",
+      "4.5"
+     ],
+     "color": 2,
+     "offset": [
+      -84,
+      -4
+     ],
+     "text": "$y=\\log_a(-x+3)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-2",
+      "0"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      -74,
+      18
+     ],
+     "text": "① $\\mathrm{B}(-2, 0)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2",
+      "0"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      14,
+      18
+     ],
+     "text": "② $\\mathrm{C}(2, 0)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0",
+      "2*sqrt(3)"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      -36,
+      28
+     ],
+     "text": "③ $\\mathrm{A}(0, \\log_a 3)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1",
+      "0"
+     ],
+     "color": 3,
+     "offset": [
+      -12,
+      -18
+     ],
+     "text": "④ $2$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0",
+      "-0.85"
+     ],
+     "color": 4,
+     "offset": [
+      -12,
+      -16
+     ],
+     "text": "⑤ $4$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1.15",
+      "1.47"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      34,
+      6
+     ],
+     "text": "⑥ $4$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-1.35",
+      "0.35"
+     ],
+     "color": 5,
+     "offset": [
+      0,
+      0
+     ],
+     "text": "⑦ $60^\\circ$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0",
+      "sqrt(3)"
+     ],
+     "color": 3,
+     "offset": [
+      8,
+      -4
+     ],
+     "text": "⑧ $2\\sqrt{3}$",
+     "type": "text"
+    }
+   ],
+   "equal": true,
+   "title": "정삼각형 ABC와 두 로그함수의 그래프",
+   "xlim": [
+    "-3.4",
+    "3.4"
+   ],
+   "xticks": [
+    {
+     "at": "-2",
+     "label": "-2"
+    },
+    {
+     "at": "2",
+     "label": "2"
+    }
+   ],
+   "ylim": [
+    "-1.5",
+    "5.0"
+   ],
+   "yticks": [
+    {
+     "at": "2*sqrt(3)",
+     "label": "$\\log_a 3$"
+    }
+   ]
+  }
+ ]
+}

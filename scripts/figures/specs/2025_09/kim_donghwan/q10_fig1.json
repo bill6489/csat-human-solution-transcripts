@@ -1,0 +1,294 @@
+{
+ "title": "둔각삼각형 ABC와 직각삼각형 ABH",
+ "panels": [
+  {
+   "axes": false,
+   "elements": [
+    {
+     "color": 2,
+     "filled": true,
+     "points": [
+      [
+       "-6",
+       "0"
+      ],
+      [
+       "0",
+       "0"
+      ],
+      [
+       "0",
+       "2"
+      ]
+     ],
+     "type": "polygon"
+    },
+    {
+     "color": 0,
+     "filled": false,
+     "points": [
+      [
+       "-6",
+       "0"
+      ],
+      [
+       "4",
+       "0"
+      ],
+      [
+       "0",
+       "2"
+      ]
+     ],
+     "style": "solid",
+     "type": "polygon"
+    },
+    {
+     "color": 1,
+     "from": [
+      "0",
+      "2"
+     ],
+     "style": "dashed",
+     "to": [
+      "0",
+      "0"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 1,
+     "from": [
+      "-0.4",
+      "0"
+     ],
+     "style": "solid",
+     "to": [
+      "-0.4",
+      "0.4"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 1,
+     "from": [
+      "-0.4",
+      "0.4"
+     ],
+     "style": "solid",
+     "to": [
+      "0",
+      "0.4"
+     ],
+     "type": "segment"
+    },
+    {
+     "center": [
+      "-6",
+      "0"
+     ],
+     "color": 3,
+     "domain": [
+      "0",
+      "18.43"
+     ],
+     "r": "1.6",
+     "type": "arc"
+    },
+    {
+     "at": [
+      "0",
+      "2"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "-6",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "4",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "0",
+      "0"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "0",
+      "2"
+     ],
+     "color": 0,
+     "offset": [
+      0,
+      10
+     ],
+     "text": "$\\mathrm{A}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-6",
+      "0"
+     ],
+     "color": 0,
+     "offset": [
+      -12,
+      -8
+     ],
+     "text": "$\\mathrm{B}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "4",
+      "0"
+     ],
+     "color": 0,
+     "offset": [
+      10,
+      -8
+     ],
+     "text": "$\\mathrm{C}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0",
+      "0"
+     ],
+     "color": 1,
+     "offset": [
+      0,
+      -14
+     ],
+     "text": "$\\mathrm{H}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0",
+      "1"
+     ],
+     "color": 1,
+     "offset": [
+      8,
+      0
+     ],
+     "text": "$2$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2",
+      "0"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      0,
+      -24
+     ],
+     "text": "① $\\overline{\\mathrm{BC}}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-3",
+      "1"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      -14,
+      16
+     ],
+     "text": "② $\\sqrt{2}k$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2",
+      "1"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      14,
+      16
+     ],
+     "text": "③ $k$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-3",
+      "0"
+     ],
+     "callout": true,
+     "color": 4,
+     "offset": [
+      0,
+      -24
+     ],
+     "text": "④ $\\overline{\\mathrm{BH}}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-2",
+      "0.65"
+     ],
+     "color": 2,
+     "offset": [
+      0,
+      0
+     ],
+     "text": "⑤ $\\triangle\\mathrm{ABH}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-4.1",
+      "0.28"
+     ],
+     "color": 3,
+     "offset": [
+      4,
+      0
+     ],
+     "text": "⑥ $\\theta$",
+     "type": "text"
+    }
+   ],
+   "equal": true,
+   "title": "삼각형 ABC와 수선 AH",
+   "xlim": [
+    "-7.5",
+    "5.5"
+   ],
+   "ylim": [
+    "-2.2",
+    "4.0"
+   ]
+  }
+ ]
+}

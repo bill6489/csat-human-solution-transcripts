@@ -1,0 +1,402 @@
+{
+ "title": "2026학년도 6월 모평 22번 그래프 및 자취 구조",
+ "panels": [
+  {
+   "axes": true,
+   "elements": [
+    {
+     "at": "4.2839",
+     "color": 0,
+     "style": "dashed",
+     "type": "hline"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "-1.5",
+      "2.85"
+     ],
+     "expr": "2**x + 4.2839",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 3,
+     "domain": [
+      "0.8",
+      "8.0"
+     ],
+     "expr": "8.5677*(0.5)**x + 6.5677",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 1,
+     "domain": [
+      "-1.5",
+      "2.55"
+     ],
+     "expr": "2**(x+1)",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 2,
+     "domain": [
+      "-1.5",
+      "5.85"
+     ],
+     "expr": "2**(x-2) - 3",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 4,
+     "domain": [
+      "0.5",
+      "6.8"
+     ],
+     "expr": "10.6667 - x",
+     "style": "dashed",
+     "type": "curve"
+    },
+    {
+     "color": 5,
+     "filled": true,
+     "points": [
+      [
+       "0",
+       "0"
+      ],
+      [
+       "2.0989",
+       "8.5677"
+      ],
+      [
+       "5.0989",
+       "5.5677"
+      ]
+     ],
+     "type": "polygon"
+    },
+    {
+     "color": 5,
+     "from": [
+      "0",
+      "0"
+     ],
+     "style": "dashed",
+     "to": [
+      "5.3333",
+      "5.3333"
+     ],
+     "type": "segment"
+    },
+    {
+     "arrow": true,
+     "color": 1,
+     "from": [
+      "2.0989",
+      "8.5677"
+     ],
+     "style": "dotted",
+     "to": [
+      "5.0989",
+      "8.5677"
+     ],
+     "type": "segment"
+    },
+    {
+     "arrow": true,
+     "color": 1,
+     "from": [
+      "5.0989",
+      "8.5677"
+     ],
+     "style": "dotted",
+     "to": [
+      "5.0989",
+      "5.5677"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "0",
+      "0"
+     ],
+     "color": 5,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2.0989",
+      "8.5677"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "5.0989",
+      "5.5677"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "-1.1",
+      "4.2839"
+     ],
+     "color": 0,
+     "offset": [
+      18,
+      -14
+     ],
+     "text": "① $y=\\frac{k}{2}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "7.0",
+      "6.6346"
+     ],
+     "callout": true,
+     "color": 3,
+     "offset": [
+      0,
+      26
+     ],
+     "text": "② $y=k(\\frac{1}{2})^x+k-2$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2.0989",
+      "8.5677"
+     ],
+     "color": 1,
+     "offset": [
+      -26,
+      10
+     ],
+     "text": "③ A",
+     "type": "text"
+    },
+    {
+     "at": [
+      "5.0989",
+      "5.5677"
+     ],
+     "color": 2,
+     "offset": [
+      12,
+      -8
+     ],
+     "text": "④ B",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0.3",
+      "2.4623"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      -56,
+      10
+     ],
+     "text": "⑦ $y=2^{x+1}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "4.2",
+      "1.5948"
+     ],
+     "color": 2,
+     "offset": [
+      28,
+      -12
+     ],
+     "text": "$y=2^{x-2}-3$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2.6667",
+      "2.6667"
+     ],
+     "color": 5,
+     "offset": [
+      10,
+      -14
+     ],
+     "text": "⑧ 높이 $h$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "3.6",
+      "8.5677"
+     ],
+     "color": 1,
+     "offset": [
+      0,
+      8
+     ],
+     "text": "$+3$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "5.0989",
+      "7.7"
+     ],
+     "color": 1,
+     "offset": [
+      -18,
+      0
+     ],
+     "text": "$-3$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0",
+      "0"
+     ],
+     "color": 5,
+     "offset": [
+      -14,
+      -12
+     ],
+     "text": "O",
+     "type": "text"
+    }
+   ],
+   "equal": true,
+   "title": "교점 A의 자취와 삼각형 AOB",
+   "xlim": [
+    "-1.5",
+    "8.4"
+   ],
+   "ylim": [
+    "-3.5",
+    "11.5"
+   ]
+  },
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 1,
+     "domain": [
+      "-0.5",
+      "4.0"
+     ],
+     "expr": "2**(x-2) + 3",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "-0.5",
+      "3.08"
+     ],
+     "expr": "2**x",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 2,
+     "domain": [
+      "-0.5",
+      "3.7"
+     ],
+     "expr": "2**(x-1) + 2",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "at": [
+      "2",
+      "4"
+     ],
+     "color": 5,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "0.5",
+      "3.3536"
+     ],
+     "color": 1,
+     "offset": [
+      -6,
+      14
+     ],
+     "text": "⑤ $y=2^{x-2}+3$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2",
+      "4"
+     ],
+     "callout": true,
+     "color": 5,
+     "offset": [
+      -48,
+      14
+     ],
+     "text": "⑥ $(2,4)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2.75",
+      "6.7272"
+     ],
+     "color": 0,
+     "offset": [
+      -48,
+      6
+     ],
+     "text": "$y=2^x$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "3.25",
+      "6.7568"
+     ],
+     "color": 2,
+     "offset": [
+      6,
+      -8
+     ],
+     "text": "$y=2^{x-1}+2$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "한 점 (2,4)를 지나는 밑이 2인 지수함수들",
+   "xlim": [
+    "-0.5",
+    "4.2"
+   ],
+   "ylim": [
+    "0",
+    "8.5"
+   ]
+  }
+ ]
+}

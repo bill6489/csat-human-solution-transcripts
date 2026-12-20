@@ -1,0 +1,668 @@
+{
+ "title": "2026학년도 9월 모의평가 공통 22번 그래프 분석",
+ "panels": [
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 0,
+     "domain": [
+      "0.3",
+      "5.3"
+     ],
+     "expr": "log2(x)",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 5,
+     "domain": [
+      "-1.5",
+      "5.3"
+     ],
+     "expr": "x",
+     "style": "dashed",
+     "type": "curve"
+    },
+    {
+     "color": 1,
+     "from": [
+      "-1.0",
+      "0.5"
+     ],
+     "style": "dashed",
+     "to": [
+      "1.0",
+      "-1.5"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 2,
+     "from": [
+      "0",
+      "6"
+     ],
+     "style": "dashed",
+     "to": [
+      "4",
+      "2"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "0.5",
+      "-1"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "-0.25",
+      "-0.25"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "4",
+      "2"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2",
+      "4"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "0",
+      "-0.5"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "0",
+      "6"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "0.5",
+      "-1"
+     ],
+     "offset": [
+      8,
+      -10
+     ],
+     "text": "$A$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-0.25",
+      "-0.25"
+     ],
+     "offset": [
+      -16,
+      6
+     ],
+     "text": "$P$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "4",
+      "2"
+     ],
+     "color": 2,
+     "offset": [
+      8,
+      -14
+     ],
+     "text": "$B$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2",
+      "4"
+     ],
+     "offset": [
+      8,
+      8
+     ],
+     "text": "$Q$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0",
+      "-0.5"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      45,
+      -26
+     ],
+     "text": "① $AP$의 $y$절편",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0",
+      "6"
+     ],
+     "color": 2,
+     "offset": [
+      10,
+      4
+     ],
+     "text": "$BQ$의 $y$절편",
+     "type": "text"
+    },
+    {
+     "at": [
+      "5.0",
+      "2.32"
+     ],
+     "color": 0,
+     "offset": [
+      -8,
+      12
+     ],
+     "text": "$y=\\log_2 x$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "4.6",
+      "4.6"
+     ],
+     "color": 5,
+     "offset": [
+      4,
+      6
+     ],
+     "text": "$y=x$",
+     "type": "text"
+    }
+   ],
+   "equal": true,
+   "title": "초기 가정 ($a<b$): (가)에 모순",
+   "xlim": [
+    "-1.6",
+    "5.8"
+   ],
+   "xticks": [],
+   "ylim": [
+    "-1.8",
+    "6.8"
+   ],
+   "yticks": []
+  },
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 0,
+     "filled": true,
+     "points": [
+      [
+       "4",
+       "2"
+      ],
+      [
+       "3",
+       "3"
+      ],
+      [
+       "-1",
+       "0.5"
+      ],
+      [
+       "0.5",
+       "-1"
+      ]
+     ],
+     "type": "polygon"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "0.3",
+      "5.8"
+     ],
+     "expr": "log2(x)",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 5,
+     "domain": [
+      "-1.6",
+      "5.4"
+     ],
+     "expr": "x",
+     "style": "dashed",
+     "type": "curve"
+    },
+    {
+     "color": 1,
+     "from": [
+      "0",
+      "6"
+     ],
+     "style": "dashed",
+     "to": [
+      "3",
+      "3"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 1,
+     "from": [
+      "-1.5",
+      "1.0"
+     ],
+     "style": "dashed",
+     "to": [
+      "1.0",
+      "-1.5"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 0,
+     "from": [
+      "4",
+      "2"
+     ],
+     "style": "solid",
+     "to": [
+      "3",
+      "3"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 0,
+     "from": [
+      "0.5",
+      "-1"
+     ],
+     "style": "solid",
+     "to": [
+      "-1",
+      "0.5"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 0,
+     "from": [
+      "4",
+      "2"
+     ],
+     "style": "solid",
+     "to": [
+      "0.5",
+      "-1"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 0,
+     "from": [
+      "3",
+      "3"
+     ],
+     "style": "solid",
+     "to": [
+      "-1",
+      "0.5"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 3,
+     "from": [
+      "0",
+      "-0.5"
+     ],
+     "style": "solid",
+     "to": [
+      "0",
+      "6"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 2,
+     "from": [
+      "0",
+      "-0.5"
+     ],
+     "style": "dashed",
+     "to": [
+      "3.25",
+      "2.75"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 4,
+     "from": [
+      "-0.25",
+      "-0.25"
+     ],
+     "style": "dotted",
+     "to": [
+      "3",
+      "-0.25"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 4,
+     "from": [
+      "3",
+      "-0.25"
+     ],
+     "style": "dotted",
+     "to": [
+      "3",
+      "3"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "4",
+      "2"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "3",
+      "3"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "0.5",
+      "-1"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "-1",
+      "0.5"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "-0.25",
+      "-0.25"
+     ],
+     "color": 4,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "0",
+      "6"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "0",
+      "-0.5"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "4",
+      "2"
+     ],
+     "offset": [
+      -12,
+      -18
+     ],
+     "text": "$A(4,2)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "3",
+      "3"
+     ],
+     "offset": [
+      -22,
+      14
+     ],
+     "text": "$P(3,3)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-1",
+      "0.5"
+     ],
+     "offset": [
+      -14,
+      14
+     ],
+     "text": "$Q(-1,\\frac{1}{2})$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0.5",
+      "-1"
+     ],
+     "offset": [
+      8,
+      -12
+     ],
+     "text": "$B(\\frac{1}{2},-1)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0",
+      "3.2"
+     ],
+     "color": 3,
+     "offset": [
+      -32,
+      0
+     ],
+     "text": "② $\\frac{13}{2}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1.4",
+      "1.72"
+     ],
+     "color": 0,
+     "offset": [
+      0,
+      0
+     ],
+     "text": "③ $APQB$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2.2",
+      "1.7"
+     ],
+     "callout": true,
+     "color": 2,
+     "offset": [
+      -44,
+      30
+     ],
+     "text": "④ $h=\\frac{13}{2\\sqrt{2}}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-0.25",
+      "-0.25"
+     ],
+     "callout": true,
+     "color": 4,
+     "offset": [
+      24,
+      42
+     ],
+     "text": "⑤ $M$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2.0",
+      "-0.25"
+     ],
+     "color": 4,
+     "offset": [
+      0,
+      -14
+     ],
+     "text": "⑥ $\\frac{13}{4}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "3.5",
+      "2.5"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      32,
+      26
+     ],
+     "text": "⑦ $\\sqrt{2}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-0.65",
+      "0.15"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      -50,
+      -10
+     ],
+     "text": "⑧ $\\frac{3}{2}\\sqrt{2}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "5.4",
+      "2.43"
+     ],
+     "color": 0,
+     "offset": [
+      -14,
+      -22
+     ],
+     "text": "$y=\\log_2 x$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "4.8",
+      "4.8"
+     ],
+     "color": 5,
+     "offset": [
+      4,
+      6
+     ],
+     "text": "$y=x$",
+     "type": "text"
+    }
+   ],
+   "equal": true,
+   "title": "확정 배치 ($a>b$)와 사다리꼴 $APQB$",
+   "xlim": [
+    "-2.6",
+    "6.2"
+   ],
+   "xticks": [
+    {
+     "at": "-1",
+     "label": "$-1$"
+    },
+    {
+     "at": "3",
+     "label": "$3$"
+    },
+    {
+     "at": "4",
+     "label": "$4$"
+    }
+   ],
+   "ylim": [
+    "-1.8",
+    "6.8"
+   ],
+   "yticks": [
+    {
+     "at": "-0.5",
+     "label": "$-\\frac{1}{2}$"
+    },
+    {
+     "at": "6",
+     "label": "$6$"
+    }
+   ]
+  }
+ ]
+}

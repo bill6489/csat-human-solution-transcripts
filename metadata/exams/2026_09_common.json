@@ -1,0 +1,90 @@
+{
+ "exam": "2026학년도 9월 모의평가 수학 공통 (대수 4점 선별)",
+ "exam_id": "2026_09",
+ "exam_type": "mock_subset",
+ "questions": [
+  {
+   "no": 10,
+   "points": 4,
+   "domain": "sequence",
+   "topic": "수열",
+   "problem": "모든 항이 양수인 등비수열 $\\{a_n\\}$의 첫째항부터 제$n$항까지의 합을 $S_n$이라 하자.\n$$a_2 = 1, \\quad \\sum_{k=1}^6 (-1)^k S_k = 21$$\n일 때, $S_2 + S_7$의 값은?",
+   "choices": [
+    "$61$",
+    "$63$",
+    "$65$",
+    "$67$",
+    "$69$"
+   ],
+   "answer": "③",
+   "format": "multiple_choice",
+   "figure": "",
+   "key_conditions": [],
+   "source_gts": "KICE_2026_09_10.json"
+  },
+  {
+   "no": 12,
+   "points": 4,
+   "domain": "exp_log",
+   "topic": "지수함수와 로그함수",
+   "problem": "상수 $a(a>1)$과 양수 $t$에 대하여 곡선 $y=a^x$과 두 직선 $x=t$, $x=2t$가 만나는 점을 각각 $\\mathrm{A}$, $\\mathrm{B}$라 하고, 점 $\\mathrm{B}$에서 $x$축에 내린 수선의 발을 $\\mathrm{C}$라 하자.\n$\\overline{\\mathrm{AB}}=\\overline{\\mathrm{AC}}$이고 삼각형 $\\mathrm{ACB}$의 넓이가 $8$일 때, $a \\times t$의 값은?",
+   "choices": [
+    "$2^{\\frac{9}{4}}$",
+    "$2^{\\frac{23}{8}}$",
+    "$2^{\\frac{7}{2}}$",
+    "$2^{\\frac{33}{8}}$",
+    "$2^{\\frac{19}{4}}$"
+   ],
+   "answer": "①",
+   "format": "multiple_choice",
+   "figure": "",
+   "key_conditions": [],
+   "source_gts": "KICE_2026_09_12.json"
+  },
+  {
+   "no": 14,
+   "points": 4,
+   "domain": "trig_graph",
+   "topic": "삼각함수의 그래프",
+   "problem": "양수 $k$에 대하여 집합 $\\left\\{ x \\;\\middle|\\; 0 \\le x < \\frac{3k\\pi}{2},\\, x \\ne \\frac{k\\pi}{2} \\right\\}$에서 정의된 함수 $f(x) = \\tan\\frac{x}{k}$가 있다. 점 $\\mathrm{P}(0, p)\\,(p > 0)$을 지나며 $x$축에 평행한 직선이 함수 $y=f(x)$의 그래프와 만나는 두 점을 $\\mathrm{A}$, $\\mathrm{B}\\,(\\overline{\\mathrm{PA}} < \\overline{\\mathrm{PB}})$라 하고, 직선 $y=-p$가 함수 $y=f(x)$의 그래프와 만나는 점을 $\\mathrm{C}$라 하자. $\\overline{\\mathrm{AB}} = 3\\overline{\\mathrm{PA}}$이고 삼각형 $\\mathrm{OCB}$의 넓이가 $\\frac{5\\pi}{3}$일 때, $k+p$의 값은? (단, $\\mathrm{O}$는 원점이다.)",
+   "choices": [
+    "$\\frac{4\\sqrt{3}}{3}$",
+    "$\\frac{13\\sqrt{3}}{9}$",
+    "$\\frac{14\\sqrt{3}}{9}$",
+    "$\\frac{5\\sqrt{3}}{3}$",
+    "$\\frac{16\\sqrt{3}}{9}$"
+   ],
+   "answer": "③",
+   "format": "multiple_choice",
+   "figure": "",
+   "key_conditions": [],
+   "source_gts": "KICE_2026_09_14.json"
+  },
+  {
+   "no": 20,
+   "points": 4,
+   "domain": "trig_geometry",
+   "topic": "삼각함수의 활용",
+   "problem": "사각형 $\\mathrm{ABCD}$가 한 원에 내접하고 $\\overline{\\mathrm{AB}}:\\overline{\\mathrm{CD}}=1:3$, $\\overline{\\mathrm{BC}}<\\overline{\\mathrm{AD}}$일 때, 직선 $\\mathrm{AB}$와 직선 $\\mathrm{CD}$가 만나는 점을 $\\mathrm{P}$라 하자.\n\n다음은 $\\overline{\\mathrm{PB}}:\\overline{\\mathrm{PC}}:\\overline{\\mathrm{BC}}=7:5:\\sqrt{14}$이고 $\\overline{\\mathrm{AD}}=4\\sqrt{13}$일 때, 삼각형 $\\mathrm{BPC}$의 외접원의 반지름의 길이를 구하는 과정이다.\n\n$\\angle\\mathrm{BPC}=\\theta$라 할 때, $\\overline{\\mathrm{PB}}:\\overline{\\mathrm{PC}}:\\overline{\\mathrm{BC}}=7:5:\\sqrt{14}$이므로 삼각형 $\\mathrm{BPC}$에서 코사인법칙에 의하여 $\\cos\\theta=\\dfrac{6}{7}$이다.\n$\\overline{\\mathrm{PB}}:\\overline{\\mathrm{PC}}=7:5$에서 $\\overline{\\mathrm{PB}}=7k$, $\\overline{\\mathrm{PC}}=5k$, $\\overline{\\mathrm{AB}}:\\overline{\\mathrm{CD}}=1:3$에서 $\\overline{\\mathrm{AB}}=l$, $\\overline{\\mathrm{CD}}=3l$이라 하자.\n원의 성질에 의하여 삼각형 $\\mathrm{BPC}$와 삼각형 $\\mathrm{DPA}$가 서로 닮음이므로 $\\overline{\\mathrm{PB}}:\\overline{\\mathrm{PC}}=\\overline{\\mathrm{PD}}:\\overline{\\mathrm{PA}}$이고, $l=\\text{(가)} \\times k$이다.\n삼각형 $\\mathrm{BPC}$와 삼각형 $\\mathrm{DPA}$의 닮음비가 $1:\\text{(나)}$이므로 $\\overline{\\mathrm{BC}}=\\dfrac{1}{\\text{(나)}} \\times \\overline{\\mathrm{AD}}$이다.\n따라서 삼각형 $\\mathrm{BPC}$의 외접원의 반지름의 길이를 $R$이라 할 때, 삼각형 $\\mathrm{BPC}$에서 사인법칙에 의하여 $R=\\text{(다)}$이다.\n\n위의 (가), (나), (다)에 알맞은 수를 각각 $p$, $q$, $r$이라 할 때, $p+q+r$의 값을 구하시오.",
+   "choices": [],
+   "answer": "12",
+   "format": "short_answer",
+   "figure": "",
+   "key_conditions": [],
+   "source_gts": "KICE_2026_09_20.json"
+  },
+  {
+   "no": 22,
+   "points": 4,
+   "domain": "exp_log",
+   "topic": "지수함수와 로그함수",
+   "problem": "곡선 $y=\\log_2 x$ 위에 서로 다른 두 점 $\\mathrm{A}$, $\\mathrm{B}$가 있다.\n점 $\\mathrm{A}$에서 직선 $y=x$에 내린 수선의 발을 $\\mathrm{P}$라 하고,\n점 $\\mathrm{B}$를 직선 $y=x$에 대하여 대칭이동한 점을 $\\mathrm{Q}$라 할 때,\n네 점 $\\mathrm{A}$, $\\mathrm{B}$, $\\mathrm{P}$, $\\mathrm{Q}$가 다음 조건을 만족시킨다.\n\n(가) $(\\text{직선 } \\mathrm{AP}\\text{의 } y\\text{절편})-(\\text{직선 } \\mathrm{BQ}\\text{의 } y\\text{절편}) = \\dfrac{13}{2}$\n(나) 직선 $\\mathrm{AB}$의 기울기는 $\\dfrac{6}{7}$이다.\n\n사각형 $\\mathrm{APQB}$의 넓이가 $\\dfrac{q}{p}$일 때, $p+q$의 값을 구하시오. (단, $p$와 $q$는 서로소인 자연수이다.)",
+   "choices": [],
+   "answer": "73",
+   "format": "short_answer",
+   "figure": "",
+   "key_conditions": [],
+   "source_gts": "KICE_2026_09_22.json"
+  }
+ ]
+}

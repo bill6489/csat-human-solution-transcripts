@@ -1,0 +1,45 @@
+{
+ "year": 2027,
+ "month": 6,
+ "exam_id": "2027_06",
+ "exam_type": "mock_subset",
+ "lecturer": "kim_donghwan",
+ "channel_name": "[Official] 수학강사 김동환",
+ "title": "[27학년도 6월 평가원] 수학 전문항 당일 해설강의 (260604 공통)",
+ "video_id": "LSuVLFVELg8",
+ "url": "https://www.youtube.com/watch?v=LSuVLFVELg8",
+ "video_duration_seconds": 3624,
+ "caption": "auto-generated",
+ "questions": {
+  "10": {
+   "video_id": "LSuVLFVELg8",
+   "raw": "raw/2027_06/LSuVLFVELg8_kim_donghwan_raw.json",
+   "start_sec": 320.9,
+   "end_sec": 399.8
+  },
+  "12": {
+   "video_id": "LSuVLFVELg8",
+   "raw": "raw/2027_06/LSuVLFVELg8_kim_donghwan_raw.json",
+   "start_sec": 491.1,
+   "end_sec": 589.2
+  },
+  "14": {
+   "video_id": "LSuVLFVELg8",
+   "raw": "raw/2027_06/LSuVLFVELg8_kim_donghwan_raw.json",
+   "start_sec": 982.6,
+   "end_sec": 1211.8
+  },
+  "20": {
+   "video_id": "LSuVLFVELg8",
+   "raw": "raw/2027_06/LSuVLFVELg8_kim_donghwan_raw.json",
+   "start_sec": 1998.6,
+   "end_sec": 2126.9
+  },
+  "22": {
+   "video_id": "LSuVLFVELg8",
+   "raw": "raw/2027_06/LSuVLFVELg8_kim_donghwan_raw.json",
+   "start_sec": 2930.7,
+   "end_sec": 3610.5
+  }
+ }
+}

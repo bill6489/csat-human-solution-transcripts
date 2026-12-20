@@ -1,0 +1,90 @@
+{
+ "exam": "2025학년도 9월 모의평가 수학 공통 (대수 4점 선별)",
+ "exam_id": "2025_09",
+ "exam_type": "mock_subset",
+ "questions": [
+  {
+   "no": 10,
+   "points": 4,
+   "domain": "trig_geometry",
+   "topic": "삼각함수의 활용",
+   "problem": "$\\angle \\mathrm{A} > \\frac{\\pi}{2}$인 삼각형 $\\mathrm{ABC}$의 꼭짓점 $\\mathrm{A}$에서 선분 $\\mathrm{BC}$에 내린 수선의 발을 $\\mathrm{H}$라 하자.\n$$\\overline{\\mathrm{AB}} : \\overline{\\mathrm{AC}} = \\sqrt{2} : 1, \\quad \\overline{\\mathrm{AH}} = 2$$\n이고, 삼각형 $\\mathrm{ABC}$의 외접원의 넓이가 $50\\pi$일 때, 선분 $\\mathrm{BH}$의 길이는?",
+   "choices": [
+    "$6$",
+    "$\\frac{25}{4}$",
+    "$\\frac{13}{2}$",
+    "$\\frac{27}{4}$",
+    "$7$"
+   ],
+   "answer": "①",
+   "format": "multiple_choice",
+   "figure": "",
+   "key_conditions": [],
+   "source_gts": "KICE_2025_09_10.json"
+  },
+  {
+   "no": 12,
+   "points": 4,
+   "domain": "sequence",
+   "topic": "수열",
+   "problem": "수열 $\\{a_n\\}$은 등차수열이고, 수열 $\\{b_n\\}$은 모든 자연수 $n$에 대하여\n$$b_n = \\sum_{k=1}^n (-1)^{k+1} a_k$$\n를 만족시킨다. $b_2 = -2$, $b_3 + b_7 = 0$일 때, 수열 $\\{b_n\\}$의 첫째항부터 제$9$항까지의 합은?",
+   "choices": [
+    "$-22$",
+    "$-20$",
+    "$-18$",
+    "$-16$",
+    "$-14$"
+   ],
+   "answer": "②",
+   "format": "multiple_choice",
+   "figure": "",
+   "key_conditions": [],
+   "source_gts": "KICE_2025_09_12.json"
+  },
+  {
+   "no": 14,
+   "points": 4,
+   "domain": "exp_log",
+   "topic": "지수함수와 로그함수",
+   "problem": "자연수 $n$에 대하여 곡선 $y=2^x$ 위의 두 점 $\\mathrm{A}_n$, $\\mathrm{B}_n$이 다음 조건을 만족시킨다.\n\n(가) 직선 $\\mathrm{A}_n\\mathrm{B}_n$의 기울기는 $3$이다.\n(나) $\\overline{\\mathrm{A}_n\\mathrm{B}_n} = n \\times \\sqrt{10}$\n\n중심이 직선 $y=x$ 위에 있고 두 점 $\\mathrm{A}_n$, $\\mathrm{B}_n$을 지나는 원이 곡선 $y=\\log_2 x$와 만나는 두 점의 $x$좌표 중 큰 값을 $x_n$이라 하자. $x_1+x_2+x_3$의 값은?",
+   "choices": [
+    "$\\frac{150}{7}$",
+    "$\\frac{155}{7}$",
+    "$\\frac{160}{7}$",
+    "$\\frac{165}{7}$",
+    "$\\frac{170}{7}$"
+   ],
+   "answer": "⑤",
+   "format": "multiple_choice",
+   "figure": "",
+   "key_conditions": [],
+   "source_gts": "KICE_2025_09_14.json"
+  },
+  {
+   "no": 20,
+   "points": 4,
+   "domain": "trig_graph",
+   "topic": "삼각함수의 그래프",
+   "problem": "닫힌구간 $[0, 2\\pi]$에서 정의된 함수\n$$\nf(x) = \\begin{cases} \\sin x - 1 & (0 \\le x < \\pi) \\\\ -\\sqrt{2}\\sin x - 1 & (\\pi \\le x \\le 2\\pi) \\end{cases}\n$$\n가 있다. $0 \\le t \\le 2\\pi$인 실수 $t$에 대하여 $x$에 대한 방정식 $f(x)=f(t)$의 서로 다른 실근의 개수가 $3$이 되도록 하는 모든 $t$의 값의 합은 $\\dfrac{q}{p}\\pi$이다. $p+q$의 값을 구하시오. (단, $p$와 $q$는 서로소인 자연수이다.)",
+   "choices": [],
+   "answer": "15",
+   "format": "short_answer",
+   "figure": "",
+   "key_conditions": [],
+   "source_gts": "KICE_2025_09_20.json"
+  },
+  {
+   "no": 22,
+   "points": 4,
+   "domain": "sequence",
+   "topic": "수열",
+   "problem": "양수 $k$에 대하여 $a_1 = k$인 수열 $\\{a_n\\}$이 다음 조건을 만족시킨다.\n\n(가) $a_2 \\times a_3 < 0$\n(나) 모든 자연수 $n$에 대하여\n$$\\left(a_{n+1} - a_n + \\frac{2}{3}k\\right)(a_{n+1} + ka_n) = 0\\text{이다.}$$\n\n$a_5 = 0$이 되도록 하는 서로 다른 모든 양수 $k$에 대하여 $k^2$의 값의 합을 구하시오.",
+   "choices": [],
+   "answer": "8",
+   "format": "short_answer",
+   "figure": "",
+   "key_conditions": [],
+   "source_gts": "KICE_2025_09_22.json"
+  }
+ ]
+}

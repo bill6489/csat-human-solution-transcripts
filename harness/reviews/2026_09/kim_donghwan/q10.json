@@ -1,0 +1,27 @@
+{
+ "final": "pass",
+ "rounds": [
+  {
+   "round": 1,
+   "by": "claude",
+   "verdict": "pass",
+   "recall": 0.888,
+   "issues": [
+    {
+     "severity": "minor",
+     "category": "stt",
+     "where": "[10:17] 문단 / 교정 메모 10:25, 10:37",
+     "problem": "The subtitles say 'a1은 r을 곱하면 … 1일 거야' and '첫째 항은 1이면서', with the value 1 appearing twice in a row. The transcript changes both to 1/r and 1/2 and treats this as an STT omission. That correction fits the instructor's final answer of 65, which requires a₁ = 1/2. Still, we can't rule out that the instructor misspoke. If so, the transcript has quietly fixed a real error.",
+     "fix": "Add one line to the [생략된 추론] block after [10:17]: '자막상 첫째항이 1로 들리나 S₂+S₇=65가 되려면 a₁=a₂/r=1/2이어야 함'. Also note in the correction memo that the source audio needs to be checked."
+    },
+    {
+     "severity": "minor",
+     "category": "fidelity",
+     "where": "[08:20] 첫 문장 / 교정 메모 08:22",
+     "problem": "The original '등비 수열에 한 문제가 나왔죠' already makes sense as 'one problem on geometric sequences.' Changing it to '등비수열의 합 문제' is a plausible reading, but it is not certain.",
+     "fix": "Keep the original wording ('등비수열에 한 문제가 나왔죠'), or mark the correction as uncertain in the memo."
+    }
+   ]
+  }
+ ]
+}

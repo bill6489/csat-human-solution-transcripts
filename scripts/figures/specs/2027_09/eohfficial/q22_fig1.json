@@ -1,0 +1,511 @@
+{
+ "title": "2027학년도 9월 모평 공통 22번 그래프 및 평행이동 구조",
+ "panels": [
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 0,
+     "domain": [
+      "-0.2",
+      "2.05"
+     ],
+     "expr": "exp(x*log(81/16)/3)",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 1,
+     "domain": [
+      "0.9",
+      "3.3"
+     ],
+     "expr": "3*log(x)/log(81/16)",
+     "style": "dashed",
+     "type": "curve"
+    },
+    {
+     "color": 1,
+     "domain": [
+      "1.4",
+      "3.3"
+     ],
+     "expr": "3*log(x-0.25)/log(81/16)-0.25",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 5,
+     "domain": [
+      "-0.2",
+      "3.1"
+     ],
+     "expr": "x",
+     "style": "dotted",
+     "type": "curve"
+    },
+    {
+     "color": 2,
+     "domain": [
+      "0",
+      "1.8"
+     ],
+     "expr": "2*x**2 - 3.5*x + 3",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 3,
+     "domain": [
+      "0.95",
+      "2.9"
+     ],
+     "expr": "2*x**2 - 7.5*x + 7.5",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 4,
+     "filled": false,
+     "points": [
+      [
+       "1.5",
+       "2.25"
+      ],
+      [
+       "0.75",
+       "1.5"
+      ],
+      [
+       "1.75",
+       "0.5"
+      ],
+      [
+       "2.5",
+       "1.25"
+      ]
+     ],
+     "style": "solid",
+     "type": "polygon"
+    },
+    {
+     "at": [
+      "1.5",
+      "2.25"
+     ],
+     "color": 4,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "0.75",
+      "1.5"
+     ],
+     "color": 4,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "1.75",
+      "0.5"
+     ],
+     "color": 4,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2.5",
+      "1.25"
+     ],
+     "color": 4,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "1.5",
+      "2.25"
+     ],
+     "color": 4,
+     "offset": [
+      -20,
+      10
+     ],
+     "text": "① $A$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0.75",
+      "1.5"
+     ],
+     "color": 4,
+     "offset": [
+      -26,
+      2
+     ],
+     "text": "② $B$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1.75",
+      "0.5"
+     ],
+     "color": 4,
+     "offset": [
+      -6,
+      -18
+     ],
+     "text": "$C$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2.5",
+      "1.25"
+     ],
+     "color": 4,
+     "offset": [
+      12,
+      -10
+     ],
+     "text": "$D$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1.625",
+      "1.375"
+     ],
+     "color": 4,
+     "offset": [
+      0,
+      0
+     ],
+     "text": "⑤",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1.95",
+      "2.85"
+     ],
+     "color": 0,
+     "offset": [
+      6,
+      0
+     ],
+     "text": "$y=a^x$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2.95",
+      "2.95"
+     ],
+     "color": 5,
+     "offset": [
+      8,
+      4
+     ],
+     "text": "$y=x$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "3.1",
+      "2.09"
+     ],
+     "color": 1,
+     "offset": [
+      8,
+      4
+     ],
+     "text": "$y=\\log_a x$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2.95",
+      "1.58"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      8,
+      -48
+     ],
+     "text": "$y=\\log_a(x-\\frac{1}{4})-\\frac{1}{4}$",
+     "type": "text"
+    }
+   ],
+   "equal": true,
+   "title": "두 곡선 쌍과 직사각형 ABCD",
+   "xlim": [
+    "-0.2",
+    "3.8"
+   ],
+   "ylim": [
+    "-0.3",
+    "3.2"
+   ]
+  },
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 0,
+     "domain": [
+      "1.2",
+      "1.8"
+     ],
+     "expr": "exp(x*log(81/16)/3)",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 1,
+     "domain": [
+      "1.65",
+      "2.8"
+     ],
+     "expr": "3*log(x)/log(81/16)",
+     "style": "dashed",
+     "type": "curve"
+    },
+    {
+     "color": 1,
+     "domain": [
+      "1.9",
+      "2.8"
+     ],
+     "expr": "3*log(x-0.25)/log(81/16)-0.25",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 5,
+     "domain": [
+      "1.2",
+      "2.5"
+     ],
+     "expr": "x",
+     "style": "dotted",
+     "type": "curve"
+    },
+    {
+     "arrow": true,
+     "color": 2,
+     "from": [
+      "1.5",
+      "2.25"
+     ],
+     "style": "solid",
+     "to": [
+      "2.25",
+      "1.5"
+     ],
+     "type": "segment"
+    },
+    {
+     "arrow": true,
+     "color": 3,
+     "from": [
+      "2.25",
+      "1.5"
+     ],
+     "style": "solid",
+     "to": [
+      "2.5",
+      "1.25"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 2,
+     "from": [
+      "1.5",
+      "2.25"
+     ],
+     "style": "dotted",
+     "to": [
+      "1.5",
+      "1.5"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 2,
+     "from": [
+      "1.5",
+      "1.5"
+     ],
+     "style": "dotted",
+     "to": [
+      "2.25",
+      "1.5"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 3,
+     "from": [
+      "2.25",
+      "1.5"
+     ],
+     "style": "dotted",
+     "to": [
+      "2.25",
+      "1.25"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 3,
+     "from": [
+      "2.25",
+      "1.25"
+     ],
+     "style": "dotted",
+     "to": [
+      "2.5",
+      "1.25"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "1.5",
+      "2.25"
+     ],
+     "color": 4,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2.25",
+      "1.5"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2.5",
+      "1.25"
+     ],
+     "color": 4,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "1.5",
+      "2.25"
+     ],
+     "color": 4,
+     "offset": [
+      -8,
+      12
+     ],
+     "text": "$A(\\alpha, \\beta)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2.25",
+      "1.5"
+     ],
+     "color": 1,
+     "offset": [
+      8,
+      10
+     ],
+     "text": "③ $(\\beta, \\alpha)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2.5",
+      "1.25"
+     ],
+     "color": 4,
+     "offset": [
+      10,
+      -4
+     ],
+     "text": "$D$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1.875",
+      "1.5"
+     ],
+     "color": 2,
+     "offset": [
+      0,
+      -15
+     ],
+     "text": "⑥ $+\\frac{3}{4}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1.5",
+      "1.875"
+     ],
+     "color": 2,
+     "offset": [
+      -26,
+      0
+     ],
+     "text": "$-\\frac{3}{4}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2.375",
+      "1.25"
+     ],
+     "color": 3,
+     "offset": [
+      2,
+      -16
+     ],
+     "text": "④ $+\\frac{1}{4}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2.25",
+      "1.375"
+     ],
+     "color": 3,
+     "offset": [
+      -24,
+      -2
+     ],
+     "text": "$-\\frac{1}{4}$",
+     "type": "text"
+    }
+   ],
+   "equal": true,
+   "title": "A → (β, α) → D 평행이동 구조",
+   "xlim": [
+    "1.2",
+    "2.85"
+   ],
+   "ylim": [
+    "0.9",
+    "2.55"
+   ]
+  }
+ ]
+}

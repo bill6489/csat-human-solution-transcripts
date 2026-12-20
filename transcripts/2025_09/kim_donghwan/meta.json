@@ -1,0 +1,45 @@
+{
+ "year": 2025,
+ "month": 9,
+ "exam_id": "2025_09",
+ "exam_type": "mock_subset",
+ "lecturer": "kim_donghwan",
+ "channel_name": "이투스 채널",
+ "title": "[이투스 수학영역 김동환선생님] 2025학년도 3학년 9월 공통(객관식) 해설강의",
+ "video_id": "5JIjXHP7Tks",
+ "url": "https://www.youtube.com/watch?v=5JIjXHP7Tks",
+ "video_duration_seconds": 1492,
+ "caption": "auto-generated",
+ "questions": {
+  "10": {
+   "video_id": "5JIjXHP7Tks",
+   "raw": "raw/2025_09/5JIjXHP7Tks_kim_donghwan_obj_raw.json",
+   "start_sec": 380.9,
+   "end_sec": 492.3
+  },
+  "12": {
+   "video_id": "5JIjXHP7Tks",
+   "raw": "raw/2025_09/5JIjXHP7Tks_kim_donghwan_obj_raw.json",
+   "start_sec": 594.7,
+   "end_sec": 812.3
+  },
+  "14": {
+   "video_id": "5JIjXHP7Tks",
+   "raw": "raw/2025_09/5JIjXHP7Tks_kim_donghwan_obj_raw.json",
+   "start_sec": 1005.2,
+   "end_sec": 1330.8
+  },
+  "20": {
+   "video_id": "_YWbOk9N_SA",
+   "raw": "raw/2025_09/_YWbOk9N_SA_kim_donghwan_subj_raw.json",
+   "start_sec": 191.0,
+   "end_sec": 330.5
+  },
+  "22": {
+   "video_id": "_YWbOk9N_SA",
+   "raw": "raw/2025_09/_YWbOk9N_SA_kim_donghwan_subj_raw.json",
+   "start_sec": 890.3,
+   "end_sec": 1211.6
+  }
+ }
+}

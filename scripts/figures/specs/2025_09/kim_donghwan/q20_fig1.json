@@ -1,0 +1,262 @@
+{
+ "title": "함수 $f(x)$의 그래프와 $f(x)=f(t)$의 실근 개수 분석",
+ "panels": [
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 0,
+     "domain": [
+      "0",
+      "pi"
+     ],
+     "expr": "sin(x)-1",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "pi",
+      "2*pi"
+     ],
+     "expr": "-sqrt(2)*sin(x)-1",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 2,
+     "from": [
+      "-0.25",
+      "-1"
+     ],
+     "style": "dashed",
+     "to": [
+      "2*pi+0.4",
+      "-1"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 1,
+     "from": [
+      "-0.25",
+      "0"
+     ],
+     "style": "dashed",
+     "to": [
+      "2*pi+0.4",
+      "0"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 3,
+     "from": [
+      "3*pi/2",
+      "-1.25"
+     ],
+     "style": "dotted",
+     "to": [
+      "3*pi/2",
+      "sqrt(2)-1+0.15"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "0",
+      "-1"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "pi",
+      "-1"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2*pi",
+      "-1"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "pi/2",
+      "0"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "5*pi/4",
+      "0"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "7*pi/4",
+      "0"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "3*pi/2",
+      "sqrt(2)-1"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "pi/2",
+      "0"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      0,
+      16
+     ],
+     "text": "① $(\\frac{\\pi}{2}, 0)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "3*pi/2",
+      "sqrt(2)-1"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      -12,
+      14
+     ],
+     "text": "② $(\\frac{3\\pi}{2}, \\sqrt{2}-1)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "pi",
+      "-1"
+     ],
+     "callout": true,
+     "color": 2,
+     "offset": [
+      0,
+      -22
+     ],
+     "text": "③ $y=-1$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0.45",
+      "0"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      0,
+      14
+     ],
+     "text": "④ $y=0$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "7*pi/4",
+      "0"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      16,
+      12
+     ],
+     "text": "⑤ $x=\\frac{5\\pi}{4}, \\frac{7\\pi}{4}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "3*pi/2",
+      "-0.65"
+     ],
+     "callout": false,
+     "color": 3,
+     "offset": [
+      8,
+      0
+     ],
+     "text": "⑥ $x=\\frac{3\\pi}{2}$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "$y=f(x)$와 교점이 $3$개인 상수함수 $y=f(t)$",
+   "xlim": [
+    "-0.4",
+    "2*pi+0.75"
+   ],
+   "xticks": [
+    {
+     "at": "0",
+     "label": "$0$"
+    },
+    {
+     "at": "pi/2",
+     "label": "$\\frac{\\pi}{2}$"
+    },
+    {
+     "at": "pi",
+     "label": "$\\pi$"
+    },
+    {
+     "at": "3*pi/2",
+     "label": "$\\frac{3\\pi}{2}$"
+    },
+    {
+     "at": "2*pi",
+     "label": "$2\\pi$"
+    }
+   ],
+   "ylim": [
+    "-1.45",
+    "0.82"
+   ],
+   "yticks": [
+    {
+     "at": "-1",
+     "label": "$-1$"
+    },
+    {
+     "at": "0",
+     "label": "$0$"
+    },
+    {
+     "at": "sqrt(2)-1",
+     "label": "$\\sqrt{2}-1$"
+    }
+   ]
+  }
+ ]
+}

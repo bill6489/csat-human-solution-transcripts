@@ -1,0 +1,393 @@
+{
+ "title": "곡선 y=2^x, y=log_2 x와 원의 y=x 대칭 관계",
+ "panels": [
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 0,
+     "domain": [
+      "-0.8",
+      "2.85"
+     ],
+     "expr": "2**x",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 1,
+     "domain": [
+      "0.57",
+      "7.2"
+     ],
+     "expr": "log2(x)",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 5,
+     "domain": [
+      "-0.6",
+      "7.0"
+     ],
+     "expr": "x",
+     "style": "dashed",
+     "type": "curve"
+    },
+    {
+     "center": [
+      "3.5+log2(3)/4",
+      "3.5+log2(3)/4"
+     ],
+     "color": 2,
+     "r": "sqrt((3.5-3*log2(3)/4)**2+(0.5+log2(3)/4)**2)",
+     "style": "solid",
+     "type": "circle"
+    },
+    {
+     "at": [
+      "3.5+log2(3)/4",
+      "3.5+log2(3)/4"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "color": 3,
+     "from": [
+      "log2(3)",
+      "3"
+     ],
+     "style": "solid",
+     "to": [
+      "log2(3)+1",
+      "6"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 3,
+     "from": [
+      "3",
+      "log2(3)"
+     ],
+     "style": "dashed",
+     "to": [
+      "6",
+      "log2(3)+1"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 4,
+     "from": [
+      "log2(3)",
+      "3"
+     ],
+     "style": "dashed",
+     "to": [
+      "log2(3)+1",
+      "3"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 4,
+     "from": [
+      "log2(3)+1",
+      "3"
+     ],
+     "style": "dashed",
+     "to": [
+      "log2(3)+1",
+      "6"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 5,
+     "from": [
+      "log2(3)",
+      "3"
+     ],
+     "style": "dotted",
+     "to": [
+      "log2(3)",
+      "0"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 5,
+     "from": [
+      "log2(3)+1",
+      "3"
+     ],
+     "style": "dotted",
+     "to": [
+      "log2(3)+1",
+      "0"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 5,
+     "from": [
+      "log2(3)+1",
+      "6"
+     ],
+     "style": "dotted",
+     "to": [
+      "0",
+      "6"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 5,
+     "from": [
+      "6",
+      "log2(3)+1"
+     ],
+     "style": "dotted",
+     "to": [
+      "6",
+      "0"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "log2(3)",
+      "3"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "log2(3)+1",
+      "6"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "3",
+      "log2(3)"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "6",
+      "log2(3)+1"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2.8",
+      "6.96"
+     ],
+     "color": 0,
+     "offset": [
+      10,
+      0
+     ],
+     "text": "$y=2^x$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "6.7",
+      "log2(6.7)"
+     ],
+     "color": 1,
+     "offset": [
+      0,
+      -18
+     ],
+     "text": "② $y=\\log_2 x$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "6.5",
+      "6.5"
+     ],
+     "color": 5,
+     "offset": [
+      6,
+      4
+     ],
+     "text": "$y=x$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "log2(3)+0.5",
+      "3"
+     ],
+     "color": 4,
+     "offset": [
+      0,
+      -12
+     ],
+     "text": "$n$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "log2(3)+1",
+      "4.5"
+     ],
+     "color": 4,
+     "offset": [
+      10,
+      0
+     ],
+     "text": "$3n$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "log2(3)+0.67",
+      "3.7"
+     ],
+     "color": 4,
+     "offset": [
+      0,
+      0
+     ],
+     "text": "①",
+     "type": "text"
+    },
+    {
+     "at": [
+      "log2(3)",
+      "3"
+     ],
+     "color": 0,
+     "offset": [
+      -26,
+      6
+     ],
+     "text": "$\\mathrm{A}_n$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "log2(3)+1",
+      "6"
+     ],
+     "color": 0,
+     "offset": [
+      -36,
+      10
+     ],
+     "text": "⑥ $\\mathrm{B}_n$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0",
+      "6"
+     ],
+     "color": 0,
+     "offset": [
+      -18,
+      0
+     ],
+     "text": "$x_n$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "3",
+      "log2(3)"
+     ],
+     "color": 1,
+     "offset": [
+      -14,
+      -18
+     ],
+     "text": "③ $\\mathrm{A}_n'$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "6",
+      "log2(3)+1"
+     ],
+     "color": 1,
+     "offset": [
+      8,
+      12
+     ],
+     "text": "④ $\\mathrm{B}_n'$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "6",
+      "0"
+     ],
+     "color": 1,
+     "offset": [
+      0,
+      -16
+     ],
+     "text": "⑤ $x_n$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "log2(3)",
+      "0"
+     ],
+     "color": 5,
+     "offset": [
+      -8,
+      -16
+     ],
+     "text": "⑦ $\\alpha$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "log2(3)+1",
+      "0"
+     ],
+     "color": 5,
+     "offset": [
+      14,
+      -16
+     ],
+     "text": "⑧ $\\alpha+n$",
+     "type": "text"
+    }
+   ],
+   "equal": true,
+   "title": "역함수 대칭과 직각삼각형 해석 (n=1 기준 개형)",
+   "xlim": [
+    "-0.8",
+    "7.4"
+   ],
+   "xticks": [],
+   "ylim": [
+    "-0.8",
+    "7.4"
+   ],
+   "yticks": []
+  }
+ ]
+}

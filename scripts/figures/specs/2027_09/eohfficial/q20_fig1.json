@@ -1,0 +1,601 @@
+{
+ "title": "2027학년도 9월 모의평가 공통 20번 풀이 그래프",
+ "panels": [
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 0,
+     "domain": [
+      "0",
+      "2*pi"
+     ],
+     "expr": "sin(x)",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 1,
+     "domain": [
+      "0",
+      "2*pi"
+     ],
+     "expr": "tan(7*pi/10)*cos(x)",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "at": "pi/2",
+     "color": 5,
+     "style": "dotted",
+     "type": "vline"
+    },
+    {
+     "at": "pi",
+     "color": 5,
+     "style": "dotted",
+     "type": "vline"
+    },
+    {
+     "at": "3*pi/2",
+     "color": 5,
+     "style": "dotted",
+     "type": "vline"
+    },
+    {
+     "at": "sin(7*pi/10)",
+     "color": 2,
+     "style": "dashed",
+     "type": "hline"
+    },
+    {
+     "at": "-sin(7*pi/10)",
+     "color": 3,
+     "style": "dashed",
+     "type": "hline"
+    },
+    {
+     "color": 2,
+     "from": [
+      "7*pi/10",
+      "sin(7*pi/10)"
+     ],
+     "style": "dashed",
+     "to": [
+      "7*pi/10",
+      "0"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 4,
+     "from": [
+      "3*pi/10",
+      "sin(7*pi/10)"
+     ],
+     "style": "dashed",
+     "to": [
+      "3*pi/10",
+      "-sin(7*pi/10)"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "7*pi/10",
+      "sin(7*pi/10)"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "3*pi/10",
+      "sin(7*pi/10)"
+     ],
+     "color": 4,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "17*pi/10",
+      "-sin(7*pi/10)"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "13*pi/10",
+      "sin(7*pi/10)"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "3*pi/10",
+      "-sin(7*pi/10)"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "pi/2",
+      "0"
+     ],
+     "color": 5,
+     "filled": false,
+     "type": "point"
+    },
+    {
+     "at": [
+      "pi",
+      "0"
+     ],
+     "color": 5,
+     "filled": false,
+     "type": "point"
+    },
+    {
+     "at": [
+      "7*pi/10",
+      "sin(7*pi/10)"
+     ],
+     "offset": [
+      8,
+      10
+     ],
+     "text": "$\\mathrm{A}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "17*pi/10",
+      "-sin(7*pi/10)"
+     ],
+     "offset": [
+      8,
+      -12
+     ],
+     "text": "$\\mathrm{B}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "13*pi/10",
+      "sin(7*pi/10)"
+     ],
+     "offset": [
+      8,
+      8
+     ],
+     "text": "$\\mathrm{C}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "3*pi/10",
+      "-sin(7*pi/10)"
+     ],
+     "offset": [
+      8,
+      -12
+     ],
+     "text": "$\\mathrm{D}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "7*pi/10",
+      "0"
+     ],
+     "offset": [
+      6,
+      -14
+     ],
+     "text": "① $a$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "17*pi/10",
+      "sin(7*pi/10)"
+     ],
+     "offset": [
+      0,
+      8
+     ],
+     "text": "② $y=\\sin a$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "11.5*pi/10",
+      "-sin(7*pi/10)"
+     ],
+     "offset": [
+      0,
+      -14
+     ],
+     "text": "③ $y=-\\sin a$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "3*pi/10",
+      "sin(7*pi/10)"
+     ],
+     "callout": true,
+     "offset": [
+      -16,
+      22
+     ],
+     "text": "④ $(\\pi-a, \\sin a)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "3*pi/10",
+      "-0.15"
+     ],
+     "callout": true,
+     "offset": [
+      -48,
+      -2
+     ],
+     "text": "⑤ $x=\\pi-a$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "4.5",
+      "sin(4.5)"
+     ],
+     "offset": [
+      -10,
+      -14
+     ],
+     "text": "$y=f(x)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "pi",
+      "-tan(7*pi/10)"
+     ],
+     "offset": [
+      0,
+      10
+     ],
+     "text": "$y=g(x)$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "대칭성을 이용한 점 A, B, D의 좌표",
+   "xlim": [
+    "-0.4",
+    "2*pi+0.5"
+   ],
+   "xticks": [
+    {
+     "at": "pi/2",
+     "label": "$\\frac{\\pi}{2}$"
+    },
+    {
+     "at": "pi",
+     "label": "$\\pi$"
+    },
+    {
+     "at": "3*pi/2",
+     "label": "$\\frac{3}{2}\\pi$"
+    },
+    {
+     "at": "2*pi",
+     "label": "$2\\pi$"
+    }
+   ],
+   "ylim": [
+    "-1.75",
+    "1.75"
+   ],
+   "yticks": [
+    {
+     "at": "sin(7*pi/10)",
+     "label": "$\\sin a$"
+    },
+    {
+     "at": "-sin(7*pi/10)",
+     "label": "$-\\sin a$"
+    }
+   ]
+  },
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 0,
+     "domain": [
+      "0",
+      "2*pi"
+     ],
+     "expr": "sin(x)",
+     "style": "dashed",
+     "type": "curve"
+    },
+    {
+     "color": 1,
+     "domain": [
+      "0",
+      "2*pi"
+     ],
+     "expr": "tan(7*pi/10)*cos(x)",
+     "style": "dashed",
+     "type": "curve"
+    },
+    {
+     "color": 2,
+     "filled": true,
+     "points": [
+      [
+       "13*pi/10",
+       "sin(7*pi/10)"
+      ],
+      [
+       "3*pi/10",
+       "-sin(7*pi/10)"
+      ],
+      [
+       "17*pi/10",
+       "-sin(7*pi/10)"
+      ]
+     ],
+     "style": "solid",
+     "type": "polygon"
+    },
+    {
+     "color": 3,
+     "filled": true,
+     "points": [
+      [
+       "7*pi/10",
+       "sin(7*pi/10)"
+      ],
+      [
+       "0",
+       "0"
+      ],
+      [
+       "3*pi/10",
+       "-sin(7*pi/10)"
+      ]
+     ],
+     "style": "solid",
+     "type": "polygon"
+    },
+    {
+     "color": 4,
+     "from": [
+      "0",
+      "0"
+     ],
+     "style": "solid",
+     "to": [
+      "pi/2",
+      "0"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "0",
+      "0"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "pi/2",
+      "0"
+     ],
+     "color": 4,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "7*pi/10",
+      "sin(7*pi/10)"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "17*pi/10",
+      "-sin(7*pi/10)"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "13*pi/10",
+      "sin(7*pi/10)"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "3*pi/10",
+      "-sin(7*pi/10)"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "0",
+      "0"
+     ],
+     "offset": [
+      -12,
+      8
+     ],
+     "text": "$\\mathrm{O}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "7*pi/10",
+      "sin(7*pi/10)"
+     ],
+     "offset": [
+      6,
+      10
+     ],
+     "text": "$\\mathrm{A}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "17*pi/10",
+      "-sin(7*pi/10)"
+     ],
+     "offset": [
+      8,
+      -12
+     ],
+     "text": "$\\mathrm{B}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "13*pi/10",
+      "sin(7*pi/10)"
+     ],
+     "offset": [
+      8,
+      8
+     ],
+     "text": "$\\mathrm{C}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "3*pi/10",
+      "-sin(7*pi/10)"
+     ],
+     "offset": [
+      -12,
+      -14
+     ],
+     "text": "$\\mathrm{D}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "11.5*pi/10",
+      "-0.25"
+     ],
+     "offset": [
+      0,
+      0
+     ],
+     "text": "⑥ $\\triangle\\mathrm{CDB}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1.1",
+      "0.35"
+     ],
+     "callout": true,
+     "offset": [
+      -36,
+      34
+     ],
+     "text": "⑦ $\\triangle\\mathrm{AOD}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "pi/4",
+      "0"
+     ],
+     "callout": true,
+     "offset": [
+      -32,
+      -42
+     ],
+     "text": "⑧ 밑변 $\\frac{\\pi}{2}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "pi",
+      "-sin(7*pi/10)"
+     ],
+     "offset": [
+      0,
+      -14
+     ],
+     "text": "$\\overline{\\mathrm{DB}}=2a$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "삼각형 CDB와 삼각형 AOD의 넓이 비교",
+   "xlim": [
+    "-0.4",
+    "2*pi+0.5"
+   ],
+   "xticks": [
+    {
+     "at": "pi/2",
+     "label": "$\\frac{\\pi}{2}$"
+    },
+    {
+     "at": "pi",
+     "label": "$\\pi$"
+    },
+    {
+     "at": "3*pi/2",
+     "label": "$\\frac{3}{2}\\pi$"
+    },
+    {
+     "at": "2*pi",
+     "label": "$2\\pi$"
+    }
+   ],
+   "ylim": [
+    "-1.75",
+    "1.75"
+   ],
+   "yticks": [
+    {
+     "at": "sin(7*pi/10)",
+     "label": "$\\sin a$"
+    },
+    {
+     "at": "-sin(7*pi/10)",
+     "label": "$-\\sin a$"
+    }
+   ]
+  }
+ ]
+}

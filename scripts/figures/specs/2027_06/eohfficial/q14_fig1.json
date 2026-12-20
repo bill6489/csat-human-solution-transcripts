@@ -1,0 +1,431 @@
+{
+ "title": "$y=\\cos(b\\pi x)$와 두 상수함수의 교점 분석",
+ "panels": [
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 0,
+     "domain": [
+      "0",
+      "2/5"
+     ],
+     "expr": "cos(5*pi*x)",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "at": "1/2",
+     "color": 1,
+     "style": "solid",
+     "type": "hline"
+    },
+    {
+     "at": [
+      "1/15",
+      "1/2"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "1/3",
+      "1/2"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "1/15",
+      "1/2"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      22,
+      14
+     ],
+     "text": "① $y=\\frac{1}{2}$ (2개)",
+     "type": "text"
+    },
+    {
+     "at": "-sqrt(2)/2",
+     "color": 2,
+     "style": "dashed",
+     "type": "hline"
+    },
+    {
+     "at": [
+      "3/20",
+      "-sqrt(2)/2"
+     ],
+     "color": 2,
+     "filled": false,
+     "type": "point"
+    },
+    {
+     "at": [
+      "1/4",
+      "-sqrt(2)/2"
+     ],
+     "color": 2,
+     "filled": false,
+     "type": "point"
+    },
+    {
+     "at": [
+      "1/4",
+      "-sqrt(2)/2"
+     ],
+     "callout": true,
+     "color": 2,
+     "offset": [
+      16,
+      12
+     ],
+     "text": "② $-1<k<-\\frac{1}{2}$ (2개)",
+     "type": "text"
+    },
+    {
+     "at": "1",
+     "color": 3,
+     "style": "dotted",
+     "type": "hline"
+    },
+    {
+     "at": [
+      "1/5",
+      "1"
+     ],
+     "callout": false,
+     "color": 3,
+     "offset": [
+      -42,
+      10
+     ],
+     "text": "③ $y=1$ (불가능)",
+     "type": "text"
+    },
+    {
+     "at": "-1",
+     "color": 4,
+     "style": "solid",
+     "type": "hline"
+    },
+    {
+     "at": [
+      "1/5",
+      "-1"
+     ],
+     "color": 4,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "1/5",
+      "-1"
+     ],
+     "callout": true,
+     "color": 4,
+     "offset": [
+      18,
+      -18
+     ],
+     "text": "④ $y=-1$ 접함 (1개)",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "한 주기 $[0, \\frac{2}{b}]$에서의 교점 분석 ($b=5$)",
+   "xlim": [
+    "-0.05",
+    "0.46"
+   ],
+   "xticks": [
+    {
+     "at": "0",
+     "label": "$0$"
+    },
+    {
+     "at": "1/5",
+     "label": "$\\frac{1}{b}$"
+    },
+    {
+     "at": "2/5",
+     "label": "$\\frac{2}{b}$"
+    }
+   ],
+   "ylim": [
+    "-1.35",
+    "1.35"
+   ],
+   "yticks": [
+    {
+     "at": "-1",
+     "label": "$-1$"
+    },
+    {
+     "at": "0",
+     "label": "$0$"
+    },
+    {
+     "at": "1/2",
+     "label": "$\\frac{1}{2}$"
+    },
+    {
+     "at": "1",
+     "label": "$1$"
+    }
+   ]
+  },
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 0,
+     "domain": [
+      "0",
+      "2"
+     ],
+     "expr": "cos(5*pi*x)",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "at": "1/2",
+     "color": 1,
+     "style": "dashed",
+     "type": "hline"
+    },
+    {
+     "at": "-1",
+     "color": 4,
+     "style": "solid",
+     "type": "hline"
+    },
+    {
+     "at": [
+      "1/15",
+      "1/2"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "1/3",
+      "1/2"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "7/15",
+      "1/2"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "11/15",
+      "1/2"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "13/15",
+      "1/2"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "17/15",
+      "1/2"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "19/15",
+      "1/2"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "23/15",
+      "1/2"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "5/3",
+      "1/2"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "29/15",
+      "1/2"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "1/5",
+      "-1"
+     ],
+     "color": 4,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "3/5",
+      "-1"
+     ],
+     "color": 4,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "1",
+      "-1"
+     ],
+     "color": 4,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "7/5",
+      "-1"
+     ],
+     "color": 4,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "9/5",
+      "-1"
+     ],
+     "color": 4,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "1",
+      "1.22"
+     ],
+     "callout": false,
+     "color": 0,
+     "offset": [
+      -58,
+      0
+     ],
+     "text": "⑤ 5주기 × 3개 = 15개",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1",
+      "-1.22"
+     ],
+     "callout": false,
+     "color": 4,
+     "offset": [
+      -38,
+      0
+     ],
+     "text": "$y=-1$ (5개)",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "구간 $[0, 2]$ 전체 ($b=5, a=2$, 총 15개)",
+   "xlim": [
+    "-0.1",
+    "2.1"
+   ],
+   "xticks": [
+    {
+     "at": "0",
+     "label": "$0$"
+    },
+    {
+     "at": "2/5",
+     "label": "$\\frac{2}{5}$"
+    },
+    {
+     "at": "4/5",
+     "label": "$\\frac{4}{5}$"
+    },
+    {
+     "at": "6/5",
+     "label": "$\\frac{6}{5}$"
+    },
+    {
+     "at": "8/5",
+     "label": "$\\frac{8}{5}$"
+    },
+    {
+     "at": "2",
+     "label": "$2$"
+    }
+   ],
+   "ylim": [
+    "-1.35",
+    "1.42"
+   ],
+   "yticks": [
+    {
+     "at": "-1",
+     "label": "$-1$"
+    },
+    {
+     "at": "0",
+     "label": "$0$"
+    },
+    {
+     "at": "1/2",
+     "label": "$\\frac{1}{2}$"
+    },
+    {
+     "at": "1",
+     "label": "$1$"
+    }
+   ]
+  }
+ ]
+}

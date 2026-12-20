@@ -1,0 +1,411 @@
+{
+ "title": "2026학년도 9월 모의평가 공통 14번 그래프 및 삼각형 분할",
+ "panels": [
+  {
+   "axes": true,
+   "elements": [
+    {
+     "at": "5*sqrt(3)*pi/18",
+     "color": 5,
+     "style": "dashed",
+     "type": "vline"
+    },
+    {
+     "at": "5*sqrt(3)*pi/6",
+     "color": 5,
+     "style": "dashed",
+     "type": "vline"
+    },
+    {
+     "at": "sqrt(3)",
+     "color": 1,
+     "style": "dashed",
+     "type": "hline"
+    },
+    {
+     "at": "-sqrt(3)",
+     "color": 1,
+     "style": "dashed",
+     "type": "hline"
+    },
+    {
+     "color": 2,
+     "filled": true,
+     "points": [
+      [
+       "0",
+       "0"
+      ],
+      [
+       "5*sqrt(3)*pi/9",
+       "0"
+      ],
+      [
+       "20*sqrt(3)*pi/27",
+       "sqrt(3)"
+      ]
+     ],
+     "type": "polygon"
+    },
+    {
+     "color": 3,
+     "filled": true,
+     "points": [
+      [
+       "0",
+       "0"
+      ],
+      [
+       "5*sqrt(3)*pi/9",
+       "0"
+      ],
+      [
+       "10*sqrt(3)*pi/27",
+       "-sqrt(3)"
+      ]
+     ],
+     "type": "polygon"
+    },
+    {
+     "color": 2,
+     "from": [
+      "0",
+      "0"
+     ],
+     "style": "solid",
+     "to": [
+      "20*sqrt(3)*pi/27",
+      "sqrt(3)"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 2,
+     "from": [
+      "0",
+      "0"
+     ],
+     "style": "solid",
+     "to": [
+      "10*sqrt(3)*pi/27",
+      "-sqrt(3)"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 2,
+     "from": [
+      "10*sqrt(3)*pi/27",
+      "-sqrt(3)"
+     ],
+     "style": "solid",
+     "to": [
+      "20*sqrt(3)*pi/27",
+      "sqrt(3)"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "0",
+      "5*sqrt(3)*pi/18 - 0.22"
+     ],
+     "expr": "tan(9*x/(5*sqrt(3)))",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 0,
+     "domain": [
+      "5*sqrt(3)*pi/18 + 0.22",
+      "5*sqrt(3)*pi/6 - 0.22"
+     ],
+     "expr": "tan(9*x/(5*sqrt(3)))",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 4,
+     "from": [
+      "0",
+      "sqrt(3)"
+     ],
+     "style": "solid",
+     "to": [
+      "5*sqrt(3)*pi/27",
+      "sqrt(3)"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 1,
+     "from": [
+      "5*sqrt(3)*pi/27",
+      "sqrt(3)"
+     ],
+     "style": "solid",
+     "to": [
+      "20*sqrt(3)*pi/27",
+      "sqrt(3)"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "0",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "0",
+      "sqrt(3)"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "5*sqrt(3)*pi/27",
+      "sqrt(3)"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "20*sqrt(3)*pi/27",
+      "sqrt(3)"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "10*sqrt(3)*pi/27",
+      "-sqrt(3)"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "5*sqrt(3)*pi/9",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2.35",
+      "0.65"
+     ],
+     "color": 2,
+     "offset": [
+      0,
+      0
+     ],
+     "text": "① ★",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1.85",
+      "-0.65"
+     ],
+     "color": 3,
+     "offset": [
+      0,
+      0
+     ],
+     "text": "② ★",
+     "type": "text"
+    },
+    {
+     "at": [
+      "5*sqrt(3)*pi/54",
+      "sqrt(3)"
+     ],
+     "color": 4,
+     "offset": [
+      0,
+      12
+     ],
+     "text": "③ $a$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "25*sqrt(3)*pi/54",
+      "sqrt(3)"
+     ],
+     "color": 1,
+     "offset": [
+      0,
+      12
+     ],
+     "text": "④ $3a = k\\pi$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "5*sqrt(3)*pi/9",
+      "0"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      24,
+      -20
+     ],
+     "text": "⑤ $(k\\pi, 0)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "5*sqrt(3)*pi/27",
+      "sqrt(3)"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      16,
+      26
+     ],
+     "text": "⑥ $\\mathrm{A}(\\frac{k\\pi}{3}, p)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0",
+      "sqrt(3)"
+     ],
+     "color": 1,
+     "offset": [
+      -14,
+      6
+     ],
+     "text": "$\\mathrm{P}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "20*sqrt(3)*pi/27",
+      "sqrt(3)"
+     ],
+     "color": 0,
+     "offset": [
+      12,
+      -14
+     ],
+     "text": "$\\mathrm{B}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "10*sqrt(3)*pi/27",
+      "-sqrt(3)"
+     ],
+     "color": 0,
+     "offset": [
+      12,
+      -12
+     ],
+     "text": "$\\mathrm{C}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0",
+      "0"
+     ],
+     "color": 0,
+     "offset": [
+      -12,
+      -12
+     ],
+     "text": "$\\mathrm{O}$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "4.75",
+      "sqrt(3)"
+     ],
+     "color": 1,
+     "offset": [
+      0,
+      8
+     ],
+     "text": "$y=p$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "4.75",
+      "-sqrt(3)"
+     ],
+     "color": 1,
+     "offset": [
+      0,
+      8
+     ],
+     "text": "$y=-p$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "$y = \\tan\\frac{x}{k}$ 그래프와 $\\triangle\\mathrm{OCB}$ ($k=\\frac{5\\sqrt{3}}{9},\\, p=\\sqrt{3}$)",
+   "xlim": [
+    "-0.6",
+    "5.1"
+   ],
+   "xticks": [
+    {
+     "at": "5*sqrt(3)*pi/27",
+     "label": "$\\frac{k\\pi}{3}$"
+    },
+    {
+     "at": "5*sqrt(3)*pi/18",
+     "label": "$\\frac{k\\pi}{2}$"
+    },
+    {
+     "at": "5*sqrt(3)*pi/9",
+     "label": "$k\\pi$"
+    },
+    {
+     "at": "20*sqrt(3)*pi/27",
+     "label": "$\\frac{4k\\pi}{3}$"
+    },
+    {
+     "at": "5*sqrt(3)*pi/6",
+     "label": "$\\frac{3k\\pi}{2}$"
+    }
+   ],
+   "ylim": [
+    "-3.4",
+    "3.4"
+   ],
+   "yticks": [
+    {
+     "at": "sqrt(3)",
+     "label": "$p=\\sqrt{3}$"
+    },
+    {
+     "at": "-sqrt(3)",
+     "label": "$-p$"
+    }
+   ]
+  }
+ ]
+}

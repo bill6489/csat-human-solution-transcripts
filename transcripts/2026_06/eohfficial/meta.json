@@ -1,0 +1,46 @@
+{
+ "year": 2026,
+ "month": 6,
+ "exam_id": "2026_06",
+ "exam_type": "mock_subset",
+ "lecturer": "eohfficial",
+ "channel_name": "어피셜",
+ "title": "2026학년도 6월 모의고사 수학 전문항 해설 (공통, 확통, 미적분)",
+ "video_id": "YdHTpydLrjI",
+ "url": "https://www.youtube.com/watch?v=YdHTpydLrjI",
+ "video_duration_seconds": 4134,
+ "caption": "auto-generated",
+ "questions": {
+  "10": {
+   "video_id": "YdHTpydLrjI",
+   "raw": "raw/2026_06/YdHTpydLrjI_eohfficial_raw.json",
+   "start_sec": 281.2,
+   "end_sec": 364.3
+  },
+  "12": {
+   "video_id": "YdHTpydLrjI",
+   "raw": "raw/2026_06/YdHTpydLrjI_eohfficial_raw.json",
+   "start_sec": 441.6,
+   "end_sec": 546.8
+  },
+  "14": {
+   "video_id": "YdHTpydLrjI",
+   "raw": "raw/2026_06/YdHTpydLrjI_eohfficial_raw.json",
+   "start_sec": 625.3,
+   "end_sec": 917.8
+  },
+  "20": {
+   "video_id": "YdHTpydLrjI",
+   "raw": "raw/2026_06/YdHTpydLrjI_eohfficial_raw.json",
+   "start_sec": 1366.5,
+   "end_sec": 1512.7
+  },
+  "22": {
+   "video_id": "jKQ5h4Z3f6s",
+   "raw": "raw/2026_06/jKQ5h4Z3f6s_eohfficial_q22_raw.json",
+   "start_sec": 66.6,
+   "end_sec": 771.9,
+   "note": "본영상에 없는 문항 — 설명란에 연결된 같은 채널 보완 영상"
+  }
+ }
+}

@@ -1,0 +1,261 @@
+{
+ "title": "두 곡선 y=16a^x, y=(1/4)a^x와 직선 y=7의 교점",
+ "panels": [
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 0,
+     "domain": [
+      "-2.2",
+      "0.15"
+     ],
+     "expr": "16*(2*sqrt(2))**x",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "color": 1,
+     "domain": [
+      "-2.2",
+      "4.15"
+     ],
+     "expr": "(1/4)*(2*sqrt(2))**x",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "at": "7",
+     "color": 2,
+     "style": "dashed",
+     "type": "hline"
+    },
+    {
+     "arrow": false,
+     "color": 3,
+     "from": [
+      "log(7/16)/log(2*sqrt(2))",
+      "7"
+     ],
+     "style": "solid",
+     "to": [
+      "log(7/16)/log(2*sqrt(2))+4",
+      "7"
+     ],
+     "type": "segment"
+    },
+    {
+     "arrow": false,
+     "color": 4,
+     "from": [
+      "log(7/16)/log(2*sqrt(2))",
+      "7"
+     ],
+     "style": "dotted",
+     "to": [
+      "log(7/16)/log(2*sqrt(2))",
+      "0"
+     ],
+     "type": "segment"
+    },
+    {
+     "arrow": false,
+     "color": 4,
+     "from": [
+      "log(7/16)/log(2*sqrt(2))+4",
+      "7"
+     ],
+     "style": "dotted",
+     "to": [
+      "log(7/16)/log(2*sqrt(2))+4",
+      "0"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "0",
+      "16"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "0",
+      "1/4"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "log(7/16)/log(2*sqrt(2))",
+      "7"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "log(7/16)/log(2*sqrt(2))+4",
+      "7"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "-0.25",
+      "13.5"
+     ],
+     "callout": false,
+     "color": 0,
+     "offset": [
+      -56,
+      4
+     ],
+     "text": "① $y=16a^x$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "3.75",
+      "12.2"
+     ],
+     "callout": false,
+     "color": 1,
+     "offset": [
+      8,
+      -4
+     ],
+     "text": "② $y=\\frac{1}{4}a^x$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0",
+      "1/4"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      18,
+      12
+     ],
+     "text": "$(0,\\frac{1}{4})$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "4.35",
+      "7"
+     ],
+     "callout": false,
+     "color": 2,
+     "offset": [
+      0,
+      8
+     ],
+     "text": "$y=7$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "log(7/16)/log(2*sqrt(2))",
+      "7"
+     ],
+     "callout": false,
+     "color": 3,
+     "offset": [
+      -18,
+      10
+     ],
+     "text": "③ $A$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "log(7/16)/log(2*sqrt(2))+4",
+      "7"
+     ],
+     "callout": false,
+     "color": 3,
+     "offset": [
+      10,
+      -14
+     ],
+     "text": "④ $B$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "log(7/16)/log(2*sqrt(2))+2",
+      "7"
+     ],
+     "callout": false,
+     "color": 3,
+     "offset": [
+      0,
+      10
+     ],
+     "text": "$\\overline{AB}=4$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "log(7/16)/log(2*sqrt(2))",
+      "0"
+     ],
+     "callout": false,
+     "color": 4,
+     "offset": [
+      0,
+      -16
+     ],
+     "text": "⑤ $t$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "log(7/16)/log(2*sqrt(2))+4",
+      "0"
+     ],
+     "callout": false,
+     "color": 4,
+     "offset": [
+      0,
+      -16
+     ],
+     "text": "⑥ $t+4$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "두 지수함수와 직선 y=7의 교점 A, B (a=2√2)",
+   "xlim": [
+    "-2.2",
+    "4.8"
+   ],
+   "xticks": [],
+   "ylim": [
+    "-2.5",
+    "19"
+   ],
+   "yticks": [
+    {
+     "at": "7",
+     "label": "$7$"
+    },
+    {
+     "at": "16",
+     "label": "$16$"
+    }
+   ]
+  }
+ ]
+}

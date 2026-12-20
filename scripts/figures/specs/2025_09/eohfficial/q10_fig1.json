@@ -1,0 +1,314 @@
+{
+ "title": "삼각형 ABC와 수선 AH의 설정 및 선분 BH의 길이",
+ "panels": [
+  {
+   "axes": false,
+   "elements": [
+    {
+     "color": 0,
+     "filled": false,
+     "points": [
+      [
+       "-6",
+       "0"
+      ],
+      [
+       "0",
+       "2"
+      ],
+      [
+       "4",
+       "0"
+      ]
+     ],
+     "style": "solid",
+     "type": "polygon"
+    },
+    {
+     "color": 4,
+     "from": [
+      "-6",
+      "0"
+     ],
+     "style": "solid",
+     "to": [
+      "0",
+      "0"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 1,
+     "from": [
+      "0",
+      "2"
+     ],
+     "style": "dashed",
+     "to": [
+      "0",
+      "0"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 1,
+     "from": [
+      "-0.35",
+      "0"
+     ],
+     "style": "solid",
+     "to": [
+      "-0.35",
+      "0.35"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 1,
+     "from": [
+      "-0.35",
+      "0.35"
+     ],
+     "style": "solid",
+     "to": [
+      "0",
+      "0.35"
+     ],
+     "type": "segment"
+    },
+    {
+     "center": [
+      "-6",
+      "0"
+     ],
+     "color": 2,
+     "domain": [
+      "0",
+      "18.435"
+     ],
+     "r": "1.5",
+     "style": "solid",
+     "type": "arc"
+    },
+    {
+     "center": [
+      "0",
+      "2"
+     ],
+     "color": 3,
+     "domain": [
+      "198.435",
+      "333.435"
+     ],
+     "r": "0.55",
+     "style": "dotted",
+     "type": "arc"
+    },
+    {
+     "color": 4,
+     "from": [
+      "-6",
+      "-1.25"
+     ],
+     "style": "solid",
+     "to": [
+      "0",
+      "-1.25"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 4,
+     "from": [
+      "-6",
+      "-1.05"
+     ],
+     "style": "solid",
+     "to": [
+      "-6",
+      "-1.45"
+     ],
+     "type": "segment"
+    },
+    {
+     "color": 4,
+     "from": [
+      "0",
+      "-1.05"
+     ],
+     "style": "solid",
+     "to": [
+      "0",
+      "-1.45"
+     ],
+     "type": "segment"
+    },
+    {
+     "at": [
+      "0",
+      "2"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "-6",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "4",
+      "0"
+     ],
+     "color": 0,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "0",
+      "0"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "0",
+      "2"
+     ],
+     "color": 0,
+     "offset": [
+      0,
+      12
+     ],
+     "text": "$A$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-6",
+      "0"
+     ],
+     "color": 0,
+     "offset": [
+      -14,
+      -4
+     ],
+     "text": "$B$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "4",
+      "0"
+     ],
+     "color": 0,
+     "offset": [
+      12,
+      -4
+     ],
+     "text": "$C$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2",
+      "1"
+     ],
+     "color": 0,
+     "offset": [
+      24,
+      16
+     ],
+     "text": "① $AC = k$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-3",
+      "1"
+     ],
+     "color": 0,
+     "offset": [
+      -32,
+      18
+     ],
+     "text": "② $AB = \\sqrt{2}k$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0",
+      "0"
+     ],
+     "color": 1,
+     "offset": [
+      8,
+      -18
+     ],
+     "text": "③ $H$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0",
+      "1"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      36,
+      -10
+     ],
+     "text": "④ $AH = 2$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-4.52",
+      "0.24"
+     ],
+     "callout": true,
+     "color": 2,
+     "offset": [
+      38,
+      8
+     ],
+     "text": "⑤ $\\theta$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "-3",
+      "-1.25"
+     ],
+     "color": 4,
+     "offset": [
+      0,
+      -18
+     ],
+     "text": "⑥ $BH = \\sqrt{2k^2-4} = 6$",
+     "type": "text"
+    }
+   ],
+   "equal": true,
+   "title": "둔각삼각형 ABC (∠A > π/2, 외접원 반지름 R = 5√2)",
+   "xlim": [
+    "-7.5",
+    "5.5"
+   ],
+   "ylim": [
+    "-2.5",
+    "3.4"
+   ]
+  }
+ ]
+}

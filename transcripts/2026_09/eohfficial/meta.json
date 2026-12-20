@@ -1,0 +1,45 @@
+{
+ "year": 2026,
+ "month": 9,
+ "exam_id": "2026_09",
+ "exam_type": "mock_subset",
+ "lecturer": "eohfficial",
+ "channel_name": "어피셜",
+ "title": "2026학년도 9월 모의고사 수학 전문항 해설 (공통, 확통, 미적분)",
+ "video_id": "uh074A4is_M",
+ "url": "https://www.youtube.com/watch?v=uh074A4is_M",
+ "video_duration_seconds": 5659,
+ "caption": "auto-generated",
+ "questions": {
+  "10": {
+   "video_id": "uh074A4is_M",
+   "raw": "raw/2026_09/uh074A4is_M_eohfficial_raw.json",
+   "start_sec": 427.3,
+   "end_sec": 605.0
+  },
+  "12": {
+   "video_id": "uh074A4is_M",
+   "raw": "raw/2026_09/uh074A4is_M_eohfficial_raw.json",
+   "start_sec": 773.6,
+   "end_sec": 945.8
+  },
+  "14": {
+   "video_id": "uh074A4is_M",
+   "raw": "raw/2026_09/uh074A4is_M_eohfficial_raw.json",
+   "start_sec": 1193.6,
+   "end_sec": 1410.7
+  },
+  "20": {
+   "video_id": "uh074A4is_M",
+   "raw": "raw/2026_09/uh074A4is_M_eohfficial_raw.json",
+   "start_sec": 2101.4,
+   "end_sec": 2359.5
+  },
+  "22": {
+   "video_id": "uh074A4is_M",
+   "raw": "raw/2026_09/uh074A4is_M_eohfficial_raw.json",
+   "start_sec": 2359.5,
+   "end_sec": 2865.5
+  }
+ }
+}

@@ -1,0 +1,539 @@
+{
+ "title": "기본 개형과 최솟값 탐색 (m = 3)",
+ "panels": [
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 0,
+     "domain": [
+      "0",
+      "2*pi"
+     ],
+     "expr": "2*sin(x)+3",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "at": "5",
+     "color": 1,
+     "style": "dashed",
+     "type": "hline"
+    },
+    {
+     "at": "1",
+     "color": 1,
+     "style": "dashed",
+     "type": "hline"
+    },
+    {
+     "at": "3",
+     "color": 2,
+     "style": "dashed",
+     "type": "hline"
+    },
+    {
+     "at": "pi",
+     "color": 3,
+     "style": "dashed",
+     "type": "vline"
+    },
+    {
+     "at": [
+      "0",
+      "3"
+     ],
+     "color": 0,
+     "filled": false,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2*pi",
+      "3"
+     ],
+     "color": 0,
+     "filled": false,
+     "type": "point"
+    },
+    {
+     "at": [
+      "pi",
+      "3"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "pi/2",
+      "5"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      18,
+      12
+     ],
+     "text": "$y=a+b$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "3*pi/2",
+      "1"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      -68,
+      -16
+     ],
+     "text": "$y=-a+b$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1.1",
+      "3"
+     ],
+     "callout": false,
+     "color": 2,
+     "offset": [
+      0,
+      -14
+     ],
+     "text": "① $y=b$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2*pi",
+      "3"
+     ],
+     "callout": true,
+     "color": 0,
+     "offset": [
+      -6,
+      18
+     ],
+     "text": "② 끝점 제외",
+     "type": "text"
+    },
+    {
+     "at": [
+      "pi",
+      "3"
+     ],
+     "callout": true,
+     "color": 3,
+     "offset": [
+      16,
+      16
+     ],
+     "text": "③ $(\\pi, b) \\in A$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "pi",
+      "5.8"
+     ],
+     "callout": false,
+     "color": 3,
+     "offset": [
+      6,
+      0
+     ],
+     "text": "$x=\\pi$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "y = a sin x + b의 개형과 집합 A",
+   "xlim": [
+    "-0.5",
+    "7.4"
+   ],
+   "xticks": [
+    {
+     "at": "0",
+     "label": "$0$"
+    },
+    {
+     "at": "pi/2",
+     "label": "$\\frac{\\pi}{2}$"
+    },
+    {
+     "at": "pi",
+     "label": "$\\pi$"
+    },
+    {
+     "at": "3*pi/2",
+     "label": "$\\frac{3\\pi}{2}$"
+    },
+    {
+     "at": "2*pi",
+     "label": "$2\\pi$"
+    }
+   ],
+   "ylim": [
+    "0",
+    "6.2"
+   ],
+   "yticks": [
+    {
+     "at": "1",
+     "label": "$-a+b$"
+    },
+    {
+     "at": "3",
+     "label": "$b$"
+    },
+    {
+     "at": "5",
+     "label": "$a+b$"
+    }
+   ]
+  },
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 0,
+     "domain": [
+      "0",
+      "2*pi"
+     ],
+     "expr": "sin(x)+2",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "at": "3",
+     "color": 1,
+     "style": "dashed",
+     "type": "hline"
+    },
+    {
+     "at": "1",
+     "color": 2,
+     "style": "dashed",
+     "type": "hline"
+    },
+    {
+     "at": "pi",
+     "color": 3,
+     "style": "dashed",
+     "type": "vline"
+    },
+    {
+     "at": [
+      "0",
+      "2"
+     ],
+     "color": 0,
+     "filled": false,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2*pi",
+      "2"
+     ],
+     "color": 0,
+     "filled": false,
+     "type": "point"
+    },
+    {
+     "at": [
+      "pi/2",
+      "3"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "3*pi/2",
+      "1"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "pi",
+      "2"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "pi/2",
+      "3"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      16,
+      12
+     ],
+     "text": "④ $(\\frac{\\pi}{2}, 3)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "3*pi/2",
+      "1"
+     ],
+     "callout": true,
+     "color": 2,
+     "offset": [
+      -65,
+      -18
+     ],
+     "text": "⑤ $(\\frac{3\\pi}{2}, 1)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "pi",
+      "2"
+     ],
+     "callout": true,
+     "color": 3,
+     "offset": [
+      12,
+      12
+     ],
+     "text": "$(\\pi, 2)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "6.1",
+      "3"
+     ],
+     "callout": false,
+     "color": 1,
+     "offset": [
+      0,
+      6
+     ],
+     "text": "$y=3$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "6.1",
+      "1"
+     ],
+     "callout": false,
+     "color": 2,
+     "offset": [
+      0,
+      -14
+     ],
+     "text": "$y=1$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "최솟값: (a, b) = (1, 2) (교점 3개)",
+   "xlim": [
+    "-0.5",
+    "7.2"
+   ],
+   "xticks": [
+    {
+     "at": "0",
+     "label": "$0$"
+    },
+    {
+     "at": "pi/2",
+     "label": "$\\frac{\\pi}{2}$"
+    },
+    {
+     "at": "pi",
+     "label": "$\\pi$"
+    },
+    {
+     "at": "3*pi/2",
+     "label": "$\\frac{3\\pi}{2}$"
+    },
+    {
+     "at": "2*pi",
+     "label": "$2\\pi$"
+    }
+   ],
+   "ylim": [
+    "0",
+    "4.0"
+   ],
+   "yticks": [
+    {
+     "at": "1",
+     "label": "$1$"
+    },
+    {
+     "at": "2",
+     "label": "$2$"
+    },
+    {
+     "at": "3",
+     "label": "$3$"
+    }
+   ]
+  },
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 0,
+     "domain": [
+      "0",
+      "2*pi"
+     ],
+     "expr": "sin(x)+1",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "at": "3",
+     "color": 1,
+     "style": "dashed",
+     "type": "hline"
+    },
+    {
+     "at": "1",
+     "color": 2,
+     "style": "dashed",
+     "type": "hline"
+    },
+    {
+     "at": "pi",
+     "color": 3,
+     "style": "dashed",
+     "type": "vline"
+    },
+    {
+     "at": [
+      "0",
+      "1"
+     ],
+     "color": 0,
+     "filled": false,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2*pi",
+      "1"
+     ],
+     "color": 0,
+     "filled": false,
+     "type": "point"
+    },
+    {
+     "at": [
+      "pi",
+      "1"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "pi",
+      "1"
+     ],
+     "callout": true,
+     "color": 3,
+     "offset": [
+      14,
+      16
+     ],
+     "text": "⑥ $(\\pi, 1)$ (유일)",
+     "type": "text"
+    },
+    {
+     "at": [
+      "5.6",
+      "3"
+     ],
+     "callout": false,
+     "color": 1,
+     "offset": [
+      -40,
+      8
+     ],
+     "text": "$y=3$ (안 만남)",
+     "type": "text"
+    },
+    {
+     "at": [
+      "5.9",
+      "1"
+     ],
+     "callout": false,
+     "color": 2,
+     "offset": [
+      0,
+      -14
+     ],
+     "text": "$y=1$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "반례: (a, b) = (1, 1) (교점 1개)",
+   "xlim": [
+    "-0.5",
+    "7.2"
+   ],
+   "xticks": [
+    {
+     "at": "0",
+     "label": "$0$"
+    },
+    {
+     "at": "pi",
+     "label": "$\\pi$"
+    },
+    {
+     "at": "2*pi",
+     "label": "$2\\pi$"
+    }
+   ],
+   "ylim": [
+    "-0.6",
+    "3.8"
+   ],
+   "yticks": [
+    {
+     "at": "0",
+     "label": "$0$"
+    },
+    {
+     "at": "1",
+     "label": "$1$"
+    },
+    {
+     "at": "2",
+     "label": "$2$"
+    },
+    {
+     "at": "3",
+     "label": "$3$"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "year": 2027,
+ "month": 6,
+ "exam_id": "2027_06",
+ "exam_type": "mock_subset",
+ "lecturer": "eohfficial",
+ "channel_name": "어피셜",
+ "title": "2027학년도 6월 모의고사 수학 전 문항 해설 (공통, 확통, 미적분)",
+ "video_id": "RtZcqVBc4kQ",
+ "url": "https://www.youtube.com/watch?v=RtZcqVBc4kQ",
+ "video_duration_seconds": 3941,
+ "caption": "auto-generated",
+ "questions": {
+  "10": {
+   "video_id": "RtZcqVBc4kQ",
+   "raw": "raw/2027_06/RtZcqVBc4kQ_eohfficial_raw.json",
+   "start_sec": 373.9,
+   "end_sec": 446.0
+  },
+  "12": {
+   "video_id": "RtZcqVBc4kQ",
+   "raw": "raw/2027_06/RtZcqVBc4kQ_eohfficial_raw.json",
+   "start_sec": 539.4,
+   "end_sec": 652.5
+  },
+  "14": {
+   "video_id": "RtZcqVBc4kQ",
+   "raw": "raw/2027_06/RtZcqVBc4kQ_eohfficial_raw.json",
+   "start_sec": 881.6,
+   "end_sec": 1046.6
+  },
+  "20": {
+   "video_id": "RtZcqVBc4kQ",
+   "raw": "raw/2027_06/RtZcqVBc4kQ_eohfficial_raw.json",
+   "start_sec": 1403.0,
+   "end_sec": 1490.2
+  },
+  "22": {
+   "video_id": "RtZcqVBc4kQ",
+   "raw": "raw/2027_06/RtZcqVBc4kQ_eohfficial_raw.json",
+   "start_sec": 1845.1,
+   "end_sec": 2148.5
+  }
+ }
+}

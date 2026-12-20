@@ -1,0 +1,71 @@
+{
+ "exam": "2025학년도 6월 모의평가 수학 공통 (대수 4점 선별)",
+ "exam_id": "2025_06",
+ "exam_type": "mock_subset",
+ "questions": [
+  {
+   "no": 10,
+   "points": 4,
+   "domain": "trig_geometry",
+   "topic": "삼각함수의 활용",
+   "problem": "다음 조건을 만족시키는 삼각형 $\\mathrm{ABC}$의 외접원의 넓이가 $9\\pi$일 때, 삼각형 $\\mathrm{ABC}$의 넓이는?\n\n(가) $3\\sin A = 2\\sin B$\n(나) $\\cos B = \\cos C$",
+   "choices": [
+    "$\\frac{32}{9}\\sqrt{2}$",
+    "$\\frac{40}{9}\\sqrt{2}$",
+    "$\\frac{16}{3}\\sqrt{2}$",
+    "$\\frac{56}{9}\\sqrt{2}$",
+    "$\\frac{64}{9}\\sqrt{2}$"
+   ],
+   "answer": "⑤",
+   "format": "multiple_choice",
+   "figure": "",
+   "key_conditions": [],
+   "source_gts": "KICE_2025_06_10.json"
+  },
+  {
+   "no": 14,
+   "points": 4,
+   "domain": "exp_log",
+   "topic": "지수함수와 로그함수",
+   "problem": "다음 조건을 만족시키는 모든 자연수 $k$의 값의 합은?\n\n$\\log_2 \\sqrt{-n^2+10n+75} - \\log_4(75-kn)$의 값이 양수가 되도록 하는 자연수 $n$의 개수가 $12$이다.",
+   "choices": [
+    "$6$",
+    "$7$",
+    "$8$",
+    "$9$",
+    "$10$"
+   ],
+   "answer": "④",
+   "format": "multiple_choice",
+   "figure": "",
+   "key_conditions": [],
+   "source_gts": "KICE_2025_06_14.json"
+  },
+  {
+   "no": 20,
+   "points": 4,
+   "domain": "trig_graph",
+   "topic": "삼각함수의 그래프",
+   "problem": "$5$ 이하의 두 자연수 $a$, $b$에 대하여 열린구간 $(0, 2\\pi)$에서 정의된 함수 $y=a\\sin x+b$의 그래프가 직선 $x=\\pi$와 만나는 점의 집합을 $A$라 하고, 두 직선 $y=1$, $y=3$과 만나는 점의 집합을 각각 $B$, $C$라 하자. $n(A \\cup B \\cup C)=3$이 되도록 하는 $a$, $b$의 순서쌍 $(a, b)$에 대하여 $a+b$의 최댓값을 $M$, 최솟값을 $m$이라 할 때, $M \\times m$의 값을 구하시오.",
+   "choices": [],
+   "answer": "24",
+   "format": "short_answer",
+   "figure": "",
+   "key_conditions": [],
+   "source_gts": "KICE_2025_06_20.json"
+  },
+  {
+   "no": 22,
+   "points": 4,
+   "domain": "sequence",
+   "topic": "수열",
+   "problem": "수열 $\\{a_n\\}$은 \n$$a_2 = -a_1$$\n이고, $n \\ge 2$인 모든 자연수 $n$에 대하여\n$$a_{n+1} = \\begin{cases} a_n - \\sqrt{n} \\times a_{\\sqrt{n}} & (\\sqrt{n}\\text{ 이 자연수이고 } a_n > 0\\text{ 인 경우}) \\\\ a_n + 1 & (\\text{그 외의 경우}) \\end{cases}$$\n를 만족시킨다. $a_{15} = 1$이 되도록 하는 모든 $a_1$의 값의 곱을 구하시오.",
+   "choices": [],
+   "answer": "231",
+   "format": "short_answer",
+   "figure": "",
+   "key_conditions": [],
+   "source_gts": "KICE_2025_06_22.json"
+  }
+ ]
+}

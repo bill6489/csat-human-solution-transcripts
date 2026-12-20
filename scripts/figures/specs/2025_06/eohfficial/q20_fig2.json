@@ -1,0 +1,693 @@
+{
+ "title": "최댓값 탐색 케이스 분기 (M = 8)",
+ "panels": [
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 0,
+     "domain": [
+      "0",
+      "2*pi"
+     ],
+     "expr": "5*sin(x)+5",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "at": "3",
+     "color": 1,
+     "style": "dashed",
+     "type": "hline"
+    },
+    {
+     "at": "1",
+     "color": 2,
+     "style": "dashed",
+     "type": "hline"
+    },
+    {
+     "at": "pi",
+     "color": 3,
+     "style": "dashed",
+     "type": "vline"
+    },
+    {
+     "at": [
+      "0",
+      "5"
+     ],
+     "color": 0,
+     "filled": false,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2*pi",
+      "5"
+     ],
+     "color": 0,
+     "filled": false,
+     "type": "point"
+    },
+    {
+     "at": [
+      "pi",
+      "5"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "3.5531",
+      "3"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "5.8717",
+      "3"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "4.0689",
+      "1"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "5.3559",
+      "1"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "3.5531",
+      "3"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      -82,
+      -8
+     ],
+     "text": "⑦ 추가 교점 4개",
+     "type": "text"
+    },
+    {
+     "at": [
+      "pi",
+      "5"
+     ],
+     "callout": true,
+     "color": 3,
+     "offset": [
+      14,
+      12
+     ],
+     "text": "$(\\pi, 5)$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0.3",
+      "3"
+     ],
+     "callout": false,
+     "color": 1,
+     "offset": [
+      0,
+      6
+     ],
+     "text": "$y=3$",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0.3",
+      "1"
+     ],
+     "callout": false,
+     "color": 2,
+     "offset": [
+      0,
+      -14
+     ],
+     "text": "$y=1$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "(a, b) = (5, 5) (교점 5개, 모순)",
+   "xlim": [
+    "-0.5",
+    "7.3"
+   ],
+   "xticks": [
+    {
+     "at": "0",
+     "label": "$0$"
+    },
+    {
+     "at": "pi",
+     "label": "$\\pi$"
+    },
+    {
+     "at": "2*pi",
+     "label": "$2\\pi$"
+    }
+   ],
+   "ylim": [
+    "-1.0",
+    "11.2"
+   ],
+   "yticks": [
+    {
+     "at": "0",
+     "label": "$0$"
+    },
+    {
+     "at": "1",
+     "label": "$1$"
+    },
+    {
+     "at": "3",
+     "label": "$3$"
+    },
+    {
+     "at": "5",
+     "label": "$5$"
+    },
+    {
+     "at": "10",
+     "label": "$10$"
+    }
+   ]
+  },
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 0,
+     "domain": [
+      "0",
+      "2*pi"
+     ],
+     "expr": "5*sin(x)+1",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "at": "3",
+     "color": 1,
+     "style": "dashed",
+     "type": "hline"
+    },
+    {
+     "at": "1",
+     "color": 2,
+     "style": "dashed",
+     "type": "hline"
+    },
+    {
+     "at": "pi",
+     "color": 3,
+     "style": "dashed",
+     "type": "vline"
+    },
+    {
+     "at": [
+      "0",
+      "1"
+     ],
+     "color": 0,
+     "filled": false,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2*pi",
+      "1"
+     ],
+     "color": 0,
+     "filled": false,
+     "type": "point"
+    },
+    {
+     "at": [
+      "pi",
+      "1"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "0.4115",
+      "3"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2.7301",
+      "3"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "pi",
+      "1"
+     ],
+     "callout": true,
+     "color": 3,
+     "offset": [
+      -65,
+      -26
+     ],
+     "text": "⑧ $y=b=1$ (중복)",
+     "type": "text"
+    },
+    {
+     "at": [
+      "2.7301",
+      "3"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      22,
+      20
+     ],
+     "text": "⑨ 교점 2개",
+     "type": "text"
+    },
+    {
+     "at": [
+      "5.9",
+      "3"
+     ],
+     "callout": false,
+     "color": 1,
+     "offset": [
+      0,
+      6
+     ],
+     "text": "$y=3$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "(a, b) = (5, 1) (y = 1 중복, a + b = 6)",
+   "xlim": [
+    "-0.5",
+    "7.3"
+   ],
+   "xticks": [
+    {
+     "at": "0",
+     "label": "$0$"
+    },
+    {
+     "at": "pi",
+     "label": "$\\pi$"
+    },
+    {
+     "at": "2*pi",
+     "label": "$2\\pi$"
+    }
+   ],
+   "ylim": [
+    "-5.0",
+    "7.2"
+   ],
+   "yticks": [
+    {
+     "at": "-4",
+     "label": "$-4$"
+    },
+    {
+     "at": "1",
+     "label": "$1$"
+    },
+    {
+     "at": "3",
+     "label": "$3$"
+    },
+    {
+     "at": "6",
+     "label": "$6$"
+    }
+   ]
+  },
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 0,
+     "domain": [
+      "0",
+      "2*pi"
+     ],
+     "expr": "5*sin(x)+3",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "at": "3",
+     "color": 1,
+     "style": "dashed",
+     "type": "hline"
+    },
+    {
+     "at": "1",
+     "color": 2,
+     "style": "dashed",
+     "type": "hline"
+    },
+    {
+     "at": "pi",
+     "color": 3,
+     "style": "dashed",
+     "type": "vline"
+    },
+    {
+     "at": [
+      "0",
+      "3"
+     ],
+     "color": 0,
+     "filled": false,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2*pi",
+      "3"
+     ],
+     "color": 0,
+     "filled": false,
+     "type": "point"
+    },
+    {
+     "at": [
+      "pi",
+      "3"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "3.5531",
+      "1"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "5.8717",
+      "1"
+     ],
+     "color": 2,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "pi",
+      "3"
+     ],
+     "callout": true,
+     "color": 3,
+     "offset": [
+      14,
+      14
+     ],
+     "text": "$y=3$ 중복",
+     "type": "text"
+    },
+    {
+     "at": [
+      "3.5531",
+      "1"
+     ],
+     "callout": true,
+     "color": 2,
+     "offset": [
+      -62,
+      -16
+     ],
+     "text": "⑩ 총 3점",
+     "type": "text"
+    },
+    {
+     "at": [
+      "0.3",
+      "1"
+     ],
+     "callout": false,
+     "color": 2,
+     "offset": [
+      0,
+      -14
+     ],
+     "text": "$y=1$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "(a, b) = (5, 3) (y = 3 중복, a + b = 8)",
+   "xlim": [
+    "-0.5",
+    "7.3"
+   ],
+   "xticks": [
+    {
+     "at": "0",
+     "label": "$0$"
+    },
+    {
+     "at": "pi",
+     "label": "$\\pi$"
+    },
+    {
+     "at": "2*pi",
+     "label": "$2\\pi$"
+    }
+   ],
+   "ylim": [
+    "-3.2",
+    "9.2"
+   ],
+   "yticks": [
+    {
+     "at": "-2",
+     "label": "$-2$"
+    },
+    {
+     "at": "1",
+     "label": "$1$"
+    },
+    {
+     "at": "3",
+     "label": "$3$"
+    },
+    {
+     "at": "8",
+     "label": "$8$"
+    }
+   ]
+  },
+  {
+   "axes": true,
+   "elements": [
+    {
+     "color": 0,
+     "domain": [
+      "0",
+      "2*pi"
+     ],
+     "expr": "3*sin(x)+5",
+     "style": "solid",
+     "type": "curve"
+    },
+    {
+     "at": "3",
+     "color": 1,
+     "style": "dashed",
+     "type": "hline"
+    },
+    {
+     "at": "1",
+     "color": 2,
+     "style": "dashed",
+     "type": "hline"
+    },
+    {
+     "at": "pi",
+     "color": 3,
+     "style": "dashed",
+     "type": "vline"
+    },
+    {
+     "at": [
+      "0",
+      "5"
+     ],
+     "color": 0,
+     "filled": false,
+     "type": "point"
+    },
+    {
+     "at": [
+      "2*pi",
+      "5"
+     ],
+     "color": 0,
+     "filled": false,
+     "type": "point"
+    },
+    {
+     "at": [
+      "pi",
+      "5"
+     ],
+     "color": 3,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "3.8713",
+      "3"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "5.5535",
+      "3"
+     ],
+     "color": 1,
+     "filled": true,
+     "type": "point"
+    },
+    {
+     "at": [
+      "3.8713",
+      "3"
+     ],
+     "callout": true,
+     "color": 1,
+     "offset": [
+      -72,
+      12
+     ],
+     "text": "⑪ 교점 2개",
+     "type": "text"
+    },
+    {
+     "at": [
+      "1.6",
+      "1"
+     ],
+     "callout": false,
+     "color": 2,
+     "offset": [
+      0,
+      8
+     ],
+     "text": "⑫ $y=1$ (안 만남)",
+     "type": "text"
+    },
+    {
+     "at": [
+      "pi",
+      "5"
+     ],
+     "callout": true,
+     "color": 3,
+     "offset": [
+      14,
+      12
+     ],
+     "text": "$(\\pi, 5)$",
+     "type": "text"
+    }
+   ],
+   "equal": false,
+   "title": "(a, b) = (3, 5) (y = 1과 안 만남, a + b = 8)",
+   "xlim": [
+    "-0.5",
+    "7.3"
+   ],
+   "xticks": [
+    {
+     "at": "0",
+     "label": "$0$"
+    },
+    {
+     "at": "pi",
+     "label": "$\\pi$"
+    },
+    {
+     "at": "2*pi",
+     "label": "$2\\pi$"
+    }
+   ],
+   "ylim": [
+    "-0.5",
+    "9.2"
+   ],
+   "yticks": [
+    {
+     "at": "1",
+     "label": "$1$"
+    },
+    {
+     "at": "2",
+     "label": "$2$"
+    },
+    {
+     "at": "3",
+     "label": "$3$"
+    },
+    {
+     "at": "5",
+     "label": "$5$"
+    },
+    {
+     "at": "8",
+     "label": "$8$"
+    }
+   ]
+  }
+ ]
+}

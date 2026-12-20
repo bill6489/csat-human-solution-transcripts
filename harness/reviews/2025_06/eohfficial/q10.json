@@ -1,0 +1,41 @@
+{
+ "final": "pass",
+ "rounds": [
+  {
+   "round": 1,
+   "by": "claude",
+   "verdict": "pass",
+   "recall": 0.821,
+   "issues": [
+    {
+     "severity": "minor",
+     "category": "figure",
+     "where": "fig1.png 오른쪽 도형, 'sin θ = 2√2/3' 라벨",
+     "problem": "라벨의 흰 배경 상자가 변 AC 선분을 가려서 변이 중간에 끊겨 보인다. 라벨이 각 θ(꼭짓점 B) 근처가 아니라 꼭짓점 A 근처에 있어서 어느 각의 사인값인지 바로 알아보기도 어렵다.",
+     "fix": "sin θ 라벨을 삼각형 바깥쪽(예: B 아래쪽이나 ⑪ θ 옆)으로 옮기고, 배경 상자가 변 AC와 겹치지 않게 한다."
+    },
+    {
+     "severity": "minor",
+     "category": "figure",
+     "where": "fig1.png 왼쪽 도형 하단의 1/3 b, ⑦ 1/3 b, ④ a=2/3 b, ⑧ 라벨",
+     "problem": "분수 라벨 글자가 매우 작아서 확대하지 않으면 읽기 힘들다. 수학적인 내용은 맞다(변의 비 2:3, BH=HC가 정확하다).",
+     "fix": "분수 라벨의 글꼴 크기를 키우거나 displaystyle 분수로 렌더링한다."
+    },
+    {
+     "severity": "minor",
+     "category": "format",
+     "where": "원고 헤더 '그래프/도형 복원: figures/q10_fig1.svg' 및 본문 이미지 링크",
+     "problem": "원고는 SVG 파일을 참조하는데 검수용으로 받은 파일은 fig1.png여서 파일명과 형식이 서로 다르다.",
+     "fix": "실제로 배포할 파일 경로와 형식(png/svg)을 하나로 맞춘다."
+    },
+    {
+     "severity": "minor",
+     "category": "stt",
+     "where": "[08:46] 문단 '얘 값이 $2 \\times R$이잖아요'",
+     "problem": "교정 메모에는 '라지 아이잖아요 → 라지 R이잖아요'라고 적었지만, 본문에는 '라지'를 빼고 '2 × R'만 남겼다. 그래서 메모와 본문이 서로 다르다.",
+     "fix": "본문을 '$2 \\times$ 라지 $R$이잖아요'로 고쳐서 발화와 메모에 맞추거나, 메모를 본문에 맞게 고친다."
+    }
+   ]
+  }
+ ]
+}
